@@ -5,9 +5,12 @@
 !pip -q install playwright pandas lxml html5lib
 !playwright install --with-deps chromium > /dev/null
 
-import pandas as pd, io, os, json, zipfile
+import pandas as pd, io, os, re, json, zipfile
 from playwright.async_api import async_playwright
 CARPETA = "redatam2010_ctes"; os.makedirs(CARPETA, exist_ok=True)
+for f in os.listdir(CARPETA):            # capturas de errores de una corrida anterior
+    if f.endswith("_error.png") or f == "fallas.json":
+        os.remove(os.path.join(CARPETA, f))
 URL_PROG = "https://redatam.indec.gob.ar/argbin/RpWebStats.exe/CmdSet?BASE=CPV2010B&ITEM=PROGRED&lang=ESP"
 DPTOS = [18007, 18014, 18021, 18028, 18035, 18042, 18049, 18056, 18063, 18070, 18077, 18084, 18091,
          18098, 18105, 18112, 18119, 18126, 18133, 18140, 18147, 18154, 18161, 18168, 18175]
@@ -19,6 +22,22 @@ def programa(variable, universo, seleccion):
         l.append("    UNIVERSE " + universo)
     l += ["", "TABLE TABLE1", "    AS AREALIST", "    OF RADIO, " + variable]
     return "\n".join(l)
+
+
+async def ejecutar(fr):
+    # El formulario tiene un boton oculto "Regresar" antes del de ejecutar: hay que apretar el "Ejecutar"
+    # (input id="Submit", el que se uso con Goya). Si no aparece, se busca un boton visible y, si no, se envia el form.
+    b = fr.locator("#Submit")
+    if await b.count() and await b.first.is_visible():
+        await b.first.click(); return
+    for sel in ["input[type=submit]", "input[type=button]", "button"]:
+        loc = fr.locator(sel)
+        for i in range(await loc.count()):
+            x = loc.nth(i)
+            txt = ((await x.get_attribute("value")) or (await x.inner_text()) or "").lower()
+            if await x.is_visible() and re.search(r"ejecut|proces|enviar|submit|aceptar", txt):
+                await x.click(); return
+    await fr.evaluate("() => document.querySelector('form[name=RpCmdSet], form').submit()")
 
 
 async def correr(prog, nombre, esperar=420):
@@ -36,7 +55,7 @@ async def correr(prog, nombre, esperar=420):
             await nav.close()
             raise RuntimeError("No encontre la caja del programa")
         await caja.locator("textarea").first.fill(prog)
-        await caja.locator("input[type=submit], button, input[name=SUBMIT]").first.click()
+        await ejecutar(caja)
         tablas = []
         for _ in range(esperar // 5):
             await pag.wait_for_timeout(5000)
@@ -112,7 +131,10 @@ else:
     print("PRUEBA OK con la provincia entera:", t.shape)
     MODO = "provincia"
   except Exception as e:
-    print("La provincia entera no anduvo (", e, "): voy departamento por departamento (tarda mas)")
+    print("La provincia entera no anduvo (", str(e)[:150], ")")
+    # la misma consulta solo para Goya, que es la que funciono antes: si esto tambien falla, el problema es la pagina
+    t = await correr(programa("HOGAR.NBI1", None, "DPTO 18070"), "prueba_goya")
+    print("Con un departamento si anda:", t.shape, "-> voy departamento por departamento (tarda mas)")
     MODO = "departamentos"
 
 # 2) todas las consultas
