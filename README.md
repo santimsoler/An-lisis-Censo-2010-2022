@@ -15,10 +15,14 @@ Cada departamento se trata como el municipio de Goya: su cabecera (la localidad 
 | Migración 2010 y 2022 de cada departamento | `migracion.py` (con `MUNICIPIO`) y `migracion_provincia.py` | `salidas/<departamento>/Migracion_*.xlsx`, `salidas/provincias/18/Migracion_departamentos_2010_2022.csv` |
 | Atlas provincial por departamento (2010, 2022 y cambio) | `atlas_provincial.py` | `atlas/provincias/18/Atlas_Corrientes_por_departamento.pdf` y `Indicadores_Corrientes_por_departamento.xlsx` |
 | Mapas por radio 2010 y 2022 lado a lado, cada departamento | `mapas_comparados.py` | `atlas/<departamento>/Mapas_<departamento>_comparados_2010_2022.pdf` |
+| Atlas 2022 por radio con calles, ríos y referencias, cada departamento | `osm_provincia.py` y `mapas_goya.py` | `atlas/<departamento>/Atlas_<departamento>_2022_metodo_nuevo.pdf` |
+| Acceso a la salud pública por departamento | `salud_provincia.py` | `salidas/provincias/18/Salud_acceso_departamentos.csv` |
 
 El microdato 2010 es completo en las localidades de menos de 50.000 habitantes. En Corrientes solo Capital y Goya son muestra, y para esas dos el censo completo por radio sale del REDATAM (`colab/corrientes_1_redatam2010_colab.py`).
 
-**Pendiente de las descargas de Colab** (`colab/corrientes_2_osm_colab.py` y `colab/corrientes_3_elecciones_salud_escuelas_edificios_colab.py`): el atlas 2022 por radio de cada departamento con calles y ríos, y la distancia a escuelas y a la salud pública.
+**Salud pública.** Los establecimientos públicos del REFES se ubican en su localidad, porque el registro no trae coordenadas: la distancia mide bien el acceso desde el campo y los pueblos, pero no distingue barrios dentro de una ciudad (para eso está el análisis exacto de Goya). En la provincia, el 8,2% de la población vive a más de 10 km en línea recta de un hospital público y el 4,3%, a más de 20 km. Los departamentos más alejados son General Paz (23% a más de 20 km), Berón de Astrada (20%) y Esquina (17%).
+
+**Pendiente:** la red vial de Concepción, General Alvear, Mburucuyá, Mercedes y Sauce (para su atlas 2022), las escuelas con coordenadas de toda la provincia (`colab/corrientes_4_escuelas_georef_colab.py`) y 21 tablas del REDATAM 2010 completo.
 
 **Resultados provinciales**
 
