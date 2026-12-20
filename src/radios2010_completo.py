@@ -5,9 +5,11 @@ import sys
 import pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from leer_redatam import leer_todo
-from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
+from config import M, SAL, DATA, NAC   # municipio elegido (variable de entorno MUNICIPIO)
 
+# carpeta con las tablas del REDATAM y archivo de salida (por defecto, las de Goya)
 CARPETA = sys.argv[1] if len(sys.argv) > 1 else f"{DATA}/redatam2010"
+SALIDA = sys.argv[2] if len(sys.argv) > 2 else f"{SAL}/radios2010_completo.csv"
 T = leer_todo(CARPETA)
 R = pd.DataFrame(index=T["sexo"].index)
 c = lambda n, col: T[n][col].reindex(R.index).fillna(0)
@@ -32,6 +34,10 @@ for suf, n in [("", "condact"), ("v", "condact_varones"), ("m", "condact_mujeres
 for a, b in [(20, 24), (25, 29), (30, 34)]:
     R[f"ocup{a}_{b}"], R[f"desoc{a}_{b}"] = c(f"condact_{a}a{b}", "Ocupado"), c(f"condact_{a}a{b}", "Desocupado")
 R["p25_54"], R["inac25_54"] = tot("condact_25a54"), c("condact_25a54", "Inactivo")
+if "condact_18a64" in T:      # inactividad de 18 a 64 (total, varones y mujeres)
+    R["p18_64"], R["inac18_64"] = tot("condact_18a64"), c("condact_18a64", "Inactivo")
+    R["v18_64"], R["vinac18_64"] = tot("condact_18a64_varones"), c("condact_18a64_varones", "Inactivo")
+    R["m18_64"], R["minac18_64"] = tot("condact_18a64_mujeres"), c("condact_18a64_mujeres", "Inactivo")
 # hogares
 R["hogares"] = tot("algunbi")
 R["h_nbi"] = c("algunbi", "Hogares con NBI")
@@ -71,10 +77,13 @@ for k, n, si in [("recoleccion", "recoleccion", "Sí"), ("transporte", "transpor
     R["h_ent_" + k] = c(n, si) / tot(n).replace(0, float("nan")) * R.hogares
 R = R.reset_index()
 R["dpto"], R["prov"] = R.radio // 10000, R.radio // 10000000
-# zona urbana: la de la muestra 2010 (vivienda en la localidad Goya)
-M = pd.read_csv(f"{SAL}/radios2010.csv")[["radio", "h_en_goya", "hogares"]]
-R = R.merge(M.rename(columns={"hogares": "_hm"}), on="radio", how="left")
-R["h_en_goya"] = (R.h_en_goya / R._hm) * R.hogares   # NaN: radio sin hogares en la muestra
+# zona urbana: la de la muestra 2010 (vivienda en la localidad cabecera del departamento)
+Mu = pd.read_csv(f"{NAC}/radios2010.csv")
+Mu = Mu[["radio", "h_en_goya", "hogares"] + (["h_en_cab"] if "h_en_cab" in Mu else [])]
+R = R.merge(Mu.rename(columns={"hogares": "_hm"}), on="radio", how="left")
+for k in ("h_en_goya", "h_en_cab"):
+    if k in R:
+        R[k] = (R[k] / R._hm) * R.hogares   # NaN: radio sin hogares en la muestra
 R = R.drop(columns="_hm")
-R.to_csv(f"{SAL}/radios2010_completo.csv", index=False)
+R.to_csv(SALIDA, index=False)
 print(R.shape, "| poblacion:", int(R.pob.sum()), "| hogares:", int(R.hogares.sum()))

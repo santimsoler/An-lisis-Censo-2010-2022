@@ -4,6 +4,35 @@ Lic. Santiago Martínez Soler
 
 Atlas y estadísticas de los censos 2010 y 2022 para municipios argentinos, con el detalle de cada radio censal. Empieza por **Goya (Corrientes)**: réplica del estudio "Mapas y Estadísticas de Goya" (Municipalidad de Goya y Universidad de Wisconsin-Madison, 2015, sobre el censo 2010), su actualización con el censo 2022 y ampliaciones sobre migración, acceso a la escuela y a la salud pública, trabajo, jubilaciones, hábitat y una tipología de barrios. Después se sigue con el resto de Corrientes y, más adelante, con las demás ciudades del país.
 
+## Corrientes: los 25 departamentos y el total provincial
+
+Cada departamento se trata como el municipio de Goya: su cabecera (la localidad más poblada en 2022) es la "ciudad" de los mapas y el resto es la zona rural y los pueblos. La tabla `data/provincias/18/departamentos.csv` (`src/departamentos_provincia.py`) trae, para cada departamento, la cabecera, su población, los municipios que lo forman y los recuadros para bajar OpenStreetMap. `src/config.py` la lee y deja disponibles todos los departamentos con `MUNICIPIO=<nombre sin tildes ni espacios>` (por ejemplo `pasodeloslibres`, `curuzucuatia`, `capital`).
+
+| Resultado | Script | Archivo |
+|---|---|---|
+| Indicadores de Wisconsin 2010 y 2022 por departamento y provincia | `resumen_provincia.py` | `salidas/provincias/18/Wisconsin_departamentos_{2010,2022}.csv` |
+| Indicadores sociales 2022 por departamento, cabecera y resto | `social_provincia.py` | `salidas/provincias/18/Social_departamentos_2022.csv`, `social_radios2022.csv` |
+| Migración 2010 y 2022 de cada departamento | `migracion.py` (con `MUNICIPIO`) y `migracion_provincia.py` | `salidas/<departamento>/Migracion_*.xlsx`, `salidas/provincias/18/Migracion_departamentos_2010_2022.csv` |
+| Atlas provincial por departamento (2010, 2022 y cambio) | `atlas_provincial.py` | `atlas/provincias/18/Atlas_Corrientes_por_departamento.pdf` y `Indicadores_Corrientes_por_departamento.xlsx` |
+| Mapas por radio 2010 y 2022 lado a lado, cada departamento | `mapas_comparados.py` | `atlas/<departamento>/Mapas_<departamento>_comparados_2010_2022.pdf` |
+
+El microdato 2010 es completo en las localidades de menos de 50.000 habitantes. En Corrientes solo Capital y Goya son muestra, y para esas dos el censo completo por radio sale del REDATAM (`colab/corrientes_1_redatam2010_colab.py`).
+
+**Pendiente de las descargas de Colab** (`colab/corrientes_2_osm_colab.py` y `colab/corrientes_3_elecciones_salud_escuelas_edificios_colab.py`): el atlas 2022 por radio de cada departamento con calles y ríos, y la distancia a escuelas y a la salud pública.
+
+**Resultados provinciales**
+
+| | 2010 | 2022 |
+|---|---|---|
+| Hogares con NBI | 15,6% | 11,4% |
+| Jóvenes de 20 a 29 con secundario completo o más | 49,9% | 59,3% |
+| Inactivos de 18 a 64 | 36,8% | 33,4% |
+| Inactivos de 25 a 54 (Wisconsin) | 30,6% | 26,2% |
+
+- **NBI:** bajó en los 25 departamentos. Los más altos en 2022 son Concepción (27,7%), Lavalle (21,4%) y Saladas (20,1%); los más bajos, San Cosme, Itatí y Mercedes (alrededor de 8%).
+- **Trabajo (2022):** el 54,7% de los ocupados no aporta a la jubilación; va de 47,6% en Santo Tomé y 48,8% en Capital a 74% en Lavalle. El 43,8% no tiene obra social, prepaga ni plan estatal.
+- **Migración 2005-2010:** la mayoría de los departamentos perdió población por migración. Goya perdió 2,7 personas cada 100 habitantes y Sauce, 5. Los que más ganaron fueron San Cosme, San Martín, Monte Caseros e Ituzaingó.
+
 ## Estructura
 
 - `src/config.py`: datos de cada municipio (códigos INDEC, centro de la ciudad, municipios del censo 2010). Se elige con la variable de entorno `MUNICIPIO` (por defecto `goya`).

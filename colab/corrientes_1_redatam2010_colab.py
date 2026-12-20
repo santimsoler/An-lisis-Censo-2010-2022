@@ -92,15 +92,26 @@ consultas = {
     "nivel_20a29": ("PERSONA.P09", "PERSONA.P03 >= 20 AND PERSONA.P03 <= 29"),
     "completo_20a29": ("PERSONA.P10", "PERSONA.P03 >= 20 AND PERSONA.P03 <= 29"),
     "computadora_3mas": ("PERSONA.P12", "PERSONA.P03 >= 3"),
+    "pob_0a14": ("PERSONA.P02", "PERSONA.P03 <= 14"),
+    "pob_60mas": ("PERSONA.P02", "PERSONA.P03 >= 60"),
+    "mni_20a29": ("PERSONA.MNI", "PERSONA.P03 >= 20 AND PERSONA.P03 <= 29"),
+    "pob_en_hogares": ("PERSONA.P02", "HOGAR.TOTPERS >= 1"),
+    "pob_nbi": ("PERSONA.P02", "HOGAR.ALGUNBI = 1"),
+    "pob_0a14_nbi": ("PERSONA.P02", "HOGAR.ALGUNBI = 1 AND PERSONA.P03 <= 14"),
 }
 
-# 1) prueba: toda la provincia de una vez. Si la pagina no acepta la provincia entera, se va departamento por departamento
+# 1) prueba: toda la provincia de una vez (si ya estaba de una corrida anterior, no se repite). Si la pagina no acepta la provincia entera, se va departamento por departamento
 SEL_PROV = "PROV 18"
-try:
+if os.path.exists(f"{CARPETA}/prueba_nbi1.csv"):
+    MODO = "provincia"
+elif any("__" in f for f in os.listdir(CARPETA)):
+    MODO = "departamentos"
+else:
+  try:
     t = await correr(programa("HOGAR.NBI1", None, SEL_PROV), "prueba_nbi1")
     print("PRUEBA OK con la provincia entera:", t.shape)
     MODO = "provincia"
-except Exception as e:
+  except Exception as e:
     print("La provincia entera no anduvo (", e, "): voy departamento por departamento (tarda mas)")
     MODO = "departamentos"
 

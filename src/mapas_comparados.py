@@ -33,6 +33,7 @@ def cargar(anio, shp, cod):
     g["radio"] = pd.to_numeric(g[cod], errors="coerce")
     g = g[g.radio // 10000 == M["dpto"]].to_crs(22185).dissolve("radio", aggfunc="first").reset_index()
     g["km2"] = g.geometry.area / 1e6
+    g["geometry"] = g.geometry.simplify(20)         # 20 m: no se nota en el mapa y el PDF pesa mucho menos
     G = g.merge(R, on="radio", how="left")
     G["urbano"] = (G.h_en_cab if "h_en_cab" in G else G.h_en_goya) / G.hogares >= 0.5
     if "TIPO" in G:

@@ -21,11 +21,11 @@ def leer(path):
 def leer_todo(carpeta):
     out = {}
     for f in sorted(glob.glob(os.path.join(carpeta, "*.csv"))):
-        n = os.path.basename(f)[:-4]
+        n = os.path.basename(f)[:-4].split("__")[0]      # nombre__18070.csv: consulta bajada por departamento
         t = leer(f)
         if t is not None:
-            out[n] = t
-    return out
+            out[n] = pd.concat([out[n], t]) if n in out else t
+    return {n: t[~t.index.duplicated()] for n, t in out.items()}
 
 if __name__ == "__main__":
     T = leer_todo(f"{DATA}/redatam2010")
