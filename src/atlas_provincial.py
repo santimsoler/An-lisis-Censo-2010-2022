@@ -92,11 +92,25 @@ with PdfPages(os.path.join(A, f"Atlas_{NOMPROV}_por_departamento.pdf")) as pdf:
             fig.text(0.01, 0.01, "2010: donde vivia hace 5 anos (cuestionario ampliado). 2022: donde vivia hace 5 anos (solo provincia de origen).",
                      fontsize=6.5, color="#444")
             pdf.savefig(fig); plt.close(fig)
+    SA = os.path.join(S, "Salud_acceso_departamentos.csv")
+    if os.path.exists(SA):
+        SA = pd.read_csv(SA, index_col=0)
+        for ind in ["% a mas de 10 km de hospital", "% a mas de 20 km de hospital", "% a mas de 10 km de atencion diaria",
+                    "% a mas de 5 km de sala"]:
+            v = SA[ind]
+            fig, ax = plt.subplots(figsize=(11.7, 8.3))
+            panel(ax, v, "Reds", 0, np.nanmax(v.drop("Provincia", errors="ignore")), f"Salud publica (provincia: {fmt(v.get('Provincia'))})")
+            fig.suptitle(f"{NOMPROV} por departamento: poblacion {ind[2:]} publico", fontsize=13, fontweight="bold")
+            fig.text(0.01, 0.01, "REFES (solo establecimientos publicos), ubicados en su localidad; poblacion 2022 repartida en las construcciones "
+                     "de Overture; distancia en linea recta.", fontsize=6.5, color="#444")
+            pdf.savefig(fig); plt.close(fig)
 
 with pd.ExcelWriter(os.path.join(A, f"Indicadores_{NOMPROV}_por_departamento.xlsx")) as x:
     W[2010].T.to_excel(x, sheet_name="Wisconsin 2010"); W[2022].T.to_excel(x, sheet_name="Wisconsin 2022")
     (W[2022] - W[2010]).T.round(2).to_excel(x, sheet_name="Cambio 2010-2022")
     SO.to_excel(x, sheet_name="Social 2022")
+    if os.path.exists(os.path.join(S, "Salud_acceso_departamentos.csv")):
+        pd.read_csv(os.path.join(S, "Salud_acceso_departamentos.csv"), index_col=0).to_excel(x, sheet_name="Salud publica")
     if os.path.exists(os.path.join(S, "Migracion_departamentos_2010_2022.csv")):
         pd.read_csv(os.path.join(S, "Migracion_departamentos_2010_2022.csv"), index_col=0).to_excel(x, sheet_name="Migracion")
     p = os.path.join(S, "Social_departamentos_cabecera_resto_2022.csv")

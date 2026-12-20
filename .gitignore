@@ -9,3 +9,4 @@ __pycache__/
 .DS_Store
 # OpenStreetMap de los departamentos de la provincia: se reconstruye con colab/corrientes_2_osm_colab.py y src/osm_provincia.py
 data/*/osm/osm_red_vial.json
+salidas/provincias/*/viviendas_localidad_2022.parquet

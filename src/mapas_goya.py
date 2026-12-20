@@ -25,7 +25,7 @@ ANIO = int(sys.argv[1])
 SHP = sys.argv[2]
 OUT = os.environ.get("OUT", SAL)
 PDF = sys.argv[3] if len(sys.argv) > 3 else os.path.join(OUT, f"Mapas_{M['nombre']}_{ANIO}.pdf")
-RASTER = os.environ.get("RASTER", "1" if M.get("dpto") != 18070 else "") == "1"
+RASTER = os.environ.get("RASTER", "") == "1"
 COD = sys.argv[4] if len(sys.argv) > 4 else ("COD_2010" if ANIO == 2010 else "cod_indec")
 
 R = pd.read_csv(os.environ.get("RADIOS", os.path.join(NAC, f"radios{ANIO}.csv")))
@@ -35,6 +35,7 @@ g["radio"] = pd.to_numeric(g[COD], errors="coerce")
 g = g[g.radio // 10000 == M["dpto"]].to_crs(22185)          # POSGAR 2007 faja 5, en metros
 g = g.dissolve("radio", aggfunc="first").reset_index()
 g["km2"] = g.geometry.area / 1e6
+g["geometry"] = g.geometry.simplify(float(os.environ.get("SIMPLIFICAR", "5")))   # metros: no se nota y el PDF pesa menos
 G = g.merge(R, on="radio", how="left")
 # 2010 con censo completo: la tabla del REDATAM todavia no trae la franja 18-64; mientras tanto se toma de la
 # muestra del cuestionario ampliado (expandida, solo radios de la ciudad) y el titulo lo aclara
@@ -187,7 +188,7 @@ def pagina(pdf, tit, sec, uni, sub, urbano, escala):
     fig.legend(handles=hand, title=uni, loc="lower center", ncol=min(4, len(hand)), fontsize=9, title_fontsize=10,
                frameon=False, bbox_to_anchor=(0.5, 0.025))
     fig.text(0.04, 0.008, FUENTE + f" Seccion: {sec}.", fontsize=6.5, color="#444444")
-    pdf.savefig(fig, dpi=170 if RASTER else "figure"); plt.close(fig)
+    pdf.savefig(fig, dpi=int(os.environ.get("RASTER_DPI", 130)) if RASTER else "figure"); plt.close(fig)
     return True
 
 
