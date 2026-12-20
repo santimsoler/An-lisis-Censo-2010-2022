@@ -77,7 +77,7 @@ Las tablas están en `salidas/goya/` y los atlas en PDF, en `atlas/goya/`:
 | `Atlas_2010_metodo_Wisconsin.pdf` | 2010 con el método del estudio (99 páginas) |
 | `Atlas_2022_comparable_2010.pdf` | 2022 en la geografía y con los cortes de 2010 (88 páginas) |
 | `Atlas_2010_metodo_mejorado.pdf` | 2010 por radio, método mejorado (112 páginas; inactividad 18-64 de la muestra y 25-54 del censo completo) |
-| `Atlas_2022_metodo_nuevo.pdf` | 2022 por radio, método nuevo, inactividad de 18 a 64 (94 páginas) |
+| `Atlas_2022_metodo_nuevo.pdf` | 2022 por radio, método nuevo, inactividad 18-64 y 25-54 (94 páginas) |
 | `Comparacion_mapas_Wisconsin_vs_replica_2010.pdf` | Mapas del estudio al lado de la réplica |
 | `Mapas_Goya_comparados_2010_2022.pdf` | 2010 y 2022 lado a lado, misma escala |
 | `Atlas_escolar_Goya_2022.pdf` | Distancia a las escuelas y no asistencia |
