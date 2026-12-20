@@ -1,0 +1,138 @@
+# ===== CELDA 1 - CENSO 2010 COMPLETO (REDATAM INDEC, CPV2010B) - TODA CORRIENTES POR RADIO =====
+# Pegar todo en UNA celda de Colab y ejecutar. Tarda 1 a 2 horas (unas 50 consultas). Si se corta,
+# volver a ejecutar la celda: saltea lo que ya bajo. Al final baja corrientes_redatam2010.zip (pocos MB).
+# Incluye la inactividad de 18 a 64 (total, varones y mujeres), que faltaba para Goya.
+!pip -q install playwright pandas lxml html5lib
+!playwright install --with-deps chromium > /dev/null
+
+import pandas as pd, io, os, json, zipfile
+from playwright.async_api import async_playwright
+CARPETA = "redatam2010_ctes"; os.makedirs(CARPETA, exist_ok=True)
+URL_PROG = "https://redatam.indec.gob.ar/argbin/RpWebStats.exe/CmdSet?BASE=CPV2010B&ITEM=PROGRED&lang=ESP"
+DPTOS = [18007, 18014, 18021, 18028, 18035, 18042, 18049, 18056, 18063, 18070, 18077, 18084, 18091,
+         18098, 18105, 18112, 18119, 18126, 18133, 18140, 18147, 18154, 18161, 18168, 18175]
+
+
+def programa(variable, universo, seleccion):
+    l = ["RUNDEF Job", "    SELECTION INLINE,", "     " + seleccion]
+    if universo:
+        l.append("    UNIVERSE " + universo)
+    l += ["", "TABLE TABLE1", "    AS AREALIST", "    OF RADIO, " + variable]
+    return "\n".join(l)
+
+
+async def correr(prog, nombre, esperar=420):
+    async with async_playwright() as p:
+        nav = await p.chromium.launch()
+        pag = await nav.new_page()
+        await pag.goto(URL_PROG, timeout=180000)
+        await pag.wait_for_timeout(4000)
+        caja = None
+        for fr in pag.frames:
+            if await fr.locator("textarea").count():
+                caja = fr
+                break
+        if caja is None:
+            await nav.close()
+            raise RuntimeError("No encontre la caja del programa")
+        await caja.locator("textarea").first.fill(prog)
+        await caja.locator("input[type=submit], button, input[name=SUBMIT]").first.click()
+        tablas = []
+        for _ in range(esperar // 5):
+            await pag.wait_for_timeout(5000)
+            for fr in pag.frames:
+                try:
+                    h = await fr.content()
+                except Exception:
+                    continue
+                if "Descargar" in h or h.count("<tr") > 20:
+                    try:
+                        tablas += [t for t in pd.read_html(io.StringIO(h)) if len(t) > 5]
+                    except ValueError:
+                        pass
+            if tablas:
+                break
+        if not tablas:
+            await pag.screenshot(path=f"{CARPETA}/{nombre}_error.png", full_page=True)
+        await nav.close()
+    if not tablas:
+        raise RuntimeError("Sin tabla de resultado")
+    t = max(tablas, key=len)
+    t.to_csv(f"{CARPETA}/{nombre}.csv", index=False)
+    return t
+
+
+consultas = {
+    "algunbi": ("HOGAR.ALGUNBI", None), "nbi1_vivienda": ("HOGAR.NBI1", None), "nbi2_sanitarias": ("HOGAR.NBI2", None),
+    "nbi3_hacinamiento": ("HOGAR.NBI3", None), "nbi4_escolar": ("HOGAR.NBI4", None), "nbi5_subsistencia": ("HOGAR.NBI5", None),
+    "conexiones": ("HOGAR.HINCALSERV", None), "hacinamiento_agrupado": ("HOGAR.INDHAC", None),
+    "agua_tenencia": ("HOGAR.H1308", None), "agua_procedencia": ("HOGAR.H1409", None), "bano": ("HOGAR.H1510", None),
+    "desague": ("HOGAR.H1712", None), "heladera": ("HOGAR.H2819A", None), "computadora": ("HOGAR.H2819B", None),
+    "celular": ("HOGAR.H2819C", None), "personas_hogar": ("HOGAR.TOTPERS", None), "tipo_vivienda": ("HOGAR.HV01", None),
+    "hogares_por_vivienda": ("VIVIENDA.TOTHOG", None), "recoleccion": ("VIVIENDA.CC7", None), "transporte": ("VIVIENDA.CC8", None),
+    "pavimento": ("VIVIENDA.CC13", None), "boca_tormenta": ("VIVIENDA.CC14", None), "alumbrado": ("VIVIENDA.CC15", None),
+    "sexo": ("PERSONA.P02", None), "edad_quinquenal": ("PERSONA.EDADQUI", None),
+    "edad_quinq_varones": ("PERSONA.EDADQUI", "PERSONA.P02 = 1"),
+    "condact": ("PERSONA.CONDACT", "PERSONA.P03 >= 14"),
+    "condact_varones": ("PERSONA.CONDACT", "PERSONA.P03 >= 14 AND PERSONA.P02 = 1"),
+    "condact_mujeres": ("PERSONA.CONDACT", "PERSONA.P03 >= 14 AND PERSONA.P02 = 2"),
+    "condact_20a24": ("PERSONA.CONDACT", "PERSONA.P03 >= 20 AND PERSONA.P03 <= 24"),
+    "condact_25a29": ("PERSONA.CONDACT", "PERSONA.P03 >= 25 AND PERSONA.P03 <= 29"),
+    "condact_30a34": ("PERSONA.CONDACT", "PERSONA.P03 >= 30 AND PERSONA.P03 <= 34"),
+    "condact_25a54": ("PERSONA.CONDACT", "PERSONA.P03 >= 25 AND PERSONA.P03 <= 54"),
+    "condact_25a54_varones": ("PERSONA.CONDACT", "PERSONA.P03 >= 25 AND PERSONA.P03 <= 54 AND PERSONA.P02 = 1"),
+    "condact_25a54_mujeres": ("PERSONA.CONDACT", "PERSONA.P03 >= 25 AND PERSONA.P03 <= 54 AND PERSONA.P02 = 2"),
+    "condact_18a64": ("PERSONA.CONDACT", "PERSONA.P03 >= 18 AND PERSONA.P03 <= 64"),
+    "condact_18a64_varones": ("PERSONA.CONDACT", "PERSONA.P03 >= 18 AND PERSONA.P03 <= 64 AND PERSONA.P02 = 1"),
+    "condact_18a64_mujeres": ("PERSONA.CONDACT", "PERSONA.P03 >= 18 AND PERSONA.P03 <= 64 AND PERSONA.P02 = 2"),
+    "alfabetismo_10mas": ("PERSONA.P07", "PERSONA.P03 >= 10"),
+    "asistencia_5a9": ("PERSONA.P08", "PERSONA.P03 >= 5 AND PERSONA.P03 <= 9"),
+    "asistencia_6a12": ("PERSONA.P08", "PERSONA.P03 >= 6 AND PERSONA.P03 <= 12"),
+    "asistencia_10a14": ("PERSONA.P08", "PERSONA.P03 >= 10 AND PERSONA.P03 <= 14"),
+    "nivel_20a29": ("PERSONA.P09", "PERSONA.P03 >= 20 AND PERSONA.P03 <= 29"),
+    "completo_20a29": ("PERSONA.P10", "PERSONA.P03 >= 20 AND PERSONA.P03 <= 29"),
+    "computadora_3mas": ("PERSONA.P12", "PERSONA.P03 >= 3"),
+}
+
+# 1) prueba: toda la provincia de una vez. Si la pagina no acepta la provincia entera, se va departamento por departamento
+SEL_PROV = "PROV 18"
+try:
+    t = await correr(programa("HOGAR.NBI1", None, SEL_PROV), "prueba_nbi1")
+    print("PRUEBA OK con la provincia entera:", t.shape)
+    MODO = "provincia"
+except Exception as e:
+    print("La provincia entera no anduvo (", e, "): voy departamento por departamento (tarda mas)")
+    MODO = "departamentos"
+
+# 2) todas las consultas
+fallas = {}
+for nombre, (var, univ) in consultas.items():
+    if MODO == "provincia":
+        if os.path.exists(f"{CARPETA}/{nombre}.csv"):
+            print("ya estaba", nombre); continue
+        try:
+            t = await correr(programa(var, univ, SEL_PROV), nombre); print("OK ", nombre, t.shape)
+        except Exception as e:
+            fallas[nombre] = str(e)[:200]; print("ERR", nombre, fallas[nombre])
+    else:
+        for d in DPTOS:
+            n = f"{nombre}__{d}"
+            if os.path.exists(f"{CARPETA}/{n}.csv"):
+                continue
+            try:
+                t = await correr(programa(var, univ, f"DPTO {d}"), n); print("OK ", n, t.shape)
+            except Exception as e:
+                fallas[n] = str(e)[:200]; print("ERR", n, fallas[n])
+json.dump(fallas, open(f"{CARPETA}/fallas.json", "w"), indent=1)
+print("consultas con error:", len(fallas), "(si hay, volver a ejecutar la celda)")
+
+with zipfile.ZipFile("corrientes_redatam2010.zip", "w", zipfile.ZIP_DEFLATED) as z:
+    for f in os.listdir(CARPETA):
+        z.write(os.path.join(CARPETA, f), f)
+print("LISTO -> corrientes_redatam2010.zip", round(os.path.getsize("corrientes_redatam2010.zip") / 1e6, 1), "MB")
+from google.colab import files
+try:
+    files.download("corrientes_redatam2010.zip")
+except Exception as e:
+    print("No se pudo bajar automaticamente:", e)
+print("Si no se descarga: icono de carpeta a la izquierda -> corrientes_redatam2010.zip -> tres puntitos -> Descargar")

@@ -17,24 +17,24 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.patches import Patch
 from matplotlib.colors import to_rgba
 from shapely.geometry import box
-from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
+from config import M, SAL, DATA, NAC   # municipio elegido (variable de entorno MUNICIPIO)
 
 SHP10, SHP22 = sys.argv[1], sys.argv[2]
 OUT = os.environ.get("OUT", SAL)
-PDF = sys.argv[3] if len(sys.argv) > 3 else os.path.join(OUT, "Mapas_Goya_comparados_2010_2022.pdf")
+PDF = sys.argv[3] if len(sys.argv) > 3 else os.path.join(OUT, f"Mapas_{M['nombre']}_comparados_2010_2022.pdf")
 CMAP = plt.get_cmap("YlOrRd")
 GRIS_SD, GRIS_FUERA = to_rgba("#9e9e9e"), to_rgba("#eeeeee")
 
 
 def cargar(anio, shp, cod):
-    R = pd.read_csv(os.path.join(OUT, f"radios{anio}.csv"))
+    R = pd.read_csv(os.environ.get(f"RADIOS{anio}", os.path.join(NAC, f"radios{anio}.csv")))
     R = R[R.dpto == M["dpto"]]
     g = gpd.read_file(shp)
     g["radio"] = pd.to_numeric(g[cod], errors="coerce")
     g = g[g.radio // 10000 == M["dpto"]].to_crs(22185).dissolve("radio", aggfunc="first").reset_index()
     g["km2"] = g.geometry.area / 1e6
     G = g.merge(R, on="radio", how="left")
-    G["urbano"] = G.h_en_goya / G.hogares >= 0.5
+    G["urbano"] = (G.h_en_cab if "h_en_cab" in G else G.h_en_goya) / G.hogares >= 0.5
     if "TIPO" in G:
         G["urbano"] = G.urbano & (G.TIPO == "U")
 
@@ -68,7 +68,8 @@ def ind(G, anio):
         "Hogares con computadora (%)": p("h_compu", "hogares"),
         "Poblacion de 20 a 29 anos con secundario completo o mas (%)": p("sec20_29", "p20_29"),
         "Tasa de desocupacion, 14 anos y mas (%)": 100 * G.desoc14m / (G.ocup14m + G.desoc14m),
-        "Poblacion de 25 a 54 anos no economicamente activa (%)": p("inac25_54", "p25_54"),
+        "Poblacion de 18 a 64 anos no economicamente activa (%)": p("inac18_64", "p18_64") if "inac18_64" in G else np.nan * G.pob,
+        "Poblacion de 25 a 54 anos no economicamente activa (%) (criterio Wisconsin)": p("inac25_54", "p25_54"),
     }
 
 
@@ -86,7 +87,7 @@ with PdfPages(PDF) as pdf:
         col = [CMAP(0.15 + 0.8 * i / max(n - 1, 1)) for i in range(n)]
         for escala in ["ciudad", "departamento"]:
             fig, axes = plt.subplots(1, 2, figsize=(11.7, 8.3))
-            fig.suptitle(f"{tit}\nGoya - {escala} - Censo 2010 y Censo 2022 (misma escala)", fontsize=13, fontweight="bold")
+            fig.suptitle(f"{tit}\n{M['nombre']} - {escala} - Censo 2010 y Censo 2022 (misma escala)", fontsize=13, fontweight="bold")
             for j, anio in enumerate([2010, 2022]):
                 Gd = G[anio].copy(); Gd["_v"] = (v10 if anio == 2010 else v22).to_numpy()
                 k = np.clip(np.searchsorted(br, Gd._v, side="right") - 1, 0, n - 1)

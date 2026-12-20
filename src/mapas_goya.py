@@ -19,15 +19,16 @@ from matplotlib.colors import to_rgba
 from shapely.geometry import box
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from capas_osm import fondo
-from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
+from config import M, SAL, DATA, NAC   # municipio elegido (variable de entorno MUNICIPIO)
 
 ANIO = int(sys.argv[1])
 SHP = sys.argv[2]
 OUT = os.environ.get("OUT", SAL)
-PDF = sys.argv[3] if len(sys.argv) > 3 else os.path.join(OUT, f"Mapas_Goya_{ANIO}.pdf")
+PDF = sys.argv[3] if len(sys.argv) > 3 else os.path.join(OUT, f"Mapas_{M['nombre']}_{ANIO}.pdf")
+RASTER = os.environ.get("RASTER", "1" if M.get("dpto") != 18070 else "") == "1"
 COD = sys.argv[4] if len(sys.argv) > 4 else ("COD_2010" if ANIO == 2010 else "cod_indec")
 
-R = pd.read_csv(os.environ.get("RADIOS", os.path.join(OUT, f"radios{ANIO}.csv")))
+R = pd.read_csv(os.environ.get("RADIOS", os.path.join(NAC, f"radios{ANIO}.csv")))
 R = R[R.dpto == M["dpto"]].copy()
 g = gpd.read_file(SHP)
 g["radio"] = pd.to_numeric(g[COD], errors="coerce")
@@ -38,18 +39,18 @@ G = g.merge(R, on="radio", how="left")
 # 2010 con censo completo: la tabla del REDATAM todavia no trae la franja 18-64; mientras tanto se toma de la
 # muestra del cuestionario ampliado (expandida, solo radios de la ciudad) y el titulo lo aclara
 NOTA1864 = ""
-_m = os.path.join(OUT, "radios2010.csv")
+_m = os.path.join(NAC, "radios2010.csv")
 if ANIO == 2010 and "inac18_64" not in G and os.path.exists(_m):
     _c = ["p18_64", "inac18_64", "v18_64", "vinac18_64", "m18_64", "minac18_64"]
     _s = pd.read_csv(_m)[["radio"] + _c]
     G = G.merge(_s, on="radio", how="left"); NOTA1864 = " (muestra del cuestionario ampliado)"
-G["urbano"] = G.h_en_goya / G.hogares >= 0.5
+G["urbano"] = (G.h_en_cab if "h_en_cab" in G else G.h_en_goya) / G.hogares >= 0.5
 if "TIPO" in G:                              # 2022: el shapefile marca el tipo de radio (U urbano, M mixto, R rural)
     G["urbano"] = G.urbano & (G.TIPO == "U")
 
 # radios sin hogares en la muestra (2010): son urbanos si caen dentro de la mancha de los radios urbanos
 _mancha = G[G.urbano].union_all().convex_hull
-_sd = G.hogares.isna() | (G.hogares == 0) | G.h_en_goya.isna()
+_sd = G.hogares.isna() | (G.hogares == 0) | G.hogares.isna()
 G.loc[_sd & G.geometry.representative_point().within(_mancha), "urbano"] = True
 LIMITE = G.union_all().buffer(500)
 _b = G[G.urbano].total_bounds
@@ -174,7 +175,9 @@ def pagina(pdf, tit, sec, uni, sub, urbano, escala):
         G.dissolve().boundary.plot(ax=ax, color="black", linewidth=1.0, zorder=10)
         ax.set_xlim(xa, xb); ax.set_ylim(ya, yb)
     ax.set_axis_off()
-    fig.suptitle(textwrap.fill(tit, 62) + f"\nGoya - {escala} - Censo {ANIO}", fontsize=14, fontweight="bold", y=0.97)
+    if RASTER:      # el mapa va como imagen (los textos siguen siendo texto): el PDF pesa la decima parte
+        ax.set_rasterization_zorder(11.5)
+    fig.suptitle(textwrap.fill(tit, 62) + f"\n{M['nombre']} - {escala} - Censo {ANIO}", fontsize=14, fontweight="bold", y=0.97)
     hand = [Patch(facecolor=c, edgecolor="#4d4d4d", label=f"{fmt(br[i])} a {fmt(br[i + 1])}") for i, c in enumerate(col)]
     if sd[~fuera].any():
         hand.append(Patch(facecolor=GRIS_SD, edgecolor="#4d4d4d", hatch="///" if urbano else None,
@@ -184,7 +187,7 @@ def pagina(pdf, tit, sec, uni, sub, urbano, escala):
     fig.legend(handles=hand, title=uni, loc="lower center", ncol=min(4, len(hand)), fontsize=9, title_fontsize=10,
                frameon=False, bbox_to_anchor=(0.5, 0.025))
     fig.text(0.04, 0.008, FUENTE + f" Seccion: {sec}.", fontsize=6.5, color="#444444")
-    pdf.savefig(fig); plt.close(fig)
+    pdf.savefig(fig, dpi=170 if RASTER else "figure"); plt.close(fig)
     return True
 
 

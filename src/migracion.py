@@ -16,12 +16,13 @@ Uso: python3 migracion.py   (necesita salida/nbi_hogar2010.parquet y nbi_hogar20
 import os, zipfile
 import numpy as np
 import pandas as pd
-from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
+from config import M, SAL, DATA, NAC   # municipio elegido (variable de entorno MUNICIPIO)
 
 RAW = os.environ.get("RAW", "data/censo_raw")
 OUT = os.environ.get("OUT", SAL)
 GOYA, CTES = M["dpto"], M["prov"]
-GOYA_MUN = M["municipios_2010"]   # municipios de Goya y Carolina (codigo de p10 en 2010)
+GOYA_MUN = M["municipios_2010"]
+N = M["nombre"]   # municipios de Goya y Carolina (codigo de p10 en 2010)
 
 
 def municipios():
@@ -52,11 +53,11 @@ def personas(anio, cols, filtro):
     """Lee persona.csv por partes y se queda con las filas que cumplen filtro(df)."""
     z = zipfile.ZipFile(f"{RAW}/ARG{anio}.zip")
     sep = ";" if anio == 2010 else ","
-    H = pd.read_parquet(f"{OUT}/nbi_hogar{anio}.parquet")
+    H = pd.read_parquet(f"{NAC}/nbi_hogar{anio}.parquet")
     n = int(H.hogar_ref_id.max()) + 1
     m_radio = np.full(n, -1, np.int64); m_radio[H.hogar_ref_id] = H.radio
     m_nbi = np.zeros(n, np.int8); m_nbi[H.hogar_ref_id] = H.nbi
-    m_city = np.zeros(n, np.int8); m_city[H.hogar_ref_id] = H.en_goya
+    m_city = np.zeros(n, np.int8); m_city[H.hogar_ref_id] = H.en_cab if "en_cab" in H else H.en_goya
     m_w = np.ones(n)
     if anio == 2010:
         ho = pd.read_csv(z.open("hogar.csv"), sep=sep, usecols=["hogar_ref_id", "exph"])
@@ -143,34 +144,34 @@ lle_ciudad22 = P22[(P22.dpto == GOYA) & (P22.ciudad == 1) & P22.p17.isin([2, 3, 
 
 # ===================================================================== tablas
 perf = pd.DataFrame({
-    "2010 se fueron de Goya": perfil(sal10, 2010),
-    "2010 llegaron a Goya": perfil(lle10, 2010),
-    "2010 no migrantes Goya": perfil(que10, 2010),
-    "2022 llegaron a Goya": perfil(lle22, 2022),
-    "2022 no migrantes Goya": perfil(que22, 2022),
+    f"2010 se fueron de {N}": perfil(sal10, 2010),
+    f"2010 llegaron a {N}": perfil(lle10, 2010),
+    f"2010 no migrantes {N}": perfil(que10, 2010),
+    f"2022 llegaron a {N}": perfil(lle22, 2022),
+    f"2022 no migrantes {N}": perfil(que22, 2022),
     "2022 se fueron de Corrientes": perfil(salct22, 2022),
 }).round(1)
 
 res = pd.Series({
-    "2010: vivian en Goya o Carolina en 2005 y viven en otro dpto": sal10.w.sum(),
+    f"2010: vivian en {N} en 2005 y viven en otro dpto": sal10.w.sum(),
     "   2010 - en otro dpto de Corrientes": sal10[sal10.prov == CTES].w.sum(),
     "   2010 - en otra provincia": sal10[sal10.prov != CTES].w.sum(),
-    "2010: viven en dpto Goya y en 2005 vivian en otro lugar": lle10.w.sum(),
+    f"2010: viven en dpto {N} y en 2005 vivian en otro lugar": lle10.w.sum(),
     "   2010 - de otro dpto de Corrientes": lle10[lle10.p09m == 2].w.sum(),
     "   2010 - de otra provincia": lle10[lle10.p09m.isin([3, 4, 5])].w.sum(),
     "   2010 - de otro pais": lle10[lle10.p09m == 6].w.sum(),
-    "2010: saldo migratorio dpto Goya (llegaron - se fueron, sin exterior)": lle10[lle10.p09m != 6].w.sum() - sal10.w.sum(),
+    f"2010: saldo migratorio dpto {N} (llegaron - se fueron, sin exterior)": lle10[lle10.p09m != 6].w.sum() - sal10.w.sum(),
     "2010: salieron de Corrientes a otra provincia": salct10.w.sum(),
-    "2010: parte de Goya en esa salida (%)": 100 * share_goya,
-    "2022: viven en dpto Goya y hace 5 anos vivian en otro lugar": lle22.w.sum(),
+    f"2010: parte de {N} en esa salida (%)": 100 * share_goya,
+    f"2022: viven en dpto {N} y hace 5 anos vivian en otro lugar": lle22.w.sum(),
     "   2022 - de otra localidad de Corrientes (incluye otras del propio dpto)": lle22[lle22.p17 == 2].w.sum(),
     "   2022 - de otra provincia": lle22[lle22.p17 == 3].w.sum(),
     "   2022 - de otro pais": lle22[lle22.p17 == 4].w.sum(),
-    "2022: de ellos, viven en la ciudad de Goya": lle_ciudad22.w.sum(),
+    f"2022: de ellos, viven en la ciudad de {M['cabecera']}": lle_ciudad22.w.sum(),
     "2022: salieron de Corrientes a otra provincia": salct22.w.sum(),
     "2022: % de los que vinieron de otra provincia sin provincia declarada (pais)": 100 * ign22,
     "2022: salieron de Corrientes a otra provincia, corregido por no declarados": salct22.w.sum() / (1 - ign22),
-    "2022: ESTIMADO salidos de Goya a otra provincia (parte de Goya de 2010, corregido)": salct22.w.sum() / (1 - ign22) * share_goya,
+    f"2022: ESTIMADO salidos de {N} a otra provincia (parte de {N} de 2010, corregido)": salct22.w.sum() / (1 - ign22) * share_goya,
     "Nacidos en Corrientes que viven en otra provincia 2010": P10[(P10.p08n == CTES) & (P10.prov != CTES)].w.sum(),
     "Nacidos en Corrientes que viven en otra provincia 2022": P22[(P22.p14 == CTES) & (P22.prov != CTES)].w.sum(),
 }).round(0)
@@ -197,16 +198,16 @@ dest22p = destinos(salct22, n22, "prov")
 pd.set_option("display.width", 220); pd.set_option("display.max_columns", 20)
 with open(f"{OUT}/migracion_resumen.txt", "w") as f:
     for tit, t in [("RESUMEN", res.to_frame("personas")), ("PERFILES", perf),
-                   ("2010 - A donde se fueron los que vivian en Goya en 2005 (departamentos)", dest10),
+                   (f"2010 - A donde se fueron los que vivian en {N} en 2005 (departamentos)", dest10),
                    ("2010 - A donde se fueron (provincias)", dest10p),
-                   ("2010 - De donde vinieron los que llegaron a Goya (provincias)", orig10p),
+                   (f"2010 - De donde vinieron los que llegaron a {N} (provincias)", orig10p),
                    ("2010 - Los que vinieron de otro municipio de Corrientes", orig10),
-                   ("2022 - De que provincia vinieron los que llegaron a Goya", orig22),
+                   (f"2022 - De que provincia vinieron los que llegaron a {N}", orig22),
                    ("2022 - A donde se fueron los que vivian en Corrientes en 2017 (departamentos)", dest22),
                    ("2022 - A donde se fueron los que vivian en Corrientes en 2017 (provincias)", dest22p)]:
         f.write(f"\n=== {tit}\n{t.to_string()}\n")
 print(open(f"{OUT}/migracion_resumen.txt").read())
-with pd.ExcelWriter(f"{OUT}/Migracion_Goya_2010_2022.xlsx") as xw:
+with pd.ExcelWriter(f"{OUT}/Migracion_{N}_2010_2022.xlsx") as xw:
     res.to_frame("personas").to_excel(xw, "Resumen")
     perf.to_excel(xw, "Perfiles")
     dest10.to_excel(xw, "2010 destinos dpto"); dest10p.to_excel(xw, "2010 destinos prov")

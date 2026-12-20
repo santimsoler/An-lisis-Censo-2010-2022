@@ -82,7 +82,17 @@ else:
     ENT = {}                                       # el censo 2022 no releva el entorno
     VIV_NBI = [3, 5, 6, 7]          # casilla, pieza inquilinato/hotel/pension, local no construido, movil
     VIV_PREC = [2, 3, 5, 6, 7]
+# cabecera de cada departamento del pais: la localidad con mas viviendas (sin la zona rural, codigo terminado en 000).
+# en_cab marca las viviendas que estan en la cabecera de su departamento (para Goya coincide con en_goya)
+_loc = vi["local"] if ANIO == 2010 else vi["codloc"]
+_dp = pd.Series(radios[vi.rix.to_numpy()] // (10000 if ANIO == 2010 else 10000), index=vi.index)
+_t = pd.DataFrame({"dp": _dp, "loc": _loc})
+_t = _t[(_t["loc"] > 0) & (_t["loc"] % 1000 != 0)]
+CAB = _t.groupby(["dp", "loc"]).size().reset_index(name="n").sort_values("n").groupby("dp").tail(1).set_index("dp")["loc"]
+vi["en_cab"] = _loc.to_numpy() == _dp.map(CAB).fillna(-9).to_numpy()
+CAB.rename("codloc_cabecera").to_csv(os.path.join(OUT, f"cabeceras{ANIO}.csv"))
 m_v_rix = mapa(vi.vivienda_ref_id, vi.rix)
+m_v_cab = mapa(vi.vivienda_ref_id, vi.en_cab.astype(np.int64))
 m_v_tipo = mapa(vi.vivienda_ref_id, vi.v01)
 m_v_goya = mapa(vi.vivienda_ref_id, vi.en_goya.astype(np.int64))
 m_v_ent = {k: mapa(vi.vivienda_ref_id, (vi[c] == 1).astype(np.int64)) for k, c in ENT.items()}
@@ -225,6 +235,7 @@ hs["nbi"] = hs[["hac", "viv_nbi", "san", "esc", "sub"]].any(axis=1)
 for k in ENT:
     hs["ent_" + k] = m_v_ent[k][hs.vivienda_ref_id] == 1
 hs["en_goya"] = m_v_goya[hs.vivienda_ref_id] == 1
+hs["en_cab"] = m_v_cab[hs.vivienda_ref_id] == 1
 hs["agua_dentro"], hs["agua_terreno"], hs["agua_fuera"] = agua_dentro == 1, agua_dentro == 2, agua_dentro == 3
 for k, v in {"red": 1, "bomba_motor": 2, "bomba_manual": 3, "pozo": 4}.items():
     hs["proc_" + k] = agua_red == v
@@ -247,7 +258,7 @@ vv = hs.groupby("vivienda_ref_id").agg(nhog=("hogar_ref_id", "size"), w=("w", "f
 R["viviendas"] = np.bincount(vv.rix, vv.w, NR)
 R["viv_2mas_hog"] = np.bincount(vv.rix, vv.w * (vv.nhog >= 2), NR)
 R["pers_hog"] = np.bincount(rix, w * hs.npers.to_numpy(), NR)
-ind = ["en_goya", "celular"] + ["ent_" + k for k in ENT] + ["nbi", "viv_nbi", "viv_prec", "san", "hac", "esc", "sub", "sub_sin_ocup", "heladera", "compu",
+ind = ["en_goya", "en_cab", "celular"] + ["ent_" + k for k in ENT] + ["nbi", "viv_nbi", "viv_prec", "san", "hac", "esc", "sub", "sub_sin_ocup", "heladera", "compu",
        "agua_dentro", "agua_terreno", "agua_fuera", "proc_red", "proc_bomba_motor", "proc_bomba_manual",
        "proc_pozo", "proc_otra", "des_cloaca", "des_camara", "des_pozo_ciego", "des_hoyo", "con_inodoro",
        "incal_sat", "incal_bas", "incal_insuf"]
@@ -262,63 +273,9 @@ R.to_csv(os.path.join(OUT, f"radios{ANIO}.csv"), index=False)
 
 
 # ---------------------------------------------------------------- resumen
-def tabla(R):
-    pct = lambda a, b: 100 * a / b
-    t = {}
-    t["Poblacion total"] = R.pob
-    t["% poblacion 0 a 14 anos"] = pct(R.p0_14, R.pob)
-    t["% poblacion 60 anos y mas"] = pct(R.p60m, R.pob)
-    t["% poblacion 65 anos y mas"] = pct(R.p65m, R.pob)
-    t["% varones"] = pct(R.varones, R.pob)
-    t["% mujeres"] = pct(R.mujeres, R.pob)
-    t["Tasa de analfabetismo (10 anos y mas)"] = pct(R.analf10m, R.p10m)
-    t["% 3 anos y mas que utiliza computadora"] = pct(R.usacomp3m, R.p3m)
-    t["% 3 anos y mas que utiliza computadora (sobre respuestas)"] = pct(R.usacomp3m, R.p3m_resp)
-    t["% 20-29 con secundario completo o mas"] = pct(R.sec20_29, R.p20_29)
-    t["% 20-29 con secundario completo (maximo nivel)"] = pct(R.secsolo20_29, R.p20_29)
-    t["Hogares con NBI"] = pct(R.h_nbi, R.hogares)
-    t["  vivienda inadecuada"] = pct(R.h_viv_nbi, R.hogares)
-    t["  vivienda precaria (con rancho)"] = pct(R.h_viv_prec, R.hogares)
-    t["  condiciones sanitarias inadecuadas"] = pct(R.h_san, R.hogares)
-    t["  hacinamiento critico"] = pct(R.h_hac, R.hogares)
-    t["  asistencia escolar"] = pct(R.h_esc, R.hogares)
-    t["  capacidad de subsistencia"] = pct(R.h_sub, R.hogares)
-    t["  capacidad de subsistencia (con hogares sin ocupados)"] = pct(R.h_sub_sin_ocup, R.hogares)
-    if "h_of_nbi_tot" in R:
-        t["Hogares con NBI (INDEC 2022)"] = pct(R.h_of_nbi_tot, R.hogares)
-        t["  vivienda (INDEC 2022)"] = pct(R.h_of_nbi_viv, R.hogares)
-        t["  sanitarias (INDEC 2022)"] = pct(R.h_of_nbi_san, R.hogares)
-        t["  hacinamiento (INDEC 2022)"] = pct(R.h_of_nbi_hac, R.hogares)
-        t["  asistencia escolar (INDEC 2022)"] = pct(R.h_of_nbi_esc, R.hogares)
-        t["  subsistencia (INDEC 2022)"] = pct(R.h_of_nbi_sub, R.hogares)
-    t["Tasa de desocupacion"] = pct(R.desoc14m, R.ocup14m + R.desoc14m)
-    t["Tasa de empleo"] = pct(R.ocup14m, R.p14m)
-    t["Tasa de actividad"] = pct(R.ocup14m + R.desoc14m, R.p14m)
-    t["Personas por vivienda"] = R.pers_hog / R.viviendas
-    t["Hogares por vivienda"] = R.hogares / R.viviendas
-    t["Conexiones: satisfactoria"] = pct(R.h_incal_sat, R.hogares)
-    t["Conexiones: basica"] = pct(R.h_incal_bas, R.hogares)
-    t["Conexiones: insuficiente"] = pct(R.h_incal_insuf, R.hogares)
-    t["Agua por caneria dentro de la vivienda"] = pct(R.h_agua_dentro, R.hogares)
-    t["Agua fuera de la vivienda, dentro del terreno"] = pct(R.h_agua_terreno, R.hogares)
-    t["Agua fuera del terreno"] = pct(R.h_agua_fuera, R.hogares)
-    t["Agua de red publica"] = pct(R.h_proc_red, R.hogares)
-    t["Perforacion con bomba a motor"] = pct(R.h_proc_bomba_motor, R.hogares)
-    t["Perforacion con bomba manual"] = pct(R.h_proc_bomba_manual, R.hogares)
-    t["Pozo"] = pct(R.h_proc_pozo, R.hogares)
-    t["Cisterna, lluvia, rio u otra"] = pct(R.h_proc_otra, R.hogares)
-    t["Desague a red publica (cloaca) [hogares con inodoro]"] = pct(R.h_des_cloaca, R.h_con_inodoro)
-    t["Desague a camara septica y pozo ciego"] = pct(R.h_des_camara, R.h_con_inodoro)
-    t["Desague solo a pozo ciego"] = pct(R.h_des_pozo_ciego, R.h_con_inodoro)
-    t["Desague a hoyo, excavacion, etc."] = pct(R.h_des_hoyo, R.h_con_inodoro)
-    t["Hogares con heladera"] = pct(R.h_heladera, R.hogares)
-    t["Hogares con computadora"] = pct(R.h_compu, R.hogares)
-    t["Viviendas con 2 o mas hogares"] = pct(R.viv_2mas_hog, R.viviendas)
-    if ANIO == 2022:   # preguntas que el censo 2022 no hizo
-        for k in ["Tasa de analfabetismo (10 anos y mas)", "% 3 anos y mas que utiliza computadora",
-                  "% 3 anos y mas que utiliza computadora (sobre respuestas)", "Hogares con heladera"]:
-            t[k] = np.nan
-    return pd.Series(t)
+import indicadores_wisconsin as _iw
+_iw.ANIO = ANIO
+tabla = _iw.tabla
 
 
 if __name__ == "__main__":
@@ -337,5 +294,6 @@ if os.environ.get("NBI_HOGAR"):
     nb = hs["of_nbi_tot"] if ANIO == 2022 else hs["nbi"]
     pd.DataFrame({"hogar_ref_id": hs.hogar_ref_id.to_numpy(), "nbi": nb.to_numpy().astype(np.int8),
                   "radio": radios[hs.rix.to_numpy()] if "rix" in hs else -1,
-                  "en_goya": hs.en_goya.to_numpy().astype(np.int8)}).to_parquet(os.path.join(OUT, f"nbi_hogar{ANIO}.parquet"))
+                  "en_goya": hs.en_goya.to_numpy().astype(np.int8),
+                  "en_cab": hs.en_cab.to_numpy().astype(np.int8)}).to_parquet(os.path.join(OUT, f"nbi_hogar{ANIO}.parquet"))
     print("NBI por hogar guardado")
