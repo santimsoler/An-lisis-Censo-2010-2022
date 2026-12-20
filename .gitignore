@@ -1,0 +1,8 @@
+data/censo_raw/
+salidas/*.parquet
+salidas/*.gpkg
+salidas/radios2010.csv
+salidas/radios2022.csv
+salidas/*.pdf
+__pycache__/
+.DS_Store

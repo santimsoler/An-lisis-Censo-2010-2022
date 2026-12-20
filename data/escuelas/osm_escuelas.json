@@ -1,0 +1,5979 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-20T01:01:47Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2021024100,
+  "lat": -29.1487670,
+  "lon": -59.2624660,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "1299",
+    "addr:postcode": "3450",
+    "addr:street": "Bartolomé Mitre",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela Especial 2",
+    "operator:type": "public",
+    "ref:cue": "180019600"
+  }
+},
+{
+  "type": "node",
+  "id": 2021634348,
+  "lat": -28.9300499,
+  "lon": -59.0663681,
+  "tags": {
+    "addr:city": "Colonia San José",
+    "addr:full": "Ruta Provincial 81",
+    "addr:postcode": "3440",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Primaria 722",
+    "operator:type": "public",
+    "ref:cue": "180083600"
+  }
+},
+{
+  "type": "node",
+  "id": 2035754417,
+  "lat": -28.8089750,
+  "lon": -59.0926909,
+  "tags": {
+    "addr:city": "Colonia General Ferre",
+    "addr:postcode": "3440",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 80",
+    "official_name": "Escuela Primaria 80",
+    "operator:type": "public",
+    "ref:cue": "180079400"
+  }
+},
+{
+  "type": "node",
+  "id": 2415594902,
+  "lat": -29.3387592,
+  "lon": -58.6070488,
+  "tags": {
+    "addr:city": "Perugorria",
+    "addr:postcode": "3461",
+    "addr:street": "Constitución",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Primaria 38 José Maria Paz",
+    "operator:type": "public",
+    "ref:cue": "180032400"
+  }
+},
+{
+  "type": "node",
+  "id": 2672373320,
+  "lat": -29.3417499,
+  "lon": -59.9671430,
+  "tags": {
+    "addr:city": "Malabrigo",
+    "addr:housenumber": "811",
+    "addr:postcode": "3572",
+    "addr:street": "2 de Julio",
+    "amenity": "school",
+    "name": "Escuela de Educación Secundaria Orientada Part. Inc. Nro 2057 San José De Calasanz",
+    "operator:type": "public",
+    "ref:cue": "820151400",
+    "short_name": "E.E.S. Nº 2057"
+  }
+},
+{
+  "type": "node",
+  "id": 2672373329,
+  "lat": -29.3492270,
+  "lon": -59.9679853,
+  "tags": {
+    "addr:city": "Malabrigo",
+    "addr:housenumber": "1408",
+    "addr:postcode": "3572",
+    "addr:street": "San Martín",
+    "amenity": "school",
+    "name": "Escuela de Educación Secundaria Orientada 232 Martín Miguel De Güemes",
+    "operator:type": "public",
+    "ref:cue": "820151300",
+    "short_name": "E.E.S. Nº 232"
+  }
+},
+{
+  "type": "node",
+  "id": 2672373330,
+  "lat": -29.3494929,
+  "lon": -59.9668556,
+  "tags": {
+    "addr:city": "Malabrigo",
+    "addr:housenumber": "1420",
+    "addr:postcode": "3572",
+    "addr:street": "Moreno",
+    "amenity": "school",
+    "name": "Escuela Part. Inc. Nro 1128 Nuestra Señora De Guadalupe",
+    "operator:type": "private",
+    "ref:cue": "820151500"
+  }
+},
+{
+  "type": "node",
+  "id": 3451896063,
+  "lat": -29.1967094,
+  "lon": -59.6665259,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housenumber": "Bº 3era Brigada aerea",
+    "addr:postcode": "S3560",
+    "addr:street": "Ruta 11 y Raúl Carussi",
+    "amenity": "school",
+    "email": "prim6380_reconquista@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela Nº 6380 Teniente Luis Candelaria",
+    "operator": "Pini S",
+    "phone": "438039"
+  }
+},
+{
+  "type": "node",
+  "id": 3454919234,
+  "lat": -29.1508954,
+  "lon": -59.6430839,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housenumber": "1281",
+    "addr:postcode": "S3560",
+    "addr:street": "San Martín",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Manuel Obligado",
+    "phone": "+54 3482 42 0496"
+  }
+},
+{
+  "type": "node",
+  "id": 3456702068,
+  "lat": -29.1452022,
+  "lon": -59.6452405,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housenumber": "776",
+    "addr:postcode": "S3560",
+    "addr:street": "General Obligado",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Bernardino Rivadavia",
+    "phone": "+54 3482 42 0264"
+  }
+},
+{
+  "type": "node",
+  "id": 3581344408,
+  "lat": -29.1503165,
+  "lon": -59.6491607,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housenumber": "980",
+    "addr:postcode": "S3560",
+    "addr:street": "Freyre",
+    "amenity": "school",
+    "email": "prim6044_reconquista@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela Nº 6044 \"Ciudad de Reconquista\"",
+    "operator": "Otilia Sara Trosch",
+    "phone": "+54 3482 429054"
+  }
+},
+{
+  "type": "node",
+  "id": 3593538338,
+  "lat": -29.1459509,
+  "lon": -59.2538653,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:postcode": "3450",
+    "addr:street": "Juan XXIII",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 601 Oscar Moran",
+    "official_name": "Escuela 601 Oscar A. Moran",
+    "operator:type": "public",
+    "ref:cue": "180108400"
+  }
+},
+{
+  "type": "node",
+  "id": 3598420458,
+  "lat": -28.9467952,
+  "lon": -59.5632497,
+  "tags": {
+    "addr:city": "Guadalupe Norte",
+    "addr:postcode": "S3574",
+    "addr:street": "calle 8 esquina 19",
+    "amenity": "school",
+    "education": "school",
+    "name": "Escuela Nº 6.147 \"Colonizadores del Norte Santafesino\"",
+    "note": "Escuela Provincial, con Nivel Inicial y Nivel Primario completo. Cumplió su Centenario el 11 de marzo de 2011. Escuela de segunda categoría con un cargo de dirección y otro de vice dirección.",
+    "phone": "+54 3482 49 8242"
+  }
+},
+{
+  "type": "node",
+  "id": 3730680966,
+  "lat": -29.1428836,
+  "lon": -59.6462861,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housename": "EPI N° 1033",
+    "addr:housenumber": "842",
+    "addr:postcode": "S3560",
+    "addr:street": "Iturraspe",
+    "amenity": "school",
+    "description": "Escuela Primaria Diurna",
+    "name": "Colegio San José"
+  }
+},
+{
+  "type": "node",
+  "id": 3732363567,
+  "lat": -29.9108692,
+  "lon": -59.8275675,
+  "tags": {
+    "addr:city": "Alejandra",
+    "addr:housenumber": "1357",
+    "addr:postcode": "3051",
+    "addr:street": "9 de julio",
+    "amenity": "school",
+    "email": "sec249_alejandra@santafe.edu.ar",
+    "name": "Almirante Brown",
+    "ref:cue": "820315400"
+  }
+},
+{
+  "type": "node",
+  "id": 3732363569,
+  "lat": -29.9092561,
+  "lon": -59.8298361,
+  "tags": {
+    "addr:city": "Alejandra",
+    "addr:housenumber": "1561",
+    "addr:postcode": "3051",
+    "addr:street": "Thomas Moore",
+    "amenity": "kindergarten",
+    "name": "Jardín de Infantes Nro 176 Maria Montessori",
+    "ref:cue": "820156500"
+  }
+},
+{
+  "type": "node",
+  "id": 3735330486,
+  "lat": -29.1654731,
+  "lon": -59.6551512,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housenumber": "2796",
+    "addr:postcode": "S3560",
+    "addr:street": "Bolívar",
+    "amenity": "school",
+    "isced": "primary",
+    "name": "Escuela nº 1236",
+    "note": "NIVEL INICIAL PARA NIÑOS DE 5 AÑOS CON SEGURAS INSTALACIONES Y DOCENTES EN PERMANENTE ACTUALIZACIÓN",
+    "operator": "Martalas"
+  }
+},
+{
+  "type": "node",
+  "id": 3735347467,
+  "lat": -29.5028862,
+  "lon": -59.7479298,
+  "tags": {
+    "addr:city": "Romang",
+    "addr:housenumber": "1323",
+    "addr:postcode": "S3555",
+    "addr:street": "25 de Mayo",
+    "amenity": "school",
+    "building:levels": "1",
+    "name": "Escuela 545 Fiscal Doctor José de Amenábar",
+    "phone": "+54 3482 49 6151",
+    "ref:cue": "820314900"
+  }
+},
+{
+  "type": "node",
+  "id": 3735356928,
+  "lat": -29.5032485,
+  "lon": -59.7481079,
+  "tags": {
+    "addr:city": "Romang",
+    "addr:housenumber": "1383",
+    "addr:postcode": "3555",
+    "addr:street": "25 de Mayo",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela de EducaciónTécnico Profesional Y Secundaria Orientada 314",
+    "official_name": "Escuela de EducaciónTénico Profesional Y Secundaria Orientada Nº 314",
+    "operator:type": "public",
+    "ref:cue": "820315100",
+    "short_name": "EDEM 314"
+  }
+},
+{
+  "type": "node",
+  "id": 3812767157,
+  "lat": -29.1538248,
+  "lon": -59.7163065,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:postcode": "3560",
+    "addr:street": "Calle Vecinal s/n",
+    "amenity": "school",
+    "education": "school",
+    "isced:level": "1",
+    "name": "Escuela 371 Manuel Belgrano",
+    "note": "ES UNA ESCUELA PRIMARIA BILINGÜE, UBICADA EN LAS AFUERAS DE LA CIUDAD. EN UN PRINCIPIO ERA UNA COLONIA DE RECONQUISTA Y LUEGO PASÓ A SER UN BARRIO DE DICHA CIUDAD. COMPARTE EDIFICIO CON EL ANEXO 2.295 CON UN 1° Y 2° AÑO DEPENDIENTES DE LA ESCUELA Nº 295.",
+    "official_name": "Escuela Nº 371 Manuel Belgrano",
+    "operator:type": "public",
+    "ref:cue": "820323600"
+  }
+},
+{
+  "type": "node",
+  "id": 3813709639,
+  "lat": -29.1503779,
+  "lon": -59.6488076,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housenumber": "950",
+    "addr:postcode": "S3560",
+    "addr:street": "Freyre",
+    "amenity": "kindergarten",
+    "building": "school",
+    "email": "jardin61_reconquista@santafe.edu.ar",
+    "name": "JIN Nº 61 Conrado Nalé Roxlo",
+    "phone": "+54 9 3482 423408",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3819973931,
+  "lat": -29.1442811,
+  "lon": -59.2621305,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "323",
+    "addr:postcode": "3450",
+    "addr:street": "Mariano Indalecio Loza",
+    "amenity": "school",
+    "description": "El 10 de agosto de 1887 el Dr. Mariano I. Loza convertía en realidad una anhelada aspiración de la sociedad culta de Goya. Se inaugura la Escuela Normal de Goya, de donde egresarían los docentes con el título de Maestro Normal...",
+    "isced:level": "1",
+    "name": "Escuela Normal Superior Mariano Indalecio Loza",
+    "official_name": "Escuela Normal Superior \"Mariano I. Loza\"",
+    "operator:type": "public",
+    "plaza": "MITRE",
+    "ref:cue": "180042800"
+  }
+},
+{
+  "type": "node",
+  "id": 3942337573,
+  "lat": -29.1439335,
+  "lon": -59.6413967,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housenumber": "401",
+    "addr:postcode": "S3560",
+    "addr:street": "Iturraspe",
+    "amenity": "university",
+    "name": "UCSF"
+  }
+},
+{
+  "type": "node",
+  "id": 4095522553,
+  "lat": -29.2341279,
+  "lon": -59.5828635,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:postcode": "S3560",
+    "addr:street": "RN A009",
+    "amenity": "school",
+    "description": "Escuela Primaria",
+    "name": "Escuela N° 377 \"Manuel Belgrano\"",
+    "operator": "Ministerio de Educación de la Provincia de Santa Fe"
+  }
+},
+{
+  "type": "node",
+  "id": 4098494690,
+  "lat": -29.1448107,
+  "lon": -59.6469632,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 4103949240,
+  "lat": -28.8409546,
+  "lon": -59.6352007,
+  "tags": {
+    "addr:city": "Lanteri",
+    "addr:postcode": "3575",
+    "addr:street": "25 de Mayo",
+    "amenity": "school",
+    "description": "Jornada Completa",
+    "name": "Escuela 6215 Elisa Fevillades De Joffre",
+    "operator:type": "public",
+    "ref:cue": "820313200"
+  }
+},
+{
+  "type": "node",
+  "id": 4108993112,
+  "lat": -29.1566720,
+  "lon": -59.6422057,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:postcode": "S3560",
+    "addr:street": "Chacabuco",
+    "amenity": "school",
+    "description": "Establecimiento educativo de nivel primario inaugurado en abril de 1995.",
+    "name": "Escuela Primaria \"Claudio Lepratti\" n° 1354"
+  }
+},
+{
+  "type": "node",
+  "id": 4129343494,
+  "lat": -29.1447937,
+  "lon": -59.2652142,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "539",
+    "addr:postcode": "3450",
+    "addr:street": "España",
+    "amenity": "kindergarten",
+    "description": "En el año 1895, se organizó en nuestra ciudad de Goya una comisión de damas, que más tarde se cons­tituiría en sociedad, con el propósito de fundar un Colegio Católico para mujeres...",
+    "isced:level": "0;1;2",
+    "name": "Instituto Santa Teresa de Jesús",
+    "operator:type": "private",
+    "ref:cue": "180115300"
+  }
+},
+{
+  "type": "node",
+  "id": 4210666485,
+  "lat": -28.9411018,
+  "lon": -59.8440942,
+  "tags": {
+    "amenity": "school",
+    "name": "CER Nº 475 Ejército de los Andes"
+  }
+},
+{
+  "type": "node",
+  "id": 4607162991,
+  "lat": -28.9760429,
+  "lon": -59.8155833,
+  "tags": {
+    "amenity": "school",
+    "name": "La Sarita Vieja",
+    "name:es": "La Sarita Vieja"
+  }
+},
+{
+  "type": "node",
+  "id": 4607173289,
+  "lat": -28.9716958,
+  "lon": -59.8492339,
+  "tags": {
+    "amenity": "school",
+    "name": "La Sarita",
+    "name:es": "La Sarita"
+  }
+},
+{
+  "type": "node",
+  "id": 4879120936,
+  "lat": -29.3358674,
+  "lon": -58.6025758,
+  "tags": {
+    "addr:city": "Perugorria",
+    "addr:postcode": "3461",
+    "addr:street": "Ruta Provincial 24",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Primaria 410 Provincia de Santa Cruz",
+    "operator:type": "public",
+    "ref:cue": "180028200"
+  }
+},
+{
+  "type": "node",
+  "id": 4879120951,
+  "lat": -29.3385550,
+  "lon": -58.6089376,
+  "tags": {
+    "addr:city": "Perugorria",
+    "addr:postcode": "3461",
+    "addr:street": "Berón de Astrada",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela Normal Señorita Irma Rita Barbosa Fonteina",
+    "operator:type": "public",
+    "ref:cue": "180032300"
+  }
+},
+{
+  "type": "node",
+  "id": 4895795662,
+  "lat": -29.1711499,
+  "lon": -59.2672852,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:postcode": "3450",
+    "addr:street": "Cortada Juana de Arco",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Primaria 370",
+    "official_name": "Escuela Primaria Nº 370",
+    "operator:type": "public",
+    "ref:cue": "180028600"
+  }
+},
+{
+  "type": "node",
+  "id": 4939386374,
+  "lat": -29.1325680,
+  "lon": -59.2611652,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "462",
+    "addr:postcode": "3450",
+    "addr:street": "Avenida Madariaga",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Prefectura Naval Argentina",
+    "operator:type": "public",
+    "ref:cue": "180066900"
+  }
+},
+{
+  "type": "node",
+  "id": 5012704466,
+  "lat": -29.4991391,
+  "lon": -59.7485964,
+  "tags": {
+    "addr:city": "Romang",
+    "addr:housenumber": "1149",
+    "addr:postcode": "3555",
+    "addr:street": "Avenida San Martín",
+    "amenity": "school",
+    "name": "Colegio Inmaculada Concepción",
+    "operator:type": "private",
+    "ref:cue": "820315200"
+  }
+},
+{
+  "type": "node",
+  "id": 5012895956,
+  "lat": -29.5003201,
+  "lon": -59.7569407,
+  "tags": {
+    "addr:city": "Romang",
+    "addr:housenumber": "1930",
+    "addr:postcode": "3555",
+    "addr:street": "Bernardino Rivadavia",
+    "amenity": "school",
+    "name": "Escuela Particular Incorporada 1258 Concordia",
+    "ref:cue": "820314600"
+  }
+},
+{
+  "type": "node",
+  "id": 5045492523,
+  "lat": -29.4653384,
+  "lon": -58.9802017,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:full": "Segunda Sección Santillán",
+    "addr:postcode": "3450",
+    "addr:street": "Camino vecinal",
+    "amenity": "school",
+    "email": "escuela372@hotmail.com",
+    "isced:level": "1",
+    "name": "Escuela 372",
+    "operator:type": "public",
+    "ref:cue": "180132900"
+  }
+},
+{
+  "type": "node",
+  "id": 5084947921,
+  "lat": -28.9354897,
+  "lon": -59.5621526,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Jardín de Infantes «Los Girasoles»",
+    "name:en": "Kindergarten «Los Girasoles»",
+    "name:es": "Jardín de Infantes «Los Girasoles»",
+    "opening_hours": "Mo-Fr 08:00-12:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5108102873,
+  "lat": -28.9841497,
+  "lon": -59.0978317,
+  "tags": {
+    "addr:city": "Santa Lucía",
+    "addr:housenumber": "212",
+    "addr:postcode": "3440",
+    "addr:street": "Avenida Italia",
+    "amenity": "school",
+    "isced:level": "0;1;2",
+    "name": "Escuela Normal Doctor Hipólito Ernesto Baibiene",
+    "ref:cue": "180083500"
+  }
+},
+{
+  "type": "node",
+  "id": 5108102906,
+  "lat": -28.9886435,
+  "lon": -59.1120070,
+  "tags": {
+    "addr:city": "Santa Lucía",
+    "addr:postcode": "3440",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 959",
+    "official_name": "Escuela Primaria Común Nº 959",
+    "operator:type": "public",
+    "ref:cue": "180150600"
+  }
+},
+{
+  "type": "node",
+  "id": 5108102910,
+  "lat": -28.9853361,
+  "lon": -59.0981656,
+  "tags": {
+    "addr:city": "Santa Lucía",
+    "addr:housenumber": "662",
+    "addr:postcode": "3440",
+    "addr:street": "Plácido Martínez",
+    "amenity": "school",
+    "isced:level": "0;1;2",
+    "name": "Instituto Superior Santa Lucía",
+    "official_name": "Instituto Superior Santa Lucía I.S.8",
+    "phone": "+54 377 596472",
+    "ref:cue": "180120800",
+    "website": "http://ipsantalucia.com.ar"
+  }
+},
+{
+  "type": "node",
+  "id": 5108102911,
+  "lat": -28.9782049,
+  "lon": -59.1028801,
+  "tags": {
+    "addr:city": "Santa Lucía",
+    "addr:postcode": "3440",
+    "addr:street": "Antártida Argentina",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Maestro Daisaku Ikeda",
+    "operator:type": "public",
+    "ref:cue": "180149500"
+  }
+},
+{
+  "type": "node",
+  "id": 5108103446,
+  "lat": -28.9907188,
+  "lon": -59.1006276,
+  "tags": {
+    "addr:city": "Santa Lucía",
+    "addr:housenumber": "219",
+    "addr:postcode": "3440",
+    "addr:street": "Corrientes",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 960",
+    "official_name": "Escuela Primaria Común Nº 960",
+    "operator:type": "public",
+    "ref:cue": "180150700"
+  }
+},
+{
+  "type": "node",
+  "id": 5108103451,
+  "lat": -28.9863928,
+  "lon": -59.0994567,
+  "tags": {
+    "addr:city": "Santa Lucía",
+    "addr:housenumber": "773",
+    "addr:postcode": "3440",
+    "addr:street": "Manuel Belgrano",
+    "amenity": "school",
+    "name": "Instituto Informático Santa Lucía",
+    "ref:cue": "180137200"
+  }
+},
+{
+  "type": "node",
+  "id": 5108702176,
+  "lat": -28.9908855,
+  "lon": -59.1003544,
+  "tags": {
+    "addr:city": "Santa Lucía",
+    "addr:housenumber": "209",
+    "addr:postcode": "3440",
+    "addr:street": "Corrientes",
+    "amenity": "school",
+    "name": "Escuela nº 75 Doctor Juan Esteban Martínez",
+    "ref:cue": "180084000"
+  }
+},
+{
+  "type": "node",
+  "id": 5113987530,
+  "lat": -28.9546603,
+  "lon": -58.5709678,
+  "tags": {
+    "addr:city": "Chavarría",
+    "addr:postcode": "3474",
+    "addr:street": "Berón de Astrada",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Primaria 140 General José de San Martín",
+    "operator:type": "public",
+    "ref:cue": "180030800"
+  }
+},
+{
+  "type": "node",
+  "id": 5113987531,
+  "lat": -28.9551233,
+  "lon": -58.5706257,
+  "tags": {
+    "addr:city": "Chavarría",
+    "addr:postcode": "3474",
+    "addr:street": "Berón de Astrada",
+    "alt_name": "Colegio Secundario Félix María Romeo",
+    "amenity": "school",
+    "isced": "2",
+    "name": "Colegio Félix María Romeo",
+    "operator:type": "public",
+    "ref:cue": "180024600",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5113987532,
+  "lat": -28.9624654,
+  "lon": -58.5732606,
+  "tags": {
+    "addr:city": "Chavarría",
+    "addr:full": "Portillo S/N 927 Batalla De Caá Guasú",
+    "addr:postcode": "3474",
+    "addr:street": "Portillo",
+    "amenity": "school",
+    "isced": "primary",
+    "isced:level": "1",
+    "name": "Escuela 927 Batalla de Caa Guazú",
+    "official_name": "Escuela Nº 927 Batalla de Caa Guazú",
+    "operator:type": "public",
+    "ref:cue": "180024700"
+  }
+},
+{
+  "type": "node",
+  "id": 5123314308,
+  "lat": -29.0261436,
+  "lon": -59.1803438,
+  "tags": {
+    "addr:city": "Lavalle",
+    "addr:full": "Caá Guazú entre calles Martín.M.de Guemez y Juan R.Vidal",
+    "addr:postcode": "3443",
+    "addr:street": "Caá Guazú",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Doctor Rubén Dario Casco",
+    "operator:type": "public",
+    "ref:cue": "180148600"
+  }
+},
+{
+  "type": "node",
+  "id": 5161576671,
+  "lat": -29.3356936,
+  "lon": -58.6020008,
+  "tags": {
+    "addr:city": "Perugorria",
+    "addr:postcode": "3461",
+    "amenity": "kindergarten",
+    "isced:level": "0",
+    "name": "Jardín Infante Nucleado 58 Escuela 410",
+    "official_name": "Jardín Infante Nucleado Nº 58 (SEDE) - Escuela Primaria Nº 410",
+    "operator:type": "public",
+    "ref:cue": "180176000",
+    "short_name": "JIN 58"
+  }
+},
+{
+  "type": "node",
+  "id": 5161576673,
+  "lat": -29.3389517,
+  "lon": -58.6069732,
+  "tags": {
+    "addr:city": "Perugorría",
+    "addr:postcode": "3461",
+    "addr:street": "Constitución",
+    "amenity": "kindergarten",
+    "isced:level": "0",
+    "name": "Jardín Infante Nucleado 58",
+    "official_name": "Jardín Infante Nucleado 58 Escuela Primaria 38",
+    "operator:type": "public",
+    "ref:cue": "180176001",
+    "short_name": "JIN 58"
+  }
+},
+{
+  "type": "node",
+  "id": 5180348927,
+  "lat": -29.3458001,
+  "lon": -59.9660865,
+  "tags": {
+    "addr:city": "Malabrigo",
+    "addr:housenumber": "1784",
+    "addr:postcode": "3572",
+    "addr:street": "Moreno",
+    "amenity": "school",
+    "name": "Escuela Nro 511 Coronel Mariano Vera",
+    "operator:type": "public",
+    "ref:cue": "820324300"
+  }
+},
+{
+  "type": "node",
+  "id": 5180348928,
+  "lat": -29.3462470,
+  "lon": -59.9749873,
+  "tags": {
+    "addr:city": "Malabrigo",
+    "addr:housenumber": "1601",
+    "addr:postcode": "3572",
+    "addr:street": "Avenida General Obligado",
+    "amenity": "school",
+    "name": "Escuela Nro 6112 Maestra Aparicia Aguirre",
+    "operator:type": "public",
+    "ref:cue": "820151700"
+  }
+},
+{
+  "type": "node",
+  "id": 5212836473,
+  "lat": -29.1788894,
+  "lon": -59.6463543,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housenumber": "425",
+    "addr:postcode": "3560",
+    "addr:street": "Calle 91",
+    "amenity": "school",
+    "name": "Esuela \"Fray Antonio Rossi\" N°1288"
+  }
+},
+{
+  "type": "node",
+  "id": 5448931424,
+  "lat": -28.8426697,
+  "lon": -59.6373350,
+  "tags": {
+    "addr:city": "Lanteri",
+    "addr:postcode": "3575",
+    "addr:street": "Santa Fe",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela de Educación Secundaria Orientada N° 306 Jose Pedroni",
+    "operator:type": "public",
+    "ref:cue": "820154300",
+    "short_name": "EES 306"
+  }
+},
+{
+  "type": "node",
+  "id": 5608360801,
+  "lat": -29.0296518,
+  "lon": -58.9097686,
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "W3445XAS",
+    "addr:street": "Avenida Doctor Raúl Ricardo Alfonsín",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "esc425samuelvalentimeza@hotmail.com",
+    "internet_access": "wlan",
+    "isced:level": "0;1",
+    "name": "Escuela 425 Samuel Valentín Meza",
+    "official_name": "Escuela Primaria N.º 425 Samuel Valentín Meza",
+    "opening_hours": "Mo-Fr 07:00-12:00",
+    "operator:type": "public",
+    "phone": "+54 3777 40 2165",
+    "polling_station": "yes",
+    "ref:cue": "180023200",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5608360802,
+  "lat": -29.0294776,
+  "lon": -58.9100315,
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "W3445XAS",
+    "addr:street": "Avenida Doctor Raúl Ricardo Alfonsín",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "1801664-00@secundaria.mec.gob.ar",
+    "internet_access": "wlan",
+    "isced:level": "2",
+    "name": "Colegio Secundario Mahatma Gandhi",
+    "opening_hours": "Mo-Fr 13:00-18:00",
+    "operator:type": "public",
+    "phone": "+54 3777 55 8598",
+    "ref:cue": "180166400",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5608360803,
+  "lat": -29.0293708,
+  "lon": -58.9101950,
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "W3445XAS",
+    "addr:street": "Avenida Doctor Raúl Ricardo Alfonsín",
+    "amenity": "kindergarten",
+    "name": "Jardín de Infantes Mickey Mouse",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5617845994,
+  "lat": -28.9356692,
+  "lon": -58.8051420,
+  "tags": {
+    "addr:city": "Costa Batel",
+    "addr:municipality": "Municipio de Yatay Tí Calle",
+    "addr:postcode": "W3445XAE",
+    "addr:street": "Ruta Provincial 113",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "mym2174@gmail.com",
+    "internet_access": "no",
+    "isced:level": "1",
+    "name": "Escuela Primaria 842",
+    "official_name": "Escuela Primaria Nº 842",
+    "opening_hours": "Mo-Fr 07:00-12:00",
+    "operator:type": "public",
+    "phone": "+54 3777 33 6547",
+    "ref:cue": "180022700",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5617846004,
+  "lat": -28.9789582,
+  "lon": -58.8380321,
+  "tags": {
+    "addr:city": "Cafarreño",
+    "addr:postcode": "W3445XAZ",
+    "addr:street": "Ruta Provincial 84",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "alejandramartinez_lucila@hotmail.com.ar",
+    "internet_access": "no",
+    "isced:level": "0;1",
+    "name": "Escuela 454 Fundación Puertos",
+    "official_name": "Escuela Nº 454 Fundación Puertos",
+    "opening_hours": "Mo-Fr 07:00-12:00",
+    "operator:type": "public",
+    "phone": "+54 3777 53 6478",
+    "ref:cue": "180023100",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5636344562,
+  "lat": -29.0204624,
+  "lon": -58.9939946,
+  "tags": {
+    "addr:city": "Estancia Dos Hermanas",
+    "addr:postcode": "W3463XAT",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "doshermanas681@gmail.com",
+    "internet_access": "no",
+    "isced:level": "0;1",
+    "name": "Escuela 681 Mariano I. Loza",
+    "official_name": "Escuela Nº 681 Mariano I. Loza",
+    "opening_hours": "Mo-Fr 13:00-18:00",
+    "operator:type": "public",
+    "phone": "+54 3777 57 4839",
+    "ref:cue": "180023000",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5636345483,
+  "lat": -28.9520640,
+  "lon": -58.9067787,
+  "tags": {
+    "addr:city": "Palermo",
+    "addr:postcode": "3445",
+    "addr:street": "Ruta Provincial 80",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "cecilia1210@hotmail.com.ar",
+    "internet_access": "no",
+    "isced:level": "0;1",
+    "name": "Escuela 79 Josefina Esther Méndez de Salazar",
+    "official_name": "Escuela Nº 79 Josefina Esther Méndez de Salazar",
+    "opening_hours": "Mo-Fr 07:00-12:00",
+    "operator:type": "public",
+    "phone": "+54 3777 53 5301",
+    "ref:cue": "180023300",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5647569797,
+  "lat": -28.9715259,
+  "lon": -58.7622996,
+  "tags": {
+    "addr:city": "Costa Batel",
+    "addr:postcode": "W3445XAE",
+    "addr:street": "Ruta Provincial 152",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "natalia_guillermina_vazquez@hotmail.com.ar",
+    "internet_access": "wlan",
+    "isced:level": "0;1",
+    "name": "Escuela 683 Adolfo Badaro",
+    "official_name": "Escuela Nº 683 Adolfo Badaro",
+    "opening_hours": "Mo-Fr 07:00-12:00",
+    "operator:type": "public",
+    "phone": "+54 3777 60 0642",
+    "ref:cue": "180022900",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5667003458,
+  "lat": -29.0048158,
+  "lon": -58.8903696,
+  "tags": {
+    "addr:city": "Laguna Sirena",
+    "addr:postcode": "W3445XAI",
+    "addr:street": "Ruta Provincial 84",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "grasiela2418@hotmail.com.ar",
+    "internet_access": "wlan",
+    "isced:level": "0;1",
+    "name": "Escuela 76 Rafael Cardozo",
+    "official_name": "Escuela Nº 76 Rafael Cardozo",
+    "opening_hours": "Mo-Fr 07:00-12:00",
+    "operator:type": "public",
+    "phone": "+54 3777 53 8346",
+    "ref:cue": "180023400",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5713860836,
+  "lat": -29.0540432,
+  "lon": -58.9640860,
+  "tags": {
+    "addr:city": "Punta Ifrán",
+    "addr:postcode": "W3453XAF",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "e.sc857@hotmail.com",
+    "internet_access": "no",
+    "isced:level": "0;1",
+    "name": "Escuela 857 Doctor Luis Federico Leloir",
+    "official_name": "Escuela Nº 857 Dr. Luis Federico Leloir",
+    "opening_hours": "Mo-Fr 07:00-12:00",
+    "operator:type": "public",
+    "phone": "+54 3777 62 5038",
+    "ref:cue": "180022500",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5713938778,
+  "lat": -29.2343407,
+  "lon": -59.5831348,
+  "tags": {
+    "addr:city": "Puerto Reconquista",
+    "addr:postcode": "S3560",
+    "addr:street": "RN A009",
+    "amenity": "school",
+    "description": "Escuela de Educación Secundaria Orientada en Turismo",
+    "name": "EESO N° 558",
+    "operator": "Ministerio de Educación de la Provincia de Santa Fe ."
+  }
+},
+{
+  "type": "node",
+  "id": 5716321115,
+  "lat": -29.2103530,
+  "lon": -58.8045163,
+  "tags": {
+    "addr:city": "Paso López",
+    "addr:postcode": "W3460XAR",
+    "addr:street": "Ruta Provincial 24",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "clary-marquez@hotmail.com",
+    "internet_access": "no",
+    "isced:level": "0;1",
+    "name": "Escuela 161 Doctor José Francisco Quintana",
+    "official_name": "Escuela Nº 161 Dr. José Francisco Quintana",
+    "opening_hours": "Mo-Fr 07:00-12:00",
+    "operator:type": "public",
+    "phone": "+54 3777 31 3199",
+    "ref:cue": "180132000",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5718746648,
+  "lat": -28.9956176,
+  "lon": -58.9779539,
+  "tags": {
+    "addr:city": "Crucesitas",
+    "addr:postcode": "W3445XAO",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "mariacorrea962@gmail.com",
+    "internet_access": "no",
+    "isced:level": "0;1",
+    "name": "Escuela 456 Miguel Repiso",
+    "official_name": "Escuela Nº 456 Miguel Repiso",
+    "opening_hours": "Mo-Fr 07:00-12:00",
+    "operator:type": "public",
+    "phone": "+54 3777 22 0557",
+    "ref:cue": "180030400",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5752893750,
+  "lat": -29.0298640,
+  "lon": -58.9098077,
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "W3445XAS",
+    "addr:street": "Avenida Doctor Raúl Ricardo Alfonsín",
+    "amenity": "college",
+    "education_for:disabled": "no",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "Tecnicatura Superior",
+    "isced:level": "5;6",
+    "name": "ISFD Juan García de Cossío - Extensión Áulica Yatay Tí Calle",
+    "official_name": "Instituto Superior de Formación Docente Juan García de Cossío - Extensión Áulica Yatay Tí Calle",
+    "opening_hours": "Mo-Fr 18:30-23:30",
+    "operator:type": "public",
+    "phone": "+54 9 3777 59-0501",
+    "ref:cue": "180023200"
+  }
+},
+{
+  "type": "node",
+  "id": 5899562344,
+  "lat": -29.0960259,
+  "lon": -58.9694719,
+  "tags": {
+    "addr:city": "Punta Ifrán",
+    "addr:full": "Paraje Ifrán 1º Sección",
+    "addr:postcode": "3452",
+    "addr:street": "Ruta Provincial 84",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 462 Luis Yacuzzi",
+    "official_name": "Escuela Nº 462 Luis Yacuzzi",
+    "operator:type": "public",
+    "ref:cue": "180101700"
+  }
+},
+{
+  "type": "node",
+  "id": 5899562345,
+  "lat": -29.0959155,
+  "lon": -58.9693188,
+  "tags": {
+    "addr:city": "Punta Ifrán",
+    "addr:postcode": "3452",
+    "addr:street": "Ruta Provincial 84",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Ifrán",
+    "operator:type": "public",
+    "ref:cue": "180164100"
+  }
+},
+{
+  "type": "node",
+  "id": 5901760240,
+  "lat": -29.1390372,
+  "lon": -59.0119240,
+  "tags": {
+    "addr:city": "Punta Ifran",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 84",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 720 Martín Miguel de Güemes",
+    "official_name": "Escuela Nº 720 Martín Miguel de Güemes",
+    "operator:type": "public",
+    "ref:cue": "180096700"
+  }
+},
+{
+  "type": "node",
+  "id": 6028413681,
+  "lat": -29.0265927,
+  "lon": -58.7916791,
+  "tags": {
+    "addr:city": "Puente Batel",
+    "addr:postcode": "W3445XAJ",
+    "addr:street": "Ruta Provincial 152",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "email": "yatayticallear@gmail.com",
+    "internet_access": "no",
+    "isced:level": "0;1",
+    "name": "Escuela 764 Diego Ferreyra",
+    "official_name": "Escuela Nº 764 Diego Ferreyra",
+    "opening_hours": "Mo-Fr 13:00-18:00",
+    "operator:type": "public",
+    "phone": "+54 3777 54 2438",
+    "ref:cue": "180022800",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6140743824,
+  "lat": -28.8461522,
+  "lon": -59.4999553,
+  "tags": {
+    "addr:city": "Las Garzas",
+    "addr:housenumber": "calle 7",
+    "addr:postcode": "3574",
+    "amenity": "college"
+  }
+},
+{
+  "type": "node",
+  "id": 6448961790,
+  "lat": -29.6309505,
+  "lon": -58.9830608,
+  "tags": {
+    "addr:city": "Malvinas",
+    "addr:full": "Paraje Malvinas",
+    "amenity": "school",
+    "description": "http://catalogo.inet.edu.ar/institucion/escuela-de-la-familia-agricola-n-18-nande-sy-la-itati-1926",
+    "isced:level": "2",
+    "name": "Escuela de la Familia Agrícola 18 Ñande Sy La Itatí",
+    "official_name": "Escuela de la Familia Agrícola N° 18 Ñande Sy La Itatí",
+    "ref:cue": "180134900",
+    "short_name": "EFA N° 18 Ñande Sy La Itatí",
+    "website": "http://www.e-portalsur.com.ar/efanandesylaitati/index.html"
+  }
+},
+{
+  "type": "node",
+  "id": 7015907589,
+  "lat": -28.9716205,
+  "lon": -58.7620762,
+  "tags": {
+    "addr:city": "Costa Batel",
+    "addr:postcode": "W3445XAE",
+    "addr:street": "Ruta Provincial 152",
+    "amenity": "school",
+    "contact:email": "karina.perez@live.com.ar",
+    "education_for:disabled": "no",
+    "email": "180166401@secundaria.mec.gob.ar",
+    "internet_access": "wlan",
+    "isced:level": "3",
+    "name": "Extensión Áulica Colegio Secundario Mahatma Gandhi",
+    "opening_hours": "Mo-Fr 07:00-12:00",
+    "operator:type": "public",
+    "phone": "+54 3777 55 8598",
+    "ref:cue": "180166401",
+    "religion": "none",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7041027531,
+  "lat": -29.0297523,
+  "lon": -58.9097864,
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "W3445XAS",
+    "addr:street": "Avenida Doctor Raúl Ricardo Alfonsín",
+    "amenity": "school",
+    "education_for:disabled": "no",
+    "internet_access": "wlan",
+    "isced:level": "1-2",
+    "name": "Centro de Terminalidad 63",
+    "official_name": "Centro de Terminalidad N.º 63",
+    "opening_hours": "Mo-We 19:30-21:30",
+    "operator:type": "public",
+    "phone": "+54 3777 62 1471",
+    "ref:cue": "180170562",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7041213412,
+  "lat": -29.0047769,
+  "lon": -58.8906016,
+  "tags": {
+    "addr:city": "Laguna Sirena",
+    "addr:postcode": "W3445XAI",
+    "addr:street": "Ruta Provincial 84",
+    "amenity": "kindergarten",
+    "name": "Mi Jardín La Sirenita",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7041217237,
+  "lat": -29.0268416,
+  "lon": -58.7916877,
+  "tags": {
+    "addr:city": "Puente Batel",
+    "addr:postcode": "W3445XAJ",
+    "addr:street": "Ruta Provincial 152",
+    "amenity": "kindergarten",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7041234935,
+  "lat": -29.0538372,
+  "lon": -58.9640961,
+  "tags": {
+    "addr:city": "Punta Ifrán",
+    "addr:postcode": "W3453XAF",
+    "amenity": "kindergarten",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7041239233,
+  "lat": -28.9954871,
+  "lon": -58.9785304,
+  "tags": {
+    "addr:city": "Crucesitas",
+    "addr:postcode": "W3445XAO",
+    "addr:street": "Ruta Provincial 38",
+    "amenity": "kindergarten",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7464554585,
+  "lat": -29.0035990,
+  "lon": -59.1723517,
+  "tags": {
+    "addr:city": "Puerto Viejo",
+    "addr:postcode": "3445",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 426 Profesor Francisco Sudria",
+    "official_name": "Escuela Primaria Común 426 Profesor Francisco G. Sudria",
+    "operator:type": "public",
+    "ref:cue": "180078600"
+  }
+},
+{
+  "type": "node",
+  "id": 7464554701,
+  "lat": -29.0287084,
+  "lon": -59.1280795,
+  "tags": {
+    "addr:city": "Paraje La bolsa",
+    "addr:postcode": "3440",
+    "amenity": "school",
+    "contact:mobile": "+54 9 3777 62 4677",
+    "email": "efasantalucia@hotmail.com",
+    "isced:level": "2",
+    "name": "Escuela de la Familia Agrícola Santa Lucía",
+    "operator:type": "private",
+    "ref:cue": "180083900",
+    "short_name": "EFA Santa Lucía",
+    "website": "http://efasantalucia.blogspot.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7464758663,
+  "lat": -28.9147235,
+  "lon": -59.0917034,
+  "tags": {
+    "addr:city": "Colonia San José",
+    "addr:postcode": "3440",
+    "addr:street": "Ruta Provincial 27",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 266 Gerardo Aquino",
+    "official_name": "Escuela Nº 266 Gerardo Aquino",
+    "operator:type": "public",
+    "ref:cue": "180078800"
+  }
+},
+{
+  "type": "node",
+  "id": 7464758669,
+  "lat": -29.0653329,
+  "lon": -59.2058343,
+  "tags": {
+    "addr:postcode": "3445",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 789 Club De Pumas De Argentina Flores",
+    "official_name": "Escuela Nº 789 Club De Pumas De Argentina Flores",
+    "operator:type": "public",
+    "ref:cue": "180078900"
+  }
+},
+{
+  "type": "node",
+  "id": 7464765296,
+  "lat": -29.1093442,
+  "lon": -59.2069130,
+  "tags": {
+    "addr:city": "Rincón de Gómez",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 38",
+    "amenity": "school",
+    "fixme": "Verificar ubicación exacta",
+    "isced:level": "1",
+    "name": "Escuela 719 Juan Bautista Ambrosetti",
+    "official_name": "Escuela Nº 719 Juan Bautista Ambrosetti",
+    "operator:type": "public",
+    "ref:cue": "180089100"
+  }
+},
+{
+  "type": "node",
+  "id": 7465222114,
+  "lat": -29.3061752,
+  "lon": -59.1974555,
+  "tags": {
+    "addr:city": "Paraje San Antonio",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 678",
+    "official_name": "Escuela Nº 678",
+    "operator:type": "public",
+    "ref:cue": "180089300"
+  }
+},
+{
+  "type": "node",
+  "id": 7465244615,
+  "lat": -29.2904886,
+  "lon": -59.1313516,
+  "tags": {
+    "addr:city": "Villa Luján",
+    "addr:full": "Ruta Prov.Nº 116 Pje. Villa Lujan - 2ª Seccion",
+    "addr:street": "Ruta Provincial 116",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 253 Profesor Blas G. Luccioni",
+    "official_name": "Escuela Nº 253 Profesor Blas G. Luccioni",
+    "operator:type": "public",
+    "ref:cue": "180088600"
+  }
+},
+{
+  "type": "node",
+  "id": 7465244644,
+  "lat": -29.3259197,
+  "lon": -59.1002535,
+  "tags": {
+    "addr:city": "Villa Leonor",
+    "addr:street": "Ruta Provincial 116",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 895 Placido Martinez",
+    "official_name": "Escuela Nº 895 Placido Martinez",
+    "operator:type": "public",
+    "ref:cue": "180089000"
+  }
+},
+{
+  "type": "node",
+  "id": 7465244649,
+  "lat": -29.3336789,
+  "lon": -59.0322671,
+  "tags": {
+    "addr:city": "Paraje Punta Batel",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 546 Cruz de los Milagros",
+    "official_name": "Escuela Nº 546 Cruz de los Milagros",
+    "operator:type": "public",
+    "ref:cue": "180098700"
+  }
+},
+{
+  "type": "node",
+  "id": 7465244784,
+  "lat": -29.2745620,
+  "lon": -59.0459000,
+  "tags": {
+    "addr:city": "Paraje Punta Marucha",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 482",
+    "official_name": "Escuela Nº 482",
+    "operator:type": "public",
+    "ref:cue": "180088100"
+  }
+},
+{
+  "type": "node",
+  "id": 9531213633,
+  "lat": -28.7806462,
+  "lon": -58.9815778,
+  "tags": {
+    "addr:city": "Desmochado",
+    "addr:postcode": "3432",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 734 Abigail Pintos López",
+    "official_name": "Escuela Nº 734 Abigail Pintos López",
+    "operator:type": "public",
+    "ref:cue": "180001100"
+  }
+},
+{
+  "type": "node",
+  "id": 9562465711,
+  "lat": -28.7598175,
+  "lon": -58.9883525,
+  "tags": {
+    "addr:city": "Paraje Desmochado",
+    "addr:postcode": "3432",
+    "addr:street": "Ruta Nacional 123 General Joaquín Madariaga",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 224 Maria Alegre De Behr",
+    "official_name": "Escuela Nº 224 Maria Alegre De Behr",
+    "operator:type": "public",
+    "ref:cue": "180001300"
+  }
+},
+{
+  "type": "node",
+  "id": 9563255446,
+  "lat": -29.8023633,
+  "lon": -58.5598726,
+  "tags": {
+    "addr:city": "El Chañar",
+    "addr:postcode": "3460",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 316 El Chañar",
+    "official_name": "Escuela Nº 316 El Chañar",
+    "operator:type": "public",
+    "ref:cue": "180002500",
+    "source": "http://mapa.educacion.gob.ar/legajo/180002500"
+  }
+},
+{
+  "type": "node",
+  "id": 9573086546,
+  "lat": -29.6698972,
+  "lon": -58.9962306,
+  "tags": {
+    "addr:city": "Malvinas",
+    "addr:postcode": "3196",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela 641",
+    "official_name": "Escuela Nº 641",
+    "operator:type": "public",
+    "ref:cue": "180009200"
+  }
+},
+{
+  "type": "node",
+  "id": 9575344641,
+  "lat": -29.7021875,
+  "lon": -59.0763975,
+  "tags": {
+    "addr:city": "Malvinas Sur",
+    "addr:postcode": "3199",
+    "addr:street": "Ruta Provincial 30",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela 466 Angel Martinez",
+    "official_name": "Escuela Nº 466 Angel Martinez",
+    "operator:type": "public",
+    "ref:cue": "180009800"
+  }
+},
+{
+  "type": "node",
+  "id": 9575374293,
+  "lat": -29.6304897,
+  "lon": -58.9829718,
+  "tags": {
+    "addr:city": "Malvinas",
+    "addr:full": "Ruta Prov. Nº 30 - Km. 53 Malvinas",
+    "amenity": "school",
+    "fixme": "Verificar ubicación exacta",
+    "isced:level": "0;1",
+    "name": "Escuela 465 Francisco Bocalandro",
+    "official_name": "Escuela Nº 465 Francisco Bocalandro",
+    "operator:type": "public",
+    "ref:cue": "180009900",
+    "source": "http://mapa.educacion.gob.ar/legajo/180009900"
+  }
+},
+{
+  "type": "node",
+  "id": 9575374456,
+  "lat": -29.5775195,
+  "lon": -59.0088498,
+  "tags": {
+    "addr:city": "Paso Hu",
+    "addr:full": "Puerto Hu - Malvina - 4º Seccion",
+    "addr:postcode": "3196",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela 284",
+    "official_name": "Escuela Nº 284",
+    "operator:type": "public",
+    "ref:cue": "180010000"
+  }
+},
+{
+  "type": "node",
+  "id": 9575374525,
+  "lat": -29.6526285,
+  "lon": -58.7378426,
+  "tags": {
+    "addr:city": "Picada Amara",
+    "addr:full": "Ruta Provincial Nº 30 Paraje Amara Picada 4Ta. Sección Malvinas",
+    "addr:postcode": "3196",
+    "addr:street": "Ruta Provincial 30",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela 283",
+    "official_name": "Escuela Primaria Común Nº 283",
+    "operator:type": "public",
+    "ref:cue": "180010100"
+  }
+},
+{
+  "type": "node",
+  "id": 9575374852,
+  "lat": -29.9356875,
+  "lon": -59.4029889,
+  "tags": {
+    "addr:city": "Campo Pernizza",
+    "addr:postcode": "3196",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 624 Primera Junta",
+    "official_name": "Escuela Nº 624 Primera Junta",
+    "operator:type": "public",
+    "ref:cue": "180010200"
+  }
+},
+{
+  "type": "node",
+  "id": 9575374931,
+  "lat": -29.9394419,
+  "lon": -59.4676479,
+  "tags": {
+    "addr:city": "Tranquera Cadena",
+    "addr:full": "Paraje Tranquera Cadena - Tercera Sección",
+    "addr:postcode": "3196",
+    "addr:street": "José Alfredo Ferreira",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 625",
+    "operator:type": "public",
+    "ref:cue": "180010400"
+  }
+},
+{
+  "type": "node",
+  "id": 9575374946,
+  "lat": -29.7847203,
+  "lon": -59.2412517,
+  "tags": {
+    "addr:city": "Buena Vista",
+    "addr:postcode": "3196",
+    "addr:street": "Ruta Provincial 30",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela 628 José María Bonas",
+    "official_name": "Escuela Nº 628 José María Bonas",
+    "operator:type": "public",
+    "ref:cue": "180010300"
+  }
+},
+{
+  "type": "node",
+  "id": 9576206088,
+  "lat": -29.5657191,
+  "lon": -58.9565365,
+  "tags": {
+    "addr:city": "Campo Romero",
+    "addr:postcode": "3199",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 771 Placido Mitre Solmoirago",
+    "official_name": "Escuela Nº 771 Placido Mitre Solmoirago",
+    "operator:type": "public",
+    "ref:cue": "180008500"
+  }
+},
+{
+  "type": "node",
+  "id": 9576392588,
+  "lat": -29.7074814,
+  "lon": -59.0154499,
+  "tags": {
+    "addr:city": "Malvinas",
+    "addr:full": "Malvinas Centro 4ta. Sección",
+    "addr:postcode": "3196",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 640",
+    "official_name": "Escuela Nº 640",
+    "operator:type": "public",
+    "ref:cue": "180009700"
+  }
+},
+{
+  "type": "node",
+  "id": 9576564970,
+  "lat": -29.8981040,
+  "lon": -59.4652894,
+  "tags": {
+    "addr:city": "Santa Catalina",
+    "addr:full": "Ruta Nacional Nº 12 3º Sección - Paraje Santa Catalina",
+    "addr:postcode": "3196",
+    "addr:street": "Ruta Nacional 12",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 166 Docentes Correntinos",
+    "official_name": "Escuela Nº 166 Docentes Correntinos",
+    "operator:type": "public",
+    "ref:cue": "180010600"
+  }
+},
+{
+  "type": "node",
+  "id": 9588902037,
+  "lat": -29.1532325,
+  "lon": -59.2651851,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "1679",
+    "addr:postcode": "3450",
+    "addr:street": "José Gómez",
+    "amenity": "school",
+    "name": "Escuela 254 Doctor Pedro Diaz Colodrero",
+    "official_name": "Escuela Nº 254 Dr. Pedro A. Diaz Colodrero"
+  }
+},
+{
+  "type": "node",
+  "id": 9588902089,
+  "lat": -29.1571744,
+  "lon": -59.2524286,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:postcode": "3450",
+    "addr:street": "Carlos Guido Spano",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 440 Compañia De Ingenieros 7",
+    "official_name": "Escuela Nº 440 Compañia De Ingenieros 7",
+    "operator:type": "public",
+    "ref:cue": "180019700"
+  }
+},
+{
+  "type": "node",
+  "id": 9588902199,
+  "lat": -29.1661105,
+  "lon": -59.2696225,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "2871",
+    "addr:postcode": "3450",
+    "addr:street": "Avenida Perón",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 197 Manuel Antonio Pando",
+    "official_name": "Escuela Nº 197 Manuel Antonio Pando",
+    "operator:type": "public",
+    "ref:cue": "180032500"
+  }
+},
+{
+  "type": "node",
+  "id": 9588902227,
+  "lat": -29.1711459,
+  "lon": -59.2604910,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 118 Héroes De Malvinas",
+    "official_name": "Escuela Nº 118 Héroes De Malvinas",
+    "operator:type": "public",
+    "ref:cue": "180035600"
+  }
+},
+{
+  "type": "node",
+  "id": 9588902263,
+  "lat": -29.1414220,
+  "lon": -59.2617808,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "340",
+    "addr:postcode": "3450",
+    "addr:street": "Ejército Argentino",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 65 José Eusebio Gomez",
+    "official_name": "Escuela Nº 65 José Eusebio Gomez",
+    "operator:type": "public",
+    "ref:cue": "180043000"
+  }
+},
+{
+  "type": "node",
+  "id": 9588902264,
+  "lat": -29.1248701,
+  "lon": -59.2560695,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:postcode": "3450",
+    "addr:street": "Salta",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 463 Provincia De La Pampa",
+    "official_name": "Escuela Nº 463 Provincia De La Pampa",
+    "operator:type": "public",
+    "ref:cue": "180062900"
+  }
+},
+{
+  "type": "node",
+  "id": 9590883406,
+  "lat": -29.1400012,
+  "lon": -59.2625361,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "432",
+    "addr:postcode": "3450",
+    "addr:street": "San Martín",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 67 Isabel King",
+    "official_name": "Escuela Nº 67 Isabel King",
+    "operator:type": "public",
+    "ref:cue": "180063000"
+  }
+},
+{
+  "type": "node",
+  "id": 9590883407,
+  "lat": -29.1486569,
+  "lon": -59.2705907,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "895",
+    "addr:postcode": "3450",
+    "addr:street": "Entre Ríos",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 66 General José De San Martín",
+    "official_name": "Escuela Nº 66 General José De San Martín",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "node",
+  "id": 9590950654,
+  "lat": -29.1490027,
+  "lon": -59.2497289,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "605",
+    "addr:postcode": "3450",
+    "addr:street": "Piragine Niveyro",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 207 Enrique Carles Vila",
+    "official_name": "Escuela Nº 207 Enrique Carles Vila",
+    "operator:type": "public",
+    "ref:cue": "180118400"
+  }
+},
+{
+  "type": "node",
+  "id": 9590950656,
+  "lat": -29.1438671,
+  "lon": -59.2674245,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "1078",
+    "addr:postcode": "3450",
+    "addr:street": "Tucumán",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Instituto Modelo Para El Tercer Milenio",
+    "official_name": "Instituto Modelo Para El Tercer Milenio Ls.7-Ipp.27-Ip45",
+    "operator:type": "private",
+    "ref:cue": "180069900"
+  }
+},
+{
+  "type": "node",
+  "id": 9590950658,
+  "lat": -29.1428672,
+  "lon": -59.2597648,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "783",
+    "addr:postcode": "3450",
+    "addr:street": "Corrientes",
+    "amenity": "school",
+    "isced:level": "0;1;2;5",
+    "name": "Instituto Superior Del Profesorado General José De San Martín",
+    "operator:type": "private",
+    "ref:cue": "180107900"
+  }
+},
+{
+  "type": "node",
+  "id": 9590950659,
+  "lat": -29.1283784,
+  "lon": -59.2604651,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "243",
+    "addr:postcode": "3450",
+    "addr:street": "Avenida Primeros Consejales",
+    "amenity": "school",
+    "fixme": "Verificar ubicación exacta",
+    "isced:level": "0;1;2",
+    "name": "Instituto Hispanoamericano Fundación Para Desarrollo Universitarioamar Y Aprender",
+    "official_name": "Instituto Hispanoamericano-Fundacion P/Desarrollo Universitarioamar Y Aprenderlpp-4/Lp-5/Is-57",
+    "operator:type": "private",
+    "source": "http://mapa.educacion.gob.ar/legajo/180108300"
+  }
+},
+{
+  "type": "node",
+  "id": 9590950672,
+  "lat": -29.1533984,
+  "lon": -59.2751072,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "1867",
+    "addr:postcode": "3450",
+    "addr:street": "Caá Guazú",
+    "amenity": "school",
+    "isced:level": "0;1;2",
+    "name": "Escuela Parroquial La Rotonda",
+    "official_name": "Escuela Parroquial La Rotonda I. P-17 I.S - 52",
+    "operator:type": "private",
+    "ref:cue": "180115400"
+  }
+},
+{
+  "type": "node",
+  "id": 9593099287,
+  "lat": -29.6314144,
+  "lon": -58.8493984,
+  "tags": {
+    "addr:city": "La Dorita",
+    "addr:full": "Ruta Provincial Nº 30 Paraje La Dorita-Malvinas - 4Ta. Sección",
+    "addr:postcode": "3196",
+    "addr:street": "Ruta Provincial 30",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Primaria 257",
+    "official_name": "Escuela Primaria Nº 257",
+    "operator:type": "public",
+    "ref:cue": "180014900"
+  }
+},
+{
+  "type": "node",
+  "id": 9593099302,
+  "lat": -29.8685250,
+  "lon": -59.4570979,
+  "tags": {
+    "addr:city": "El Carmen",
+    "addr:full": "Ruta Nacional Nº 12 Paraje El Carmen 3Ra. Sección",
+    "addr:postcode": "3196",
+    "addr:street": "José Alfredo Ferreira",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 627 Profesor Reinaldo Marin",
+    "official_name": "Escuela Primaria Nº 627 Profesor Reinaldo G. Marin",
+    "operator:type": "public",
+    "ref:cue": "180015000"
+  }
+},
+{
+  "type": "node",
+  "id": 9595198753,
+  "lat": -29.8266157,
+  "lon": -59.1469796,
+  "tags": {
+    "addr:city": "La Floresta",
+    "addr:postcode": "3196",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela 905",
+    "official_name": "Escuela Nº 905",
+    "operator:type": "public",
+    "ref:cue": "180020100"
+  }
+},
+{
+  "type": "node",
+  "id": 9595240812,
+  "lat": -28.9403058,
+  "lon": -58.8678463,
+  "tags": {
+    "addr:city": "Casualidad",
+    "addr:full": "Paraje Casualidad-Gob.Martinez",
+    "addr:postcode": "3440",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 844",
+    "official_name": "Escuela Nº 844",
+    "operator:type": "public",
+    "ref:cue": "Escuela Nº 844"
+  }
+},
+{
+  "type": "node",
+  "id": 9595262925,
+  "lat": -28.9247305,
+  "lon": -59.0059050,
+  "tags": {
+    "addr:city": "Monte Florido",
+    "addr:postcode": "3445",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 825",
+    "official_name": "Escuela Nº 825",
+    "operator:type": "public",
+    "ref:cue": "180023500"
+  }
+},
+{
+  "type": "node",
+  "id": 9595263618,
+  "lat": -28.8919441,
+  "lon": -58.9967621,
+  "tags": {
+    "addr:city": "El Bonete",
+    "addr:full": "Paraje Bonete",
+    "addr:postcode": "3445",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 856",
+    "official_name": "Escuela Nº 856",
+    "operator:type": "public",
+    "ref:cue": "180023600"
+  }
+},
+{
+  "type": "node",
+  "id": 9597250198,
+  "lat": -28.9310830,
+  "lon": -58.9711516,
+  "tags": {
+    "addr:city": "San José",
+    "addr:full": "Ruta Provincial Nº 19 Paraje San José",
+    "addr:postcode": "3445",
+    "addr:street": "Ruta Provincial 19",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 774 Guadalupe Fornies De López",
+    "official_name": "Escuela Nº 774 Guadalupe Fornies De Lopez",
+    "operator:type": "public",
+    "ref:cue": "180023700"
+  }
+},
+{
+  "type": "node",
+  "id": 9597251184,
+  "lat": -28.9760961,
+  "lon": -59.0468878,
+  "tags": {
+    "addr:city": "Naranjito",
+    "addr:full": "Paraje Naranjito",
+    "addr:postcode": "3440",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 702 Doctor Florian Oliver",
+    "official_name": "Escuela Nº 702 Dr. Florian Oliver",
+    "operator:type": "public",
+    "ref:cue": "180023900"
+  }
+},
+{
+  "type": "node",
+  "id": 9597251380,
+  "lat": -28.8457202,
+  "lon": -58.9704984,
+  "tags": {
+    "addr:city": "Salinas Grande",
+    "addr:postcode": "3445",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 457 Vicente Spagnolo",
+    "official_name": "Escuela Nº 457 Vicente Spagnolo",
+    "operator:type": "public",
+    "ref:cue": "180024000"
+  }
+},
+{
+  "type": "node",
+  "id": 9597251481,
+  "lat": -28.9112187,
+  "lon": -58.9339582,
+  "tags": {
+    "addr:city": "Gobernador Juan E. Martínez",
+    "addr:postcode": "3445",
+    "addr:street": "Libertad",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Nº455 \"Provincia De Formosa\"",
+    "official_name": "Escuela Nº 455 Provincia De Formosa",
+    "operator:type": "public",
+    "ref:cue": "180024100"
+  }
+},
+{
+  "type": "node",
+  "id": 9597251663,
+  "lat": -28.9070776,
+  "lon": -58.8933985,
+  "tags": {
+    "addr:city": "Colonia Gobernador Gallino",
+    "addr:full": "Ruta Nº 80 Colonia Gdor.Gallino",
+    "addr:postcode": "3445",
+    "addr:street": "Ruta Provincial 80",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 322",
+    "official_name": "Escuela Primaria Nº 322",
+    "operator:type": "public",
+    "ref:cue": "180024200"
+  }
+},
+{
+  "type": "node",
+  "id": 9597664038,
+  "lat": -28.9444991,
+  "lon": -59.0268853,
+  "tags": {
+    "addr:city": "Monte Florido",
+    "addr:full": "Ruta Nº 19 Paraje Monte Florido Sur",
+    "addr:postcode": "3445",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 77",
+    "official_name": "Escuela Nº 77",
+    "operator:type": "public",
+    "ref:cue": "180024300"
+  }
+},
+{
+  "type": "node",
+  "id": 9597664094,
+  "lat": -28.8130154,
+  "lon": -58.9313448,
+  "tags": {
+    "addr:city": "Costa Santa Lucia",
+    "addr:postcode": "3449",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela 711 Pedro Antonio Traversaro",
+    "official_name": "Escuela Primaria Nº 711 Pedro Antonio Traversaro",
+    "operator:type": "public",
+    "ref:cue": "180024900"
+  }
+},
+{
+  "type": "node",
+  "id": 9597664112,
+  "lat": -28.7638504,
+  "lon": -58.9236130,
+  "tags": {
+    "addr:city": "Arroyo Paraiso",
+    "addr:full": "Paraje Arroyo Paraiso- 3Ra.Sección",
+    "addr:postcode": "3448",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela 341",
+    "official_name": "Escuela Nº 341",
+    "operator:type": "public",
+    "ref:cue": "180025200"
+  }
+},
+{
+  "type": "node",
+  "id": 9597671235,
+  "lat": -28.9126999,
+  "lon": -58.6484383,
+  "tags": {
+    "addr:city": "Chañaral",
+    "addr:postcode": "3473",
+    "addr:street": "Ruta Nacional 123 General Joaquín Madariaga",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela 327 Tomás De Estrada",
+    "official_name": "Escuela Nº 327 Tomás E. De Estrada",
+    "operator:type": "public",
+    "ref:cue": "180025300"
+  }
+},
+{
+  "type": "node",
+  "id": 9599927003,
+  "lat": -29.5225740,
+  "lon": -58.5503211,
+  "tags": {
+    "addr:city": "Tres Bocas Del Yatay",
+    "addr:full": "Ruta Prov.Nº.140 Pje.3 Bocas Del Yatay-Perugorria",
+    "addr:postcode": "3461",
+    "addr:street": "Ruta Provincial 140",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 334 General José Matías Zapiola",
+    "official_name": "Escuela Nº 334 General José Matías Zapiola",
+    "operator:type": "public",
+    "ref:cue": "180028100"
+  }
+},
+{
+  "type": "node",
+  "id": 9599927008,
+  "lat": -29.4415513,
+  "lon": -58.6481758,
+  "tags": {
+    "addr:city": "Ñandubay",
+    "addr:postcode": "3461",
+    "addr:street": "Ruta Provincial 23",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 867 III Brigada De Infantería",
+    "official_name": "Escuela Nº 867 III Brigada De Infantería",
+    "operator:type": "public",
+    "ref:cue": "180028300"
+  }
+},
+{
+  "type": "node",
+  "id": 9599953932,
+  "lat": -29.5482296,
+  "lon": -58.7201181,
+  "tags": {
+    "addr:city": "Lomas",
+    "addr:postcode": "3461",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 366",
+    "official_name": "Escuela Primaria Nº 366",
+    "operator:type": "public",
+    "ref:cue": "180027400"
+  }
+},
+{
+  "type": "node",
+  "id": 9599953979,
+  "lat": -29.6003266,
+  "lon": -58.6788352,
+  "tags": {
+    "addr:city": "Lomas",
+    "addr:full": "4ª Sección-Perugorria",
+    "addr:postcode": "3461",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 206",
+    "official_name": "Escuela Nº 206",
+    "operator:type": "public",
+    "ref:cue": "180027500"
+  }
+},
+{
+  "type": "node",
+  "id": 9599954201,
+  "lat": -29.5471478,
+  "lon": -58.6353260,
+  "tags": {
+    "addr:city": "Arroyo Seco",
+    "addr:full": "Ruta Provincial Nº 23 Paraje Arroyo Seco",
+    "addr:postcode": "3461",
+    "addr:street": "Ruta Provincial 23",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 781 Primera Junta",
+    "official_name": "Escuela Primaria Nº 781 Primera Junta",
+    "operator:type": "public",
+    "ref:cue": "180027600"
+  }
+},
+{
+  "type": "node",
+  "id": 9599954327,
+  "lat": -29.3269255,
+  "lon": -58.8016446,
+  "tags": {
+    "addr:city": "Palmitas",
+    "addr:full": "Paraje Palmita - 5ª Sección",
+    "addr:postcode": "3461",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 839 Macacha Güemes",
+    "official_name": "Escuela Nº 839 Macacha Güemes",
+    "operator:type": "public",
+    "ref:cue": "180027700"
+  }
+},
+{
+  "type": "node",
+  "id": 9599954835,
+  "lat": -29.4698167,
+  "lon": -58.8468504,
+  "tags": {
+    "addr:city": "Malezal",
+    "addr:full": "Paraje El Malezal",
+    "addr:postcode": "3461",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 880 Gustavo Antonio Graciano",
+    "official_name": "Escuela Nº 880 Gustavo Antonio Graciano",
+    "operator:type": "public",
+    "ref:cue": "180027800"
+  }
+},
+{
+  "type": "node",
+  "id": 9601981376,
+  "lat": -29.3618225,
+  "lon": -58.5873450,
+  "tags": {
+    "addr:city": "Vaca Paso",
+    "addr:postcode": "3461",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 339",
+    "official_name": "Escuela Nº 339",
+    "operator:type": "public",
+    "ref:cue": "180032200"
+  }
+},
+{
+  "type": "node",
+  "id": 9601981395,
+  "lat": -29.1691374,
+  "lon": -59.2864590,
+  "tags": {
+    "addr:city": "Soledad",
+    "addr:full": "Paraje Soledad Primera sección",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 717 Obispo Alberto Devoto",
+    "official_name": "Escuela Nº 717 Obispo Alberto Devoto",
+    "operator:type": "public",
+    "ref:cue": "180032600"
+  }
+},
+{
+  "type": "node",
+  "id": 9609292663,
+  "lat": -28.8636145,
+  "lon": -58.8216682,
+  "tags": {
+    "addr:city": "Colonia Juan Ramón Vidal",
+    "addr:postcode": "3445",
+    "addr:street": "Ruta Provincial 113",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 800",
+    "official_name": "Escuela Nº 800",
+    "operator:type": "public",
+    "ref:cue": "180033900"
+  }
+},
+{
+  "type": "node",
+  "id": 9609298023,
+  "lat": -28.8716026,
+  "lon": -58.8676682,
+  "tags": {
+    "addr:city": "Cerna",
+    "addr:postcode": "3845",
+    "addr:street": "Ruta Provincial 80",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 138 Luis Vernet",
+    "official_name": "Escuela Nº 138 Luis Vernet",
+    "operator:type": "public",
+    "ref:cue": "180034100"
+  }
+},
+{
+  "type": "node",
+  "id": 9609298769,
+  "lat": -28.7911376,
+  "lon": -58.7139809,
+  "tags": {
+    "addr:city": "Estación Santiago Alcorta",
+    "addr:postcode": "3446",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 691",
+    "official_name": "Escuela Nº 691",
+    "operator:type": "public",
+    "ref:cue": "180035900"
+  }
+},
+{
+  "type": "node",
+  "id": 9609298855,
+  "lat": -28.7815744,
+  "lon": -58.6795412,
+  "tags": {
+    "addr:city": "Colonia 2 De Abril",
+    "addr:full": "Colonia 2 De Abril - Pedro R.Fernández",
+    "addr:postcode": "3446",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 352 Presbitero Antonio De La Trinidad Martinez De Ibarra",
+    "official_name": "Escuela Nº 352 Presbitero Antonio De La Trinidad  Martinez De Ibarra",
+    "operator:type": "public",
+    "ref:cue": "180036000"
+  }
+},
+{
+  "type": "node",
+  "id": 9629864709,
+  "lat": -29.6355639,
+  "lon": -58.6125875,
+  "tags": {
+    "addr:city": "Tierra Colorada",
+    "addr:postcode": "3461",
+    "addr:street": "Ruta Provincial 23",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 925 Gobernador Elias Galvan",
+    "official_name": "Escuela Nº 925 Gobernador Elias Galvan",
+    "operator:type": "public",
+    "ref:cue": "180027900"
+  }
+},
+{
+  "type": "node",
+  "id": 9629864728,
+  "lat": -29.7044361,
+  "lon": -59.3491885,
+  "tags": {
+    "addr:city": "Campo Morato",
+    "addr:postcode": "3454",
+    "addr:street": "Ruta Provincial 58",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 721 José Anacleto Vargas",
+    "official_name": "Escuela Primaria Nº 721 José Anacleto Vargas",
+    "operator:type": "public",
+    "ref:cue": "180028500"
+  }
+},
+{
+  "type": "node",
+  "id": 9629864776,
+  "lat": -28.9931791,
+  "lon": -59.0790169,
+  "tags": {
+    "addr:city": "Villa Córdoba",
+    "addr:postcode": "3440",
+    "addr:street": "Avenida Italia",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 509 Base Aeronaval Comandante Espora",
+    "official_name": "Escuela Nº 509 Base Aeronaval Comandante Espora",
+    "operator:type": "public",
+    "ref:cue": "180030500"
+  }
+},
+{
+  "type": "node",
+  "id": 9632480676,
+  "lat": -28.8400405,
+  "lon": -58.8301672,
+  "tags": {
+    "addr:city": "9 de Julio",
+    "addr:postcode": "3445",
+    "addr:street": "Belgrano",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 137 Pedro Benjamin Serrano",
+    "official_name": "Escuela Nº 137 Pedro Benjamin Serrano",
+    "operator:type": "public",
+    "ref:cue": "180030900"
+  }
+},
+{
+  "type": "node",
+  "id": 9634407516,
+  "lat": -29.1779553,
+  "lon": -58.7031006,
+  "tags": {
+    "addr:city": "Paso Tala",
+    "addr:postcode": "3461",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 39 Curuzu Caa",
+    "official_name": "Escuela Nº 39 Curuzu Caa",
+    "operator:type": "public",
+    "ref:cue": "180032100"
+  }
+},
+{
+  "type": "node",
+  "id": 9634541071,
+  "lat": -29.5488378,
+  "lon": -59.3678115,
+  "tags": {
+    "addr:city": "c",
+    "addr:full": "Ruta Provincial Nº 14 Pje. La Cucucha-4Ta.Secc.",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Nº 972 Doña Juana Espíndola de Alcaraz",
+    "official_name": "Escuela Nº 972 Doña Juana B. Espindola De Alcaraz",
+    "operator:type": "public",
+    "ref:cue": "180159200"
+  }
+},
+{
+  "type": "node",
+  "id": 9641407495,
+  "lat": -29.2332995,
+  "lon": -59.0753779,
+  "tags": {
+    "addr:city": "Colonia Timbó",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 17",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 35 Angel Silva",
+    "official_name": "Escuela Nº 35 Angel Silva",
+    "operator:type": "public",
+    "ref:cue": "180087800"
+  }
+},
+{
+  "type": "node",
+  "id": 9641649735,
+  "lat": -29.1577969,
+  "lon": -59.1557131,
+  "tags": {
+    "addr:city": "Luján",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 746 Pedro Esteban Maidana",
+    "official_name": "Escuela Nº 746 Pedro Esteban Maidana",
+    "operator:type": "public",
+    "ref:cue": "180088300"
+  }
+},
+{
+  "type": "node",
+  "id": 9641649773,
+  "lat": -29.2282697,
+  "lon": -59.1232099,
+  "tags": {
+    "addr:city": "Alamos",
+    "addr:full": "Ruta Provincial Nº 25 Paraje Alamos - 2ª Sección",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 25",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 541 Lorenzo Zarantonelli",
+    "official_name": "Escuela Primaria Nº 541 Lorenzo Zarantonelli",
+    "operator:type": "public",
+    "ref:cue": "180088400"
+  }
+},
+{
+  "type": "node",
+  "id": 9646596716,
+  "lat": -29.3596938,
+  "lon": -59.1870128,
+  "tags": {
+    "addr:city": "El Transito",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 26",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 306",
+    "official_name": "Escuela Nº 306",
+    "operator:type": "public",
+    "ref:cue": "180089200"
+  }
+},
+{
+  "type": "node",
+  "id": 9652411251,
+  "lat": -29.5281917,
+  "lon": -59.4390309,
+  "tags": {
+    "addr:city": "Stella Maris",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 276 Serafin Ibañez",
+    "official_name": "Escuela Nº 276 Serafin Ibañez",
+    "operator:type": "public",
+    "ref:cue": "180093800"
+  }
+},
+{
+  "type": "node",
+  "id": 9652411453,
+  "lat": -29.6008359,
+  "lon": -59.2283437,
+  "tags": {
+    "addr:city": "Pago Redondo",
+    "addr:full": "Campo Vecinal Pje.4Ta. Sección",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 595 Raúl Ramón Balestra",
+    "official_name": "Escuela Nº 595 Raúl Ramón Balestra",
+    "operator:type": "public",
+    "ref:cue": "180093900"
+  }
+},
+{
+  "type": "node",
+  "id": 9652411765,
+  "lat": -29.7527257,
+  "lon": -59.2989681,
+  "tags": {
+    "addr:city": "Invernada",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 58",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 592",
+    "official_name": "Escuela Primaria Común Nº 592",
+    "operator:type": "public",
+    "ref:cue": "180094000"
+  }
+},
+{
+  "type": "node",
+  "id": 9655005133,
+  "lat": -29.7866762,
+  "lon": -59.3396015,
+  "tags": {
+    "addr:city": "Paso Fanegas",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 58",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 780",
+    "official_name": "Escuela Nº 780",
+    "operator:type": "public",
+    "ref:cue": "180094200"
+  }
+},
+{
+  "type": "node",
+  "id": 9655005158,
+  "lat": -29.4497359,
+  "lon": -59.2309070,
+  "tags": {
+    "addr:city": "Colonia Elenita",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 179",
+    "official_name": "Escuela Nº 179",
+    "operator:type": "public",
+    "ref:cue": "180094300"
+  }
+},
+{
+  "type": "node",
+  "id": 9656657584,
+  "lat": -28.8364772,
+  "lon": -59.0039836,
+  "tags": {
+    "addr:city": "Cruz De Los Milagros",
+    "addr:full": "Ruta Provincial Nº 80 Cruz De Los Milagros",
+    "addr:postcode": "3440",
+    "addr:street": "Avenida Corrientes",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 682 Pedro Acevedo Avalos",
+    "official_name": "Escuela Nº 682 Pedro Acevedo Avalos",
+    "operator:type": "public",
+    "ref:cue": "180078400"
+  }
+},
+{
+  "type": "node",
+  "id": 9657158896,
+  "lat": -29.0238773,
+  "lon": -59.1436348,
+  "tags": {
+    "addr:city": "Rincón de Santa Lucía",
+    "addr:postcode": "3440",
+    "addr:street": "Ruta Provincial 38",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 433 Juan Torres De Vera y Aragon",
+    "official_name": "Escuela Nº 433 Juan Torres De Vera y Aragon",
+    "operator:type": "public",
+    "ref:cue": "180078500"
+  }
+},
+{
+  "type": "node",
+  "id": 9659219838,
+  "lat": -28.9642111,
+  "lon": -59.1252119,
+  "tags": {
+    "addr:city": "Colonia Martínez",
+    "addr:postcode": "3443",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 508 Gendarmería Nacional",
+    "official_name": "Escuela Nº 508 Gendarmería Nacional",
+    "operator:type": "public",
+    "ref:cue": "180079000"
+  }
+},
+{
+  "type": "node",
+  "id": 9659219859,
+  "lat": -28.8746800,
+  "lon": -59.0329376,
+  "tags": {
+    "addr:city": "Algarrobos",
+    "addr:postcode": "3440",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 453 Naín Chaín",
+    "official_name": "Escuela Primaria Nº 453 Naín Chaín",
+    "operator:type": "public",
+    "ref:cue": "180079100"
+  }
+},
+{
+  "type": "node",
+  "id": 9659219889,
+  "lat": -28.9027947,
+  "lon": -59.0558642,
+  "tags": {
+    "addr:city": "Algarrobos",
+    "addr:postcode": "3441",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 78 Florentina Martinez De Gomez",
+    "official_name": "Escuela Nº 78 Florentina Martinez De Gomez",
+    "operator:type": "public",
+    "ref:cue": "180079500"
+  }
+},
+{
+  "type": "node",
+  "id": 9661373446,
+  "lat": -29.0256998,
+  "lon": -59.1801328,
+  "tags": {
+    "addr:city": "Lavalle",
+    "addr:postcode": "3443",
+    "addr:street": "Caá Guazú",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 458 Provincia De Misiones",
+    "official_name": "Escuela Nº 458 Provincia De Misiones",
+    "operator:type": "public",
+    "ref:cue": "180083700"
+  }
+},
+{
+  "type": "node",
+  "id": 9661443177,
+  "lat": -29.3554840,
+  "lon": -59.2355857,
+  "tags": {
+    "addr:city": "Colonia Sauce",
+    "addr:full": "Paraje El Sauce - 3Ra.Sección",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 877",
+    "official_name": "Escuela Nº 877",
+    "operator:type": "public",
+    "ref:cue": "180094600"
+  }
+},
+{
+  "type": "node",
+  "id": 9661443192,
+  "lat": -29.2748468,
+  "lon": -59.2577080,
+  "tags": {
+    "addr:city": "San Antonio",
+    "addr:full": "Paraje San Antonio - 3Ra. Sección",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 718 Doctor Simón Garcia De Cossio",
+    "official_name": "Escuela Nº 718 Doctor Simón Garcia De Cossio",
+    "operator:type": "public",
+    "ref:cue": "180094500"
+  }
+},
+{
+  "type": "node",
+  "id": 9661955871,
+  "lat": -29.6678933,
+  "lon": -59.4186487,
+  "tags": {
+    "addr:city": "Bañado San Antonio",
+    "addr:full": "Bañado San Antonio - 5Ta. Sección",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 54",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 310",
+    "official_name": "Escuela Nº 310",
+    "operator:type": "public",
+    "ref:cue": "180094700"
+  }
+},
+{
+  "type": "node",
+  "id": 9661955885,
+  "lat": -29.5985579,
+  "lon": -59.2817503,
+  "tags": {
+    "addr:city": "La Marta",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 934 Coronel Cornelio Refojos",
+    "official_name": "Escuela Nº 934 Coronel Cornelio Refojos",
+    "operator:type": "public",
+    "ref:cue": "180094800"
+  }
+},
+{
+  "type": "node",
+  "id": 9661955958,
+  "lat": -29.6086973,
+  "lon": -59.4568766,
+  "tags": {
+    "addr:city": "San Antonio",
+    "addr:full": "Paraje San Antonio- 5Ta. Sección",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 295",
+    "official_name": "Escuela Primaria Nº 295",
+    "operator:type": "public",
+    "ref:cue": "180094900"
+  }
+},
+{
+  "type": "node",
+  "id": 9661956012,
+  "lat": -29.7034725,
+  "lon": -59.3842652,
+  "tags": {
+    "addr:city": "Buena Esperanza",
+    "addr:full": "Ruta Nacional 12",
+    "addr:postcode": "3450",
+    "addr:street": "José A. Ferreira",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 594 Armando Baleiron",
+    "official_name": "Escuela Primaria Nº 594 Armando F. Baleiron",
+    "operator:type": "public",
+    "ref:cue": "180095000"
+  }
+},
+{
+  "type": "node",
+  "id": 9661956066,
+  "lat": -29.6438126,
+  "lon": -59.3453240,
+  "tags": {
+    "addr:city": "Paso San Juan",
+    "addr:full": "Ruta Nacional 12",
+    "addr:postcode": "3450",
+    "addr:street": "José A. Ferreira",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 948 José Hernández",
+    "official_name": "Escuela Nº 948 José Hernández",
+    "operator:type": "public",
+    "ref:cue": "180095100"
+  }
+},
+{
+  "type": "node",
+  "id": 9661956327,
+  "lat": -29.5530931,
+  "lon": -59.1896371,
+  "tags": {
+    "addr:city": "Pago Redondo",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 677",
+    "official_name": "Escuela Nº 677",
+    "operator:type": "public",
+    "ref:cue": "180095200"
+  }
+},
+{
+  "type": "node",
+  "id": 9663738787,
+  "lat": -29.2682407,
+  "lon": -58.9975712,
+  "tags": {
+    "addr:city": "Punta Marucha",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 83",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 480",
+    "official_name": "Escuela Nº 480",
+    "operator:type": "public",
+    "ref:cue": "180095900"
+  }
+},
+{
+  "type": "node",
+  "id": 9663754212,
+  "lat": -29.2142638,
+  "lon": -58.9564937,
+  "tags": {
+    "addr:city": "Maruchitas",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 543",
+    "official_name": "Escuela Primaria Nº 543",
+    "operator:type": "public",
+    "ref:cue": "180096000"
+  }
+},
+{
+  "type": "node",
+  "id": 9664103720,
+  "lat": -29.3544259,
+  "lon": -58.8692567,
+  "tags": {
+    "addr:city": "Itá Curubí",
+    "addr:full": "Ruta Provincial N°153 Paraje Itá Curubí - 2Da. Sección",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 154",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 544",
+    "official_name": "Escuela Nº 544",
+    "operator:type": "public",
+    "ref:cue": "180096200"
+  }
+},
+{
+  "type": "node",
+  "id": 9664103727,
+  "lat": -29.7057127,
+  "lon": -59.2932983,
+  "tags": {
+    "addr:city": "Paso Los Angeles",
+    "addr:full": "Ruta Provincial Nº 64 Paraje Paso Los Angeles - 4Ta.Secc.",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 340",
+    "official_name": "Escuela Nº 340",
+    "operator:type": "public",
+    "ref:cue": "180096300"
+  }
+},
+{
+  "type": "node",
+  "id": 9664104021,
+  "lat": -29.1904014,
+  "lon": -59.1922623,
+  "tags": {
+    "addr:city": "Colonia Porvenir",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 464 Paso De Los Libres",
+    "official_name": "Escuela Nº 464 Paso De Los Libres",
+    "operator:type": "public",
+    "ref:cue": "180096400"
+  }
+},
+{
+  "type": "node",
+  "id": 9664104130,
+  "lat": -29.1553714,
+  "lon": -59.0476127,
+  "tags": {
+    "addr:city": "Punta Ifran",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 513",
+    "official_name": "Escuela Nº 513",
+    "operator:type": "public",
+    "ref:cue": "180096600"
+  }
+},
+{
+  "type": "node",
+  "id": 9664152543,
+  "lat": -29.4420503,
+  "lon": -59.1290967,
+  "tags": {
+    "addr:city": "Costa Batel",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 897",
+    "official_name": "Escuela Nº 897",
+    "operator:type": "public",
+    "ref:cue": "180095700"
+  }
+},
+{
+  "type": "node",
+  "id": 9664153044,
+  "lat": -29.0855148,
+  "lon": -59.1008150,
+  "tags": {
+    "addr:city": "Colonia Isabel Victoria",
+    "addr:full": "Domingo Decotto 459 Colonia Isabel Victoria - 1Ra. Sección",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 459 Domingo Decotto",
+    "official_name": "Escuela Primaria Nº 459 Domingo Decotto",
+    "operator:type": "public",
+    "ref:cue": "180096800"
+  }
+},
+{
+  "type": "node",
+  "id": 9680630321,
+  "lat": -29.3396643,
+  "lon": -59.3672695,
+  "tags": {
+    "addr:city": "Santa Rosa",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 82",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 593",
+    "official_name": "Escuela Nº 593",
+    "operator:type": "public",
+    "ref:cue": "180097200"
+  }
+},
+{
+  "type": "node",
+  "id": 9681344486,
+  "lat": -29.2229858,
+  "lon": -59.3125406,
+  "tags": {
+    "addr:city": "Isla Sola",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 82",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 485",
+    "official_name": "Escuela Primaria Nº 485",
+    "operator:type": "public",
+    "ref:cue": "180097300"
+  }
+},
+{
+  "type": "node",
+  "id": 9681344531,
+  "lat": -29.3946689,
+  "lon": -59.3903308,
+  "tags": {
+    "addr:city": "El Cerrito",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 82",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 319 Juan Wolfgang Scheller",
+    "official_name": "Escuela Nº 319 Juan Wolfgang Scheller",
+    "operator:type": "public",
+    "ref:cue": "180097400"
+  }
+},
+{
+  "type": "node",
+  "id": 9681344618,
+  "lat": -29.5081433,
+  "lon": -59.3907596,
+  "tags": {
+    "addr:city": "San Gregorio",
+    "addr:street": "Ruta Provincial 82",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 861 Doctor Miguel Sussini",
+    "official_name": "Escuela Nº 861 Doctor Miguel Sussini",
+    "operator:type": "public",
+    "ref:cue": "180097500"
+  }
+},
+{
+  "type": "node",
+  "id": 9681344687,
+  "lat": -29.3547643,
+  "lon": -59.2951540,
+  "tags": {
+    "addr:city": "Manantiales",
+    "addr:full": "Pje. Manantiales-3Ra. Sección",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 446 Manuela Pedraza",
+    "official_name": "Escuela Primaria Nº 446 Manuela Pedraza",
+    "operator:type": "public",
+    "ref:cue": "180097600"
+  }
+},
+{
+  "type": "node",
+  "id": 9681344730,
+  "lat": -29.3253443,
+  "lon": -59.3158011,
+  "tags": {
+    "addr:city": "Cocalito",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 336 Juana Maidana De Pared",
+    "official_name": "Escuela Primaria Nº 336 Juana A. Maidana De Pared",
+    "operator:type": "public",
+    "ref:cue": "180097800"
+  }
+},
+{
+  "type": "node",
+  "id": 9681344749,
+  "lat": -29.2897839,
+  "lon": -59.3567830,
+  "tags": {
+    "addr:city": "Establecimiento El Rubio",
+    "addr:full": "Ex Ruta N°82 Pje. El Rubio - 3Ra. Sección",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 82",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 782 Fray Luis Beltrán",
+    "official_name": "Escuela Nº 782 Fray Luis Beltrán",
+    "operator:type": "public",
+    "ref:cue": "180097900"
+  }
+},
+{
+  "type": "node",
+  "id": 9684222186,
+  "lat": -29.6701993,
+  "lon": -59.1629368,
+  "tags": {
+    "addr:city": "Rincón Del Pago",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 61",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 770",
+    "official_name": "Escuela Primaria Nº 770",
+    "operator:type": "public",
+    "ref:cue": "180100900"
+  }
+},
+{
+  "type": "node",
+  "id": 9684222345,
+  "lat": -29.5942432,
+  "lon": -59.3483177,
+  "tags": {
+    "addr:city": "San Martín",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 679",
+    "official_name": "Escuela Primaria Común Nº 679",
+    "operator:type": "public",
+    "ref:cue": "180101200"
+  }
+},
+{
+  "type": "node",
+  "id": 9686684000,
+  "lat": -29.0815876,
+  "lon": -59.0578528,
+  "tags": {
+    "addr:city": "Paranacito",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 597 Deolinda De Masdeu",
+    "official_name": "Escuela Nº 597 Deolinda F. De Masdeu",
+    "operator:type": "public",
+    "ref:cue": "180101800"
+  }
+},
+{
+  "type": "node",
+  "id": 9686691519,
+  "lat": -29.0732760,
+  "lon": -59.1388357,
+  "tags": {
+    "addr:city": "Colonia Progreso",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 115",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 751 Tambor De Tacuarí",
+    "official_name": "Escuela Primaria Nº 751 Tambor De Tacuarí",
+    "operator:type": "public",
+    "ref:cue": "180101900"
+  }
+},
+{
+  "type": "node",
+  "id": 9686691766,
+  "lat": -29.2369983,
+  "lon": -59.1652617,
+  "tags": {
+    "addr:city": "Casualidad",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 116",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela 745 Rosa Guarú",
+    "official_name": "Escuela Nº 745 Rosa Guarú",
+    "operator:type": "public",
+    "ref:cue": "180102300"
+  }
+},
+{
+  "type": "node",
+  "id": 9690718163,
+  "lat": -29.7442133,
+  "lon": -59.5974439,
+  "tags": {
+    "addr:city": "Isla Talar",
+    "addr:postcode": "3196",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 377 Costa Talar Zona Isla",
+    "official_name": "Escuela Nº 377 Costa Talar Zona Isla",
+    "operator:type": "public",
+    "ref:cue": "180153200"
+  }
+},
+{
+  "type": "node",
+  "id": 9690722624,
+  "lat": -29.1213700,
+  "lon": -59.1687468,
+  "tags": {
+    "addr:city": "Colonia Carolina",
+    "addr:postcode": "3451",
+    "addr:street": "Ruta Provincial 19",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 512 Señorita Maria Magdalena Cenoz",
+    "official_name": "Escuela Nº 512 Señorita Maria Magdalena Cenoz",
+    "operator:type": "public",
+    "ref:cue": "180096900"
+  }
+},
+{
+  "type": "node",
+  "id": 9690722638,
+  "lat": -29.1409404,
+  "lon": -59.1362440,
+  "tags": {
+    "addr:city": "Colonia Carolina",
+    "addr:full": "Giovanni Stortti Colonia Carolina-1Ra. Sección",
+    "addr:postcode": "3451",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 591 Los Inmigrantes",
+    "official_name": "Escuela Nº 591 Los Inmigrantes",
+    "operator:type": "public",
+    "ref:cue": "180097000"
+  }
+},
+{
+  "type": "node",
+  "id": 9693393511,
+  "lat": -29.4028781,
+  "lon": -59.3460027,
+  "tags": {
+    "addr:city": "San Ramón",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 524",
+    "official_name": "Escuela Primaria Nº 524",
+    "operator:type": "public",
+    "ref:cue": "180097100"
+  }
+},
+{
+  "type": "node",
+  "id": 9693430901,
+  "lat": -29.4347712,
+  "lon": -59.3668455,
+  "tags": {
+    "addr:city": "Los Ceibos",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 174",
+    "official_name": "Escuela Nº 174",
+    "operator:type": "public",
+    "ref:cue": "180098000"
+  }
+},
+{
+  "type": "node",
+  "id": 9693431037,
+  "lat": -29.4986258,
+  "lon": -59.3165747,
+  "tags": {
+    "addr:city": "San Isidro",
+    "addr:full": "Av. Richa Miguel Paraje San Isidro - 4Ta. Sección",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 526 Doctor Diego Nicolás Díaz Colodrero",
+    "official_name": "Escuela Nº 526 Doctor Diego Nicolás Díaz Colodrero",
+    "operator:type": "public",
+    "ref:cue": "180101000"
+  }
+},
+{
+  "type": "node",
+  "id": 9693431050,
+  "lat": -29.1749335,
+  "lon": -58.8898822,
+  "tags": {
+    "addr:city": "Batel",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Nacional 12 Soberanía Nacional",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 274 Luis Díaz Colodrero",
+    "official_name": "Escuela Nº 274 Luis Ma. Díaz Colodrero",
+    "operator:type": "public",
+    "ref:cue": "180101400"
+  }
+},
+{
+  "type": "node",
+  "id": 9693431162,
+  "lat": -29.1459155,
+  "lon": -59.1866218,
+  "tags": {
+    "addr:city": "Colonia Carolina",
+    "addr:postcode": "3450",
+    "addr:street": "Avenida Tomás Mazzanti",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Nº406 \"José Jacinto Rolon\"",
+    "official_name": "Escuela Nº 406 José Jacinto Rolon",
+    "operator": "Ministerio de Educación de Corrientes",
+    "operator:type": "public",
+    "ref:cue": "180101500"
+  }
+},
+{
+  "type": "node",
+  "id": 9698629590,
+  "lat": -29.2181917,
+  "lon": -59.2298953,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 461 José Hernández",
+    "official_name": "Escuela Nº 461 José Hernández",
+    "operator:type": "public",
+    "ref:cue": "180104000"
+  }
+},
+{
+  "type": "node",
+  "id": 9698629622,
+  "lat": -29.3932093,
+  "lon": -59.2967894,
+  "tags": {
+    "addr:city": "Buena Vista",
+    "addr:postcode": "3454",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 690 Wolf Schcolnik",
+    "official_name": "Escuela Nº 690 Wolf Schcolnik",
+    "operator:type": "public",
+    "ref:cue": "180104100"
+  }
+},
+{
+  "type": "node",
+  "id": 9698629635,
+  "lat": -29.2649810,
+  "lon": -59.2324573,
+  "tags": {
+    "addr:city": "Colonia Mercedes Cossio",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 716 Maria Mercedes Dho",
+    "official_name": "Escuela Nº 716 Maria Mercedes Dho",
+    "operator:type": "public",
+    "ref:cue": "180104200"
+  }
+},
+{
+  "type": "node",
+  "id": 9698629802,
+  "lat": -29.6033652,
+  "lon": -59.4124921,
+  "tags": {
+    "addr:city": "El Quebracho",
+    "addr:postcode": "3454",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 277",
+    "official_name": "Escuela Primaria Nº 277",
+    "operator:type": "public",
+    "ref:cue": "180104300"
+  }
+},
+{
+  "type": "node",
+  "id": 9698629819,
+  "lat": -29.7210732,
+  "lon": -59.4306583,
+  "tags": {
+    "addr:city": "Estancia Santa Rita",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 54",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 866 Santa Rita",
+    "official_name": "Escuela Nº 866 Santa Rita",
+    "operator:type": "public",
+    "ref:cue": "180104400"
+  }
+},
+{
+  "type": "node",
+  "id": 9698629881,
+  "lat": -29.3964323,
+  "lon": -59.1253080,
+  "tags": {
+    "addr:city": "Mora",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 292",
+    "official_name": "Escuela Nº 292",
+    "operator:type": "public",
+    "ref:cue": "180104500"
+  }
+},
+{
+  "type": "node",
+  "id": 9698629891,
+  "lat": -29.3656491,
+  "lon": -59.0771712,
+  "tags": {
+    "addr:city": "Mora",
+    "addr:full": "Paraje Mora",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 467 Maria Zenon De Zenon",
+    "official_name": "Escuela Nº 467 Maria Zenon De Zenon",
+    "operator:type": "public",
+    "ref:cue": "180104600"
+  }
+},
+{
+  "type": "node",
+  "id": 9698630005,
+  "lat": -29.2908009,
+  "lon": -58.8573520,
+  "tags": {
+    "addr:city": "Itá Carubí",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 154",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 361 Luis Antonio Pichon",
+    "official_name": "Escuela Nº 361 Luis Antonio Pichon",
+    "operator:type": "public",
+    "ref:cue": "180104700"
+  }
+},
+{
+  "type": "node",
+  "id": 9699101575,
+  "lat": -29.3542591,
+  "lon": -59.3300709,
+  "tags": {
+    "addr:city": "Las Mercedes",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 865",
+    "official_name": "Escuela Nº 865",
+    "operator:type": "public",
+    "ref:cue": "180105000"
+  }
+},
+{
+  "type": "node",
+  "id": 9704052108,
+  "lat": -29.8479855,
+  "lon": -58.8090976,
+  "tags": {
+    "addr:city": "Concepción",
+    "addr:postcode": "3463",
+    "addr:street": "Ruta Provincial 23",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 655 Dora Antonia Guerrero De Sanchez",
+    "official_name": "Escuela Nº 655 Dora Antonia Guerrero De Sanchez",
+    "operator:type": "public",
+    "ref:cue": "180105900"
+  }
+},
+{
+  "type": "node",
+  "id": 9705115488,
+  "lat": -29.1672528,
+  "lon": -59.3355171,
+  "tags": {
+    "addr:city": "Puerto Boca",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 348 Doña Goya",
+    "official_name": "Escuela Primaria Nº 348 Doña Goya",
+    "operator:type": "public",
+    "ref:cue": "180108100"
+  }
+},
+{
+  "type": "node",
+  "id": 9707936846,
+  "lat": -29.9408452,
+  "lon": -59.2065458,
+  "tags": {
+    "addr:city": "Campo La Emilia",
+    "addr:full": "Campo La Emilia - 3Ra. Sección",
+    "addr:postcode": "3196",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 31",
+    "official_name": "Escuela Nº 31",
+    "operator:type": "public",
+    "ref:cue": "180114700"
+  }
+},
+{
+  "type": "node",
+  "id": 9707936847,
+  "lat": -29.7938297,
+  "lon": -58.7524060,
+  "tags": {
+    "addr:city": "Ovejita",
+    "addr:postcode": "3463",
+    "addr:street": "Ruta Provincial 23",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 272",
+    "official_name": "Escuela Nº 272",
+    "operator:type": "public",
+    "ref:cue": "180114800"
+  }
+},
+{
+  "type": "node",
+  "id": 9708167004,
+  "lat": -29.1763579,
+  "lon": -59.1253410,
+  "tags": {
+    "addr:city": "Laguna Pucú",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 552 Petrona Schneider De Gandulfo",
+    "official_name": "Escuela Primaria Nº 552 Petrona Schneider De Gandulfo",
+    "operator:type": "public",
+    "ref:cue": "180087900"
+  }
+},
+{
+  "type": "node",
+  "id": 9708167078,
+  "lat": -29.8040750,
+  "lon": -59.3965186,
+  "tags": {
+    "addr:city": "Santa Rosa",
+    "addr:full": "Ruta Nacional 12 Paso Santa Rosa-5Ta.Sección",
+    "addr:postcode": "3450",
+    "addr:street": "José A. Ferreira",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 320",
+    "official_name": "Escuela Primaria Nº 320",
+    "operator:type": "public",
+    "ref:cue": "180094100"
+  }
+},
+{
+  "type": "node",
+  "id": 9708167091,
+  "lat": -29.4531572,
+  "lon": -59.3101771,
+  "tags": {
+    "addr:city": "Santa Maria",
+    "addr:full": "Pje. Santa Maria - 3Ra. Sección",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 882 Constitución Nacional",
+    "official_name": "Escuela Nº 882 Constitución Nacional",
+    "operator:type": "public",
+    "ref:cue": "180094400"
+  }
+},
+{
+  "type": "node",
+  "id": 9709546276,
+  "lat": -29.4838718,
+  "lon": -59.1732095,
+  "tags": {
+    "addr:city": "Estancia Don Raúl",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 26",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 270 Doctor Eduardo Coni Molina",
+    "official_name": "Escuela Nº 270 Doctor Eduardo Coni Molina",
+    "operator:type": "public",
+    "ref:cue": "180095300"
+  }
+},
+{
+  "type": "node",
+  "id": 9709546303,
+  "lat": -29.5472034,
+  "lon": -59.1266124,
+  "tags": {
+    "addr:city": "Pago Redondo",
+    "addr:full": "Paraje Pago Redondo, Goya, Corrientes, Argentina",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "description": "Escuela rural nivel primario de personal único. docente: de Bortoli Gerardo luis.",
+    "isced:level": "1",
+    "name": "Escuela 603 Doctor Saturnino Muniagurria",
+    "official_name": "Escuela Nº 603 Saturnino Muniagurria",
+    "operator:type": "public",
+    "ref:cue": "180095400"
+  }
+},
+{
+  "type": "node",
+  "id": 9709578550,
+  "lat": -29.4230567,
+  "lon": -58.9979397,
+  "tags": {
+    "addr:city": "Batel Araujo",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 545",
+    "official_name": "Escuela Nº 545",
+    "operator:type": "public",
+    "ref:cue": "180095600"
+  }
+},
+{
+  "type": "node",
+  "id": 9709578574,
+  "lat": -29.1209357,
+  "lon": -59.0963105,
+  "tags": {
+    "addr:city": "Colonia Isabel Victoria",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 507 Batalla De Ñaembe",
+    "official_name": "Escuela Nº 507 Batalla De Ñaembe",
+    "operator:type": "public",
+    "ref:cue": "180104800"
+  }
+},
+{
+  "type": "node",
+  "id": 9709578583,
+  "lat": -29.0959993,
+  "lon": -59.1660284,
+  "tags": {
+    "addr:city": "Colonia Progreso",
+    "addr:full": "Camino Vecinal Paraje Colonia Progreso - 1Ra. Sección",
+    "addr:postcode": "3451",
+    "addr:street": "Ruta Provincial 115",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 68 Tomás Perugorria",
+    "official_name": "Escuela Nº 68 Tomás Perugorria",
+    "operator:type": "public",
+    "ref:cue": "180104900"
+  }
+},
+{
+  "type": "node",
+  "id": 9709591870,
+  "lat": -29.1675196,
+  "lon": -59.3116159,
+  "tags": {
+    "addr:city": "Puerto Boca",
+    "addr:postcode": "3450",
+    "addr:street": "Avenida Domingo Faustino Sarmiento",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 281 Sofía Chalub",
+    "official_name": "Escuela Primaria Nº 281 Sofía Chalub",
+    "operator:type": "public",
+    "ref:cue": "180105100"
+  }
+},
+{
+  "type": "node",
+  "id": 9709591880,
+  "lat": -29.2399600,
+  "lon": -59.4615696,
+  "tags": {
+    "addr:city": "Isla La Josefina",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "fixme": "Verificar ubicación",
+    "isced:level": "1",
+    "name": "Escuela 367 Subprefectura Goya",
+    "official_name": "Escuela Nº 367 Subprefectura Goya",
+    "operator:type": "public",
+    "ref:cue": "180108000",
+    "source": "http://mapa.educacion.gob.ar/legajo/180108000"
+  }
+},
+{
+  "type": "node",
+  "id": 9719488038,
+  "lat": -29.1718458,
+  "lon": -59.2672091,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:postcode": "3450",
+    "addr:street": "Avenida Eva Perón",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Sagrado Corazón De Jesús",
+    "operator:type": "public",
+    "ref:cue": "180019400"
+  }
+},
+{
+  "type": "node",
+  "id": 9720795523,
+  "lat": -29.1506720,
+  "lon": -59.2677088,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:full": "Belgrano 1520 Entre Las Calles Sgto.Cabral Y Baibiene",
+    "addr:housenumber": "1508",
+    "addr:postcode": "3450",
+    "addr:street": "General Manuel Belgrano",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Doctor Roberto López Alvarado",
+    "official_name": "Colegio Secundario Dr. Roberto I. López Alvarado",
+    "operator:type": "public",
+    "ref:cue": "180032700"
+  }
+},
+{
+  "type": "node",
+  "id": 9727809952,
+  "lat": -29.1377488,
+  "lon": -59.2625302,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "455",
+    "addr:postcode": "3450",
+    "addr:street": "Luis Agote",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela Técnica Arquitecto Francisco Pinaroli",
+    "operator:type": "public",
+    "ref:cue": "180067100"
+  }
+},
+{
+  "type": "node",
+  "id": 9727921303,
+  "lat": -29.1326878,
+  "lon": -59.2605079,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "418",
+    "addr:postcode": "3450",
+    "addr:street": "Avenida Madariaga",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Magdalena Güemes De Tejada",
+    "operator:type": "public",
+    "ref:cue": "180069600"
+  }
+},
+{
+  "type": "node",
+  "id": 9727929636,
+  "lat": -29.1419538,
+  "lon": -59.2607450,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "285",
+    "addr:postcode": "3450",
+    "addr:street": "Ejército Argentino",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela Técnica Valentin Virasoro",
+    "ref:cue": "180069700"
+  }
+},
+{
+  "type": "node",
+  "id": 9728282643,
+  "lat": -29.1425192,
+  "lon": -59.2688026,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "824",
+    "addr:postcode": "3450",
+    "addr:street": "Mariano Indalecio Loza",
+    "amenity": "school",
+    "isced:level": "2;5",
+    "name": "Instituto Privado Superior presbítero Manuel Alberti",
+    "official_name": "Instituto Privado Superior presbítero Manuel Alberti I.23",
+    "operator:type": "private",
+    "ref:cue": "180069800"
+  }
+},
+{
+  "type": "node",
+  "id": 9733461674,
+  "lat": -29.1697509,
+  "lon": -59.2489532,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:full": "100 Viviendas (Aero Club)",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario En Goya",
+    "operator:type": "public",
+    "ref:cue": "180188800"
+  }
+},
+{
+  "type": "node",
+  "id": 9733461694,
+  "lat": -28.9393853,
+  "lon": -59.1474167,
+  "tags": {
+    "addr:city": "Colonia Cecilio Echeverria",
+    "addr:postcode": "3440",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario de Colonia Cecilio Echeverria",
+    "operator:type": "public",
+    "ref:cue": "180188300"
+  }
+},
+{
+  "type": "node",
+  "id": 9738214036,
+  "lat": -29.4264524,
+  "lon": -59.2921317,
+  "tags": {
+    "addr:city": "Buena Vista",
+    "addr:full": "Ruta Nacional 12",
+    "addr:postcode": "3454",
+    "addr:street": "José A. Ferreira",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario De Buena Vista",
+    "operator:type": "public",
+    "ref:cue": "180101100"
+  }
+},
+{
+  "type": "node",
+  "id": 9738214200,
+  "lat": -29.1461716,
+  "lon": -59.1866742,
+  "tags": {
+    "addr:city": "Colonia Carolina",
+    "addr:postcode": "3450",
+    "addr:street": "Avenida Tomás Mazzanti",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario de Colonia Carolina",
+    "operator": "Ministerio de Educación de Corrientes",
+    "operator:type": "public",
+    "ref:cue": "180101600"
+  }
+},
+{
+  "type": "node",
+  "id": 9753035186,
+  "lat": -29.4891852,
+  "lon": -59.3153280,
+  "tags": {
+    "addr:city": "San Isidro",
+    "addr:full": "Avda. Richar Miguel",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela Agrotecnica San Isidro Labrador",
+    "operator:type": "public",
+    "ref:cue": "180173700"
+  }
+},
+{
+  "type": "node",
+  "id": 9755925320,
+  "lat": -28.8366593,
+  "lon": -59.0037431,
+  "tags": {
+    "addr:city": "Cruz De Los Milagros",
+    "addr:full": "Ruta Provincial Nº 80 Cruz De Los Milagros",
+    "addr:postcode": "3440",
+    "addr:street": "Avenida Corrientes",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Paraje Cruz De Los Milagros",
+    "operator:type": "public",
+    "ref:cue": "180177900"
+  }
+},
+{
+  "type": "node",
+  "id": 9755925425,
+  "lat": -28.9934379,
+  "lon": -59.0788740,
+  "tags": {
+    "addr:city": "Villa Córdoba",
+    "addr:postcode": "3440",
+    "addr:street": "Avenida Italia",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario En Villa Córdoba",
+    "operator:type": "public",
+    "ref:cue": "180178800"
+  }
+},
+{
+  "type": "node",
+  "id": 9755925637,
+  "lat": -29.0033607,
+  "lon": -59.1720889,
+  "tags": {
+    "addr:city": "Puerto Viejo",
+    "addr:postcode": "3445",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Puerto Viejo",
+    "operator:type": "public",
+    "ref:cue": "180179600"
+  }
+},
+{
+  "type": "node",
+  "id": 9791425115,
+  "lat": -28.8476337,
+  "lon": -58.8333449,
+  "tags": {
+    "addr:city": "9 de Julio",
+    "addr:postcode": "3445",
+    "addr:street": "Ojeda",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Francisco Traversaro",
+    "official_name": "Colegio Secundario Francisco D. Traversaro",
+    "operator:type": "public",
+    "ref:cue": "180031000"
+  }
+},
+{
+  "type": "node",
+  "id": 9809276527,
+  "lat": -29.2371618,
+  "lon": -59.1639480,
+  "tags": {
+    "addr:city": "Casualidad",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 116",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela de la Familia Agrícola 19",
+    "official_name": "Escuela de la Familia Agrícola Anahi I.S. 19",
+    "operator:type": "private",
+    "ref:cue": "180135000",
+    "short_name": "EFA 19"
+  }
+},
+{
+  "type": "node",
+  "id": 9810217812,
+  "lat": -29.7017535,
+  "lon": -59.3536652,
+  "tags": {
+    "addr:city": "Las Tres Bocas",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela de la Familia Agricola Jaha Katu 29",
+    "official_name": "Escuela de la Familia Agricola Jaha Katu IS 29",
+    "operator:type": "private",
+    "ref:cue": "180150300",
+    "short_name": "EFA 29"
+  }
+},
+{
+  "type": "node",
+  "id": 9810217815,
+  "lat": -28.8468353,
+  "lon": -58.9705374,
+  "tags": {
+    "addr:city": "Gobernador Juan E. Martínez",
+    "addr:postcode": "3445",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela de la Familia Agricula Ñanemba'e 49",
+    "official_name": "Escuela de la Familia Agricula Ñanemba'e IS 49",
+    "operator:type": "private",
+    "ref:cue": "180156700",
+    "short_name": "EFA 49"
+  }
+},
+{
+  "type": "node",
+  "id": 9810999205,
+  "lat": -29.8683203,
+  "lon": -59.4572382,
+  "tags": {
+    "addr:city": "El Carmen",
+    "addr:full": "Ruta Nacional Nº 12 Paraje El Carmen 3Ra. Sección",
+    "addr:postcode": "3196",
+    "addr:street": "José Alfredo Ferreira",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Del Paraje El Carmen",
+    "official_name": "Escuela Primaria Nº 627 Profesor Reinaldo G. Marin",
+    "operator:type": "public",
+    "ref:cue": "180182100"
+  }
+},
+{
+  "type": "node",
+  "id": 9811012444,
+  "lat": -29.2285708,
+  "lon": -59.1230940,
+  "tags": {
+    "addr:city": "Alamos",
+    "addr:full": "Ruta Provincial Nº 25 Paraje Alamos - 2ª Sección",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 25",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario Del Paraje Los Alamos",
+    "operator:type": "public",
+    "ref:cue": "180182400"
+  }
+},
+{
+  "type": "node",
+  "id": 9820550231,
+  "lat": -29.2653925,
+  "lon": -59.2320867,
+  "tags": {
+    "addr:city": "Colonia Mercedes Cossio",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela Agrotecnica Del Paraje Mercedes Cossio",
+    "operator:type": "public",
+    "ref:cue": "180185400"
+  }
+},
+{
+  "type": "node",
+  "id": 9821364733,
+  "lat": -29.1495280,
+  "lon": -59.2708083,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:housenumber": "895",
+    "addr:postcode": "3450",
+    "addr:street": "Baibiene",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Colegio Secundario En Goya",
+    "operator:type": "public",
+    "ref:cue": "180187500"
+  }
+},
+{
+  "type": "node",
+  "id": 9823818785,
+  "lat": -29.2023255,
+  "lon": -58.7141459,
+  "tags": {
+    "addr:city": "Perugorria",
+    "addr:postcode": "3461",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela de la Familia Agrícola Peju Pora",
+    "operator:type": "private",
+    "ref:cue": "180163400",
+    "short_name": "EFA Peju Pora"
+  }
+},
+{
+  "type": "node",
+  "id": 9834759423,
+  "lat": -28.9109291,
+  "lon": -58.9346945,
+  "tags": {
+    "addr:city": "Gobernador Juan E. Martínez",
+    "addr:housenumber": "565",
+    "addr:postcode": "3445",
+    "addr:street": "Belgrano",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela Normal Doctor Victor Manuel López",
+    "operator:type": "public",
+    "ref:cue": "180024500"
+  }
+},
+{
+  "type": "node",
+  "id": 9834759445,
+  "lat": -29.1773330,
+  "lon": -59.0929189,
+  "tags": {
+    "addr:city": "Colonia Pucheta",
+    "addr:full": "1Ra Sección Paraje Maruchas",
+    "addr:postcode": "3450",
+    "addr:street": "Ruta Provincial 83",
+    "amenity": "school",
+    "isced:level": "2",
+    "name": "Escuela de la Familia Agricola Caembota 16",
+    "official_name": "Escuela de la Familia Agricola Caembota IS 16",
+    "operator:type": "private",
+    "ref:cue": "180122200",
+    "short_name": "EFA Caembota"
+  }
+},
+{
+  "type": "node",
+  "id": 9888824607,
+  "lat": -29.1842992,
+  "lon": -59.7456515,
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:street": "Colonia Reconquista Barros Pazos",
+    "amenity": "school",
+    "email": "prim454_reconquista@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela Nº 454 \"Domingo Faustino Sarmiento\"",
+    "phone": "+54 9 3482 660691"
+  }
+},
+{
+  "type": "node",
+  "id": 10065282418,
+  "lat": -29.1222964,
+  "lon": -59.2554386,
+  "tags": {
+    "amenity": "college",
+    "description": "isgoya",
+    "name": "instituto superior goya"
+  }
+},
+{
+  "type": "node",
+  "id": 11125389863,
+  "lat": -28.9126290,
+  "lon": -58.9378155,
+  "tags": {
+    "addr:city": "Gobernador Juan E. Martínez",
+    "addr:postcode": "3461",
+    "addr:street": "Belgrano",
+    "amenity": "kindergarten",
+    "name": "J.I.N. Nº66"
+  }
+},
+{
+  "type": "node",
+  "id": 11732909554,
+  "lat": -29.8478854,
+  "lon": -59.8080460,
+  "tags": {
+    "alt_name": "C.E.R. NRO 604",
+    "amenity": "school",
+    "email": "cer604_alejandra@santafe.edu.ar",
+    "isced:level": "0;1",
+    "name": "Escuela 604",
+    "operator:type": "public",
+    "ref:cue": "820314502"
+  }
+},
+{
+  "type": "node",
+  "id": 11733090808,
+  "lat": -29.7797997,
+  "lon": -59.7889817,
+  "tags": {
+    "alt_name": "Escuela 988 \"General José de San Martín\"",
+    "amenity": "school",
+    "email": "prim988_alejandra@santafe.edu.ar",
+    "isced:level": "0;1",
+    "name": "Escuela 988",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "node",
+  "id": 11733090890,
+  "lat": -29.6670619,
+  "lon": -59.7839073,
+  "tags": {
+    "alt_name": "C.E.R. NRO 578",
+    "amenity": "school",
+    "email": "cer578_elceibo@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela 578",
+    "operator:type": "public",
+    "phone": "+5493482568336",
+    "ref:cue": "820314905"
+  }
+},
+{
+  "type": "node",
+  "id": 11892012435,
+  "lat": -29.1498154,
+  "lon": -59.2483914,
+  "tags": {
+    "addr:city": "Goya",
+    "addr:full": "Piragine Niveyro 730 San Ramón Entre Calles San Luis Y Mendoza",
+    "addr:housenumber": "730",
+    "addr:postcode": "3450",
+    "addr:street": "Piragine Niveyro",
+    "amenity": "school",
+    "isced:level": "0",
+    "name": "Centro de Desarrollo Infantil Mama Perla",
+    "operator:type": "public",
+    "ref:cue": "180134100"
+  }
+},
+{
+  "type": "node",
+  "id": 13398924652,
+  "lat": -29.0169534,
+  "lon": -59.5989740,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:milestone": "805",
+    "addr:postcode": "S3561",
+    "addr:street": "Ruta Nacional 11 Juan de Garay",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim6209_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela 6209 Vice Comodoro Marambio",
+    "operator:type": "public",
+    "phone": "+54 3482 40 8320",
+    "ref:cue": "820138300"
+  }
+},
+{
+  "type": "node",
+  "id": 13409739154,
+  "lat": -29.0164904,
+  "lon": -59.6874891,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "Moussy",
+    "addr:postcode": "S3561",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim192_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela 192 Simón de Iriondo",
+    "operator:type": "public",
+    "phone": "+54 3482 490607;+54 3482 501458",
+    "ref:cue": "820137400"
+  }
+},
+{
+  "type": "node",
+  "id": 13409739155,
+  "lat": -29.0162090,
+  "lon": -59.6874267,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "Moussy",
+    "addr:postcode": "S3561",
+    "amenity": "school",
+    "education": "school",
+    "email": "sec576_moussy@santafe.edu.ar",
+    "isced:level": "3",
+    "name": "Escuela 576",
+    "operator:type": "public",
+    "phone": "+54 3482 490626",
+    "ref:cue": "820448700"
+  }
+},
+{
+  "type": "node",
+  "id": 13409772197,
+  "lat": -28.9417573,
+  "lon": -59.7137304,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "La Colmena",
+    "addr:postcode": "S3561",
+    "amenity": "school",
+    "education": "school",
+    "email": "cer602_avellaneda@santafe.edu.ar",
+    "isced:level": "0;1",
+    "name": "Centro Educativo Radial 602",
+    "operator:type": "public",
+    "phone": "+54 3482 568619",
+    "ref:cue": "820137701"
+  }
+},
+{
+  "type": "node",
+  "id": 13409855219,
+  "lat": -28.9778661,
+  "lon": -59.6575761,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "Santa Ana",
+    "addr:postcode": "S3575",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim6148_avellaneda@santafe.edu.ar",
+    "isced:level": "0;1",
+    "name": "Escuela 6148 Juan José Paso",
+    "operator:type": "public",
+    "phone": "+54 3482 568629",
+    "ref:cue": "820137700"
+  }
+},
+{
+  "type": "node",
+  "id": 13409874497,
+  "lat": -29.1052940,
+  "lon": -59.7137074,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "La Vertiente",
+    "addr:postcode": "S3561",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim1168_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela 1168 General Manuel Obligado",
+    "operator:type": "public",
+    "phone": "+54 3482 463435",
+    "ref:cue": "820137500"
+  }
+},
+{
+  "type": "node",
+  "id": 13411823942,
+  "lat": -29.1175843,
+  "lon": -59.6602515,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "516",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 10",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim6104_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela 6104 Presidente Avellaneda",
+    "operator:type": "public",
+    "phone": "+54 3482 481302",
+    "ref:cue": "820295000"
+  }
+},
+{
+  "type": "node",
+  "id": 13411823943,
+  "lat": -29.1177640,
+  "lon": -59.6602727,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "516",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 10",
+    "amenity": "school",
+    "education": "school",
+    "email": "primadulto94_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela Primaria Nocturna 94",
+    "official_name": "Escuela Primaria Nocturna N°94 \"Dr. Francisco L. Ingaramo\"",
+    "operator:type": "public",
+    "phone": "+54 3482 480302;+54 3482 256937",
+    "ref:cue": "820294900"
+  }
+},
+{
+  "type": "node",
+  "id": 13411823944,
+  "lat": -29.1179760,
+  "lon": -59.6602898,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "516",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 10",
+    "amenity": "school",
+    "education": "school",
+    "email": "eempa1192_avellaneda@santafe.edu.ar",
+    "isced:level": "2",
+    "name": "Escuela Media para Adultos 1192",
+    "official_name": "Escuela de Enseñanza Media para Adultos N°1192",
+    "operator:type": "public",
+    "phone": "+54 3482 483036;+54 3482 318067",
+    "ref:cue": "820131900",
+    "short_name": "EEMPA 1192"
+  }
+},
+{
+  "type": "node",
+  "id": 13411823945,
+  "lat": -29.1180228,
+  "lon": -59.6606172,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "516",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 10",
+    "amenity": "school",
+    "education": "school",
+    "email": "sec717_avellaneda@santafe.edu.ar",
+    "isced:level": "3",
+    "name": "Escuela Secundaria Orientada 717",
+    "official_name": "Escuela de Enseñanza Secundaria Orientada N°717",
+    "operator:type": "public",
+    "phone": "+54 3482 488815",
+    "ref:cue": "820469800",
+    "short_name": "EESO 717"
+  }
+},
+{
+  "type": "node",
+  "id": 13411823946,
+  "lat": -29.1182776,
+  "lon": -59.6602048,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "590",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 10",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "email": "jardin153_avellaneda@santafe.edu.ar",
+    "isced:level": "0",
+    "name": "Jardín de Infantes 8153 Laura Devetach",
+    "official_name": "Jardín de Infantes Nucleado N°8153 \"Laura Devetach\"",
+    "operator:type": "public",
+    "phone": "+54 3482 480030",
+    "ref:cue": "820131800",
+    "short_name": "JIN 8153"
+  }
+},
+{
+  "type": "node",
+  "id": 13413904643,
+  "lat": -29.1190860,
+  "lon": -59.6776607,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "989",
+    "addr:postcode": "S3561",
+    "addr:street": "Pasaje Centro",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim1349_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela 1349 General Manuel Belgrano",
+    "operator:type": "public",
+    "phone": "+54 3482 483023",
+    "ref:cue": "820327400"
+  }
+},
+{
+  "type": "node",
+  "id": 13413904644,
+  "lat": -29.1189783,
+  "lon": -59.6775553,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "989",
+    "addr:postcode": "S3561",
+    "addr:street": "Pasaje Centro",
+    "amenity": "school",
+    "education": "school",
+    "email": "caeba1004_reconquista@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Centro de Alfabetización Núcleo 10004",
+    "official_name": "Centro de Alfabetización y Educación Básica para Adultos Núcleo N°10004 Responsable Zonal",
+    "operator:type": "public",
+    "phone": "+54 3482 474042:+54 3482 453769",
+    "ref:cue": "820391800",
+    "short_name": "CAEBA 10004"
+  }
+},
+{
+  "type": "node",
+  "id": 13413936442,
+  "lat": -29.0714254,
+  "lon": -59.7218312,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "Avellaneda Oeste",
+    "addr:postcode": "S3561",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim6146_avellaneda@santafe.edu.ar",
+    "isced:level": "0;1",
+    "name": "Escuela 6146 Rastreador Fournier",
+    "operator:type": "public",
+    "phone": "+54 3482 636153;+54 3482 692994;+54 3482 487558",
+    "ref:cue": "820137600"
+  }
+},
+{
+  "type": "node",
+  "id": 13413936443,
+  "lat": -29.0717341,
+  "lon": -59.7218893,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "Avellaneda Oeste",
+    "addr:postcode": "S3561",
+    "amenity": "school",
+    "education": "school",
+    "email": "caeba17_intiyaco@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Centro de Alfabetización 17",
+    "official_name": "Centro de Alfabetización y Educación Básica para Adultos N°17",
+    "operator:type": "public",
+    "phone": "+54 3482 474042",
+    "ref:cue": "820391801",
+    "short_name": "CAEBA 17"
+  }
+},
+{
+  "type": "node",
+  "id": 13414031485,
+  "lat": -29.0023771,
+  "lon": -59.6863768,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "Moussy",
+    "addr:postcode": "S3561",
+    "amenity": "school",
+    "description": "E.E.S. ORIENTADA PART. INC. NRO 8202 E.F.A.\n (predio de 72htas)",
+    "education": "school",
+    "email": "efamoussy@hotmail.com.ar;sec8202_avellaneda@santafe.edu.ar",
+    "isced:level": "3",
+    "name": "Escuela de la Familia Agrícola 8202",
+    "official_name": "Escuela de la Familia Agrícola Nº 8202",
+    "operator:type": "private",
+    "phone": "+54 3482 487830;+54 3482 490638",
+    "ref:cue": "820137300",
+    "short_name": "EFA Nº 8202",
+    "website": "http://moussysantafe.blogspot.com/p/efa-n-8202.html"
+  }
+},
+{
+  "type": "node",
+  "id": 13414031486,
+  "lat": -29.0018805,
+  "lon": -59.6862248,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "Moussy",
+    "addr:postcode": "S3561",
+    "amenity": "school",
+    "education": "school",
+    "email": "PRIM1493_LASARITA@SANTAFE.EDU.AR",
+    "isced:level": "1",
+    "name": "Escuela Particular Incorporada 1493 Aula Radial I",
+    "operator:type": "private",
+    "phone": "+54 3482 490638",
+    "ref:cue": "820445701"
+  }
+},
+{
+  "type": "node",
+  "id": 13414753810,
+  "lat": -29.0458631,
+  "lon": -59.6538889,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "El Carmen",
+    "addr:postcode": "S3561",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim6114_avellaneda@santafe.edu.ar",
+    "isced:level": "0;1",
+    "name": "Escuela 6114 General Manuel Obligado",
+    "official_name": "Escuela Provincial Nº 6114 \"General Manuel Obligado\"",
+    "operator:type": "public",
+    "phone": "+54 3482 487891",
+    "ref:cue": "820137200"
+  }
+},
+{
+  "type": "node",
+  "id": 13414753811,
+  "lat": -29.0460487,
+  "lon": -59.6539313,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "El Carmen",
+    "addr:postcode": "S3561",
+    "amenity": "school",
+    "education": "school",
+    "email": "eempa1192_avellaneda@santafe.edu.ar",
+    "isced:level": "2",
+    "name": "Escuela Media para Adultos 1192 Extensión Áulica",
+    "official_name": "Escuela de Enseñanza Media para Adultos N°1192 Extensión Áulica",
+    "operator:type": "public",
+    "phone": "+54 3482 483036",
+    "ref:cue": "820131903",
+    "short_name": "EEMPA 1192"
+  }
+},
+{
+  "type": "node",
+  "id": 13414774244,
+  "lat": -29.1188855,
+  "lon": -59.6775442,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "989",
+    "addr:postcode": "S3561",
+    "addr:street": "Pasaje Centro",
+    "amenity": "school",
+    "education": "school",
+    "email": "caeba68_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Centro de Alfabetización 68",
+    "official_name": "Centro de Alfabetización y Educación Básica para Adultos N°68",
+    "operator:type": "public",
+    "phone": "+54 3482 634136",
+    "ref:cue": "820391812",
+    "short_name": "CAEBA 68"
+  }
+},
+{
+  "type": "node",
+  "id": 13414774245,
+  "lat": -29.1187870,
+  "lon": -59.6775362,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "989",
+    "addr:postcode": "S3561",
+    "addr:street": "Pasaje Centro",
+    "amenity": "school",
+    "education": "school",
+    "email": "caeba74_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Centro de Alfabetización 74",
+    "official_name": "Centro de Alfabetización y Educación Básica para Adultos N°74",
+    "operator:type": "public",
+    "phone": "+54 3482 474042",
+    "ref:cue": "820391811",
+    "short_name": "CAEBA 74"
+  }
+},
+{
+  "type": "node",
+  "id": 13414822914,
+  "lat": -29.1227736,
+  "lon": -59.6635444,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "170",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 21",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim1205_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela 1205 Comandante Luis Piedrabuena",
+    "operator:type": "public",
+    "phone": "+54 3482 481304",
+    "ref:cue": "820132200"
+  }
+},
+{
+  "type": "node",
+  "id": 13414822915,
+  "lat": -29.1227443,
+  "lon": -59.6637589,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "170",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 21",
+    "amenity": "school",
+    "education": "school",
+    "email": "sec592_avellaneda@santafe.edu.ar",
+    "isced:level": "3",
+    "name": "Escuela Secundaria Orientada 592",
+    "official_name": "Escuela de Enseñanza Secundaria Orientada N°592",
+    "operator:type": "public",
+    "phone": "+54 3482 481304",
+    "ref:cue": "820454100",
+    "short_name": "EESO 592"
+  }
+},
+{
+  "type": "node",
+  "id": 13416276507,
+  "lat": -29.1205539,
+  "lon": -59.6504763,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "1185",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 15",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim138_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela 138 Bernardo Houssay",
+    "operator:type": "public",
+    "phone": "+54 3482 483020",
+    "ref:cue": "820295200"
+  }
+},
+{
+  "type": "node",
+  "id": 13416276508,
+  "lat": -29.1209484,
+  "lon": -59.6492506,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "1290",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 15",
+    "amenity": "school",
+    "education": "school",
+    "email": "sec451_avellaneda@santafe.edu.ar;eetp451@gmail.com",
+    "isced:level": "3",
+    "name": "Escuela Técnico Profesional 451 Delki Scarpín",
+    "official_name": "Escuela de Educación Técnico Profesional N°451 \"Delki Scarpín\"",
+    "operator:type": "public",
+    "phone": "+54 3482 481283",
+    "ref:cue": "820299400",
+    "short_name": "EETP 451"
+  }
+},
+{
+  "type": "node",
+  "id": 13416276509,
+  "lat": -29.1203285,
+  "lon": -59.6502991,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "670",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 26",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "email": "jardin245_avellaneda@santafe.edu.ar",
+    "isced:level": "0",
+    "name": "Jardín de Infantes 8245 Núcleo II",
+    "official_name": "Jardín de Infantes Nucleado N°8245 \"Miriam Amalia Nardelli de Stechina\" Nucleo II",
+    "operator:type": "public",
+    "phone": "+54 3482 488816",
+    "ref:cue": "820406102",
+    "short_name": "JIN 8245"
+  }
+},
+{
+  "type": "node",
+  "id": 13416718061,
+  "lat": -29.1138727,
+  "lon": -59.6729456,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "315",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 114",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim928_avellaneda@santafe.edu.ar",
+    "isced:level": "0;1",
+    "name": "Escuela 928 Bernardino Rivadavia",
+    "official_name": "Escuela Provincial N°928 \"Bernardino Rivadavia\"",
+    "operator:type": "public",
+    "phone": "+54 3482 481338",
+    "ref:cue": "820138000"
+  }
+},
+{
+  "type": "node",
+  "id": 13416718062,
+  "lat": -29.1137092,
+  "lon": -59.6745888,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "318",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 116",
+    "amenity": "school",
+    "education": "school",
+    "email": "sec520_avellaneda@santafe.edu.ar;es520avellaneda@gmail.com",
+    "isced:level": "3",
+    "name": "Escuela Secundaria Orientada 520",
+    "official_name": "Escuela de Enseñanza Secundaria Orientada N°520",
+    "operator:type": "public",
+    "phone": "+54 3482 488817;+54 3482 629970",
+    "ref:cue": "820430000",
+    "short_name": "EESO 520"
+  }
+},
+{
+  "type": "node",
+  "id": 13417214715,
+  "lat": -29.1101828,
+  "lon": -59.6470306,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "1310",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 307",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim1174_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela 1174 Brigadier Estanislao López",
+    "official_name": "Escuela Provincial N°1174 \"Brigadier Estanislao López\"",
+    "operator:type": "public",
+    "phone": "+54 3482 483021",
+    "ref:cue": "820131400"
+  }
+},
+{
+  "type": "node",
+  "id": 13417214716,
+  "lat": -29.1102121,
+  "lon": -59.6466651,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "1310",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 307",
+    "amenity": "school",
+    "education": "school",
+    "email": "sec718_avellaneda@santafe.edu.ar",
+    "isced:level": "3",
+    "name": "Escuela Secundaria Orientada 718",
+    "official_name": "Escuela de Enseñanza Secundaria Orientada N°718",
+    "operator:type": "public",
+    "phone": "+54 3482 483021",
+    "ref:cue": "820472500",
+    "short_name": "EESO 718"
+  }
+},
+{
+  "type": "node",
+  "id": 13417214717,
+  "lat": -29.1097931,
+  "lon": -59.6475573,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "1295",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 307",
+    "amenity": "school",
+    "education": "school",
+    "email": "primadulto94_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela Nocturna 94 Grado Radial I",
+    "operator:type": "public",
+    "phone": "+54 3482 480302",
+    "ref:cue": "820294903"
+  }
+},
+{
+  "type": "node",
+  "id": 13417214718,
+  "lat": -29.1033983,
+  "lon": -59.6440619,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "1486",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 325",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "email": "jardin245_avellaneda@santafe.edu.ar",
+    "isced:level": "0",
+    "name": "Jardín de Infantes 8245 Miriam Amalia Nardelli de Stechina",
+    "official_name": "Jardín de Infantes Nucleado N°8245 \"Miriam Amalia Nardelli de Stechina\"",
+    "operator:type": "public",
+    "phone": "+54 3482 487853",
+    "ref:cue": "820406100",
+    "short_name": "JIN 8245"
+  }
+},
+{
+  "type": "node",
+  "id": 13418313892,
+  "lat": -29.1097294,
+  "lon": -59.6623624,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "121",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 304",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim1296_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela 1296 Máximo Vicentín",
+    "official_name": "Escuela Provincial N°1296 \"Máximo Vicentín\"",
+    "operator:type": "public",
+    "phone": "+54 3482 483022",
+    "ref:cue": "820137800"
+  }
+},
+{
+  "type": "node",
+  "id": 13418313893,
+  "lat": -29.1094541,
+  "lon": -59.6623076,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "121",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 304",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "email": "jardin153_avellaneda@santafe.edu.ar",
+    "isced:level": "0",
+    "name": "Jardín de Infantes 8153 Laura Devetach",
+    "official_name": "Jardín de Infantes Nucleado N°8153 \"Laura Devetach\" Núcleo I",
+    "operator:type": "public",
+    "phone": "+54 3482 481304",
+    "ref:cue": "820131801",
+    "short_name": "JIN 8153"
+  }
+},
+{
+  "type": "node",
+  "id": 13418548692,
+  "lat": -29.1183697,
+  "lon": -59.6572767,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "557",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 14",
+    "alt_name": "Colegio Nuestra Señora de Lourdes",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim1071_avellaneda@santafe.edu.ar;lourdes@trcnet.com.ar",
+    "isced:level": "1",
+    "name": "Escuela 1071 Nuestra Señora de Lourdes",
+    "official_name": "Escuela Particular Incorporada N°1071 \"Nuestra Señora de Lourdes\"",
+    "operator:type": "private",
+    "phone": "+54 3482 481034",
+    "ref:cue": "820294800"
+  }
+},
+{
+  "type": "node",
+  "id": 13418548693,
+  "lat": -29.1179801,
+  "lon": -59.6566386,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "650",
+    "addr:postcode": "S3561",
+    "addr:street": "Avenida San Martín",
+    "alt_name": "Colegio Nuestra Señora de la Merced",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim1098_avellaneda@santafe.edu.ar;lamerced@trcnet.com.ar",
+    "isced:level": "1",
+    "name": "Escuela 1098 Nuestra Señora de la Merced",
+    "official_name": "Escuela Particular Incorporada N°1098 \"Nuestra Señora de la Merced\"",
+    "operator:type": "private",
+    "phone": "+54 3482 481535",
+    "ref:cue": "820131500"
+  }
+},
+{
+  "type": "node",
+  "id": 13418548694,
+  "lat": -29.1180182,
+  "lon": -59.6563704,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "650",
+    "addr:postcode": "S3561",
+    "addr:street": "Avenida San Martín",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "email": "jardin1476_avellaneda@santafe.edu.ar",
+    "isced:level": "0",
+    "name": "Jardín de Infantes 1476 Nuestra Señora de la Merced",
+    "official_name": "Jardín de Infantes Particular Incorporado N°1476 \"Nuestra Señora de la Merced\"",
+    "operator:type": "private",
+    "phone": "+54 3482 481535",
+    "ref:cue": "820420200",
+    "short_name": "JIPI 1476"
+  }
+},
+{
+  "type": "node",
+  "id": 13418548695,
+  "lat": -29.1184087,
+  "lon": -59.6569191,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "557",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 14",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "email": "jardin1500_avellaneda@santafe.edu.ar;jardinmariadelourde1500@gmail.com",
+    "isced:level": "0",
+    "name": "Jardín de Infantes 1500 María de Lourdes",
+    "official_name": "Jardín de Infantes Particular Incorporado N°1500 \"María de Lourdes\"",
+    "operator:type": "private",
+    "phone": "+54 3482 481034",
+    "ref:cue": "820460600",
+    "short_name": "JIPI 1500"
+  }
+},
+{
+  "type": "node",
+  "id": 13418548696,
+  "lat": -29.1193263,
+  "lon": -59.6578074,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "646",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 14",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "email": "jardin1495_avellaneda@santafe.edu.ar",
+    "isced:level": "0",
+    "name": "Jardín de Infantes 1495 Amelia Ana Agustini de Vicentín",
+    "official_name": "Jardín de Infantes Particular Incorporado N°1495 \"Amelia Ana Agustini de Vicentín\"",
+    "operator:type": "private",
+    "phone": "+54 3482 481079",
+    "ref:cue": "820447800",
+    "short_name": "JIPI 1495"
+  }
+},
+{
+  "type": "node",
+  "id": 13418548697,
+  "lat": -29.1179556,
+  "lon": -59.6568592,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "650",
+    "addr:postcode": "S3561",
+    "addr:street": "Avenida San Martín",
+    "alt_name": "Instituto Gustavo Martínez Zuviría",
+    "amenity": "school",
+    "education": "school",
+    "email": "sec8169_avellaneda@santafe.edu.ar",
+    "isced:level": "3",
+    "name": "Escuela Secundaria Orientada 8169 Gustavo Martínez Zuviría",
+    "official_name": "Escuela de Enseñanza Secundaria Orientada Particular Incorporada N°8169 \"Gustavo Martínez Zuviría\"",
+    "operator:type": "private",
+    "phone": "+54 3482 481535;+54 3482 482696",
+    "ref:cue": "820294700",
+    "short_name": "EESOPI 8169"
+  }
+},
+{
+  "type": "node",
+  "id": 13418548698,
+  "lat": -29.1184867,
+  "lon": -59.6572962,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "581",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 14",
+    "alt_name": "Instituto Roberto Vicentín",
+    "amenity": "school",
+    "education": "school",
+    "email": "sec8206_avellaneda@santafe.edu.ar;rv8206@gmail.com",
+    "isced:level": "3",
+    "name": "Escuela Secundaria Orientada 8206 Roberto Vicentín",
+    "official_name": "Escuela de Enseñanza Secundaria Orientada Particular Incorporada N°8206 \"Roberto Vicentín\"",
+    "operator:type": "private",
+    "phone": "+54 3482 481182",
+    "ref:cue": "820131600",
+    "short_name": "EESOPI 8206"
+  }
+},
+{
+  "type": "node",
+  "id": 13418548699,
+  "lat": -29.1186742,
+  "lon": -59.6573230,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "581",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 14",
+    "amenity": "college",
+    "education": "college",
+    "email": "superior4013_avellaneda@santafe.edu.ar;instituto.bonaldo.4013@gmail.com",
+    "isced:level": "5",
+    "name": "Instituto Superior 4013 Padre Joaquín Bonaldo",
+    "official_name": "Instituto Superior Particular Incorporado N°4013 \"Reverendo Padre Joaquín Bonaldo\"",
+    "operator:type": "private",
+    "phone": "+54 3482 480828",
+    "ref:cue": "820131700",
+    "short_name": "ISPI 4013"
+  }
+},
+{
+  "type": "node",
+  "id": 13419394828,
+  "lat": -29.1213785,
+  "lon": -59.6532211,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "981",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 17",
+    "alt_name": "Escuela Especial de Formación Integral de Adolescentes y Jovenes con Discapacidad N°2060",
+    "amenity": "school",
+    "education": "school",
+    "education_for:disabled": "yes",
+    "email": "especial2060_avellaneda@santafe.edu.ar",
+    "isced:level": "2",
+    "name": "Escuela Especial 2060",
+    "official_name": "Escuela Especial de Formación Integral N°2060",
+    "operator:type": "public",
+    "phone": "+54 3482 483027",
+    "ref:cue": "820132000"
+  }
+},
+{
+  "type": "node",
+  "id": 13419394829,
+  "lat": -29.1189030,
+  "lon": -59.6581261,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "564",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 13",
+    "alt_name": "Escuela Especial para Niños Sordos e Hipoacúsicos N°2061",
+    "amenity": "school",
+    "education": "school",
+    "education_for:disabled": "yes",
+    "email": "especial2061_avellaneda@santafe.edu.ar;sordos2061@gmail.com",
+    "isced:level": "1",
+    "name": "Escuela Especial 2061 19 de Septiembre",
+    "official_name": "Escuela Especial N°2061 \"19 de Septiembre\"",
+    "operator:type": "public",
+    "phone": "+54 3482 483024",
+    "ref:cue": "820132100"
+  }
+},
+{
+  "type": "node",
+  "id": 13419394830,
+  "lat": -29.1234520,
+  "lon": -59.6571285,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "1006",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 16",
+    "alt_name": "Escuela Particular de Educación Especial Incorporada N°1248 \"Hogar de la Esperanza\"",
+    "amenity": "school",
+    "education": "school",
+    "education_for:disabled": "yes",
+    "email": "especial1248_avellaneda@santafe.edu.ar",
+    "isced:level": "0;1;2",
+    "name": "Escuela Especial 1248 Hogar de la Esperanza",
+    "official_name": "Escuela Especial Particular Incorporada N°1248 \"Hogar de la Esperanza\"",
+    "operator:type": "private",
+    "phone": "+54 3482 481800;+54 3482 482612",
+    "ref:cue": "820132300",
+    "short_name": "EEPI 1248;EPEEI 1248"
+  }
+},
+{
+  "type": "node",
+  "id": 13419394831,
+  "lat": -29.1198148,
+  "lon": -59.6570614,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "651",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 15",
+    "alt_name": "Escuela Especial para Niños con Discapacidad Visual N°2115",
+    "amenity": "school",
+    "education": "school",
+    "education_for:disabled": "yes",
+    "email": "especial2115_avellaneda@santafe.edu.ar",
+    "isced:level": "0;1;2",
+    "name": "Escuela Especial 2115",
+    "official_name": "Escuela Especial para Discapacitados Visuales N°2115",
+    "operator:type": "public",
+    "phone": "+54 3482 483035",
+    "ref:cue": "820404400"
+  }
+},
+{
+  "type": "node",
+  "id": 13419598162,
+  "lat": -29.1260421,
+  "lon": -59.6368111,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "2100",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 21",
+    "amenity": "college",
+    "education": "college",
+    "email": "superior1063_avellaneda@santafe.edu.ar",
+    "isced:level": "5",
+    "name": "Instituto Superior de Profesorado 63 Extensión Áulica",
+    "operator:type": "public",
+    "phone": "+54 3482 492041",
+    "ref:cue": "820452001",
+    "short_name": "ISP 63"
+  }
+},
+{
+  "type": "node",
+  "id": 13419999192,
+  "lat": -29.1246138,
+  "lon": -59.6567026,
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:housenumber": "730",
+    "addr:postcode": "S3561",
+    "addr:street": "Calle 23",
+    "amenity": "school",
+    "education": "school",
+    "email": "cfp3_avellaneda@santafe.edu.ar",
+    "isced:level": "3",
+    "name": "Centro de Formación Profesional 3 Crucero A.R.A. General Belgrano",
+    "official_name": "Centro Provincial de Formación Profesional N°3 \"Crucero A.R.A. General Belgrano\"",
+    "operator:type": "public",
+    "phone": "+54 3482 481121",
+    "ref:cue": "820295100",
+    "short_name": "CFP 3"
+  }
+},
+{
+  "type": "node",
+  "id": 14407538063,
+  "lat": -28.9445568,
+  "lon": -59.5658602,
+  "tags": {
+    "addr:city": "Guadalupe Norte",
+    "addr:street": "Calle 21",
+    "amenity": "school",
+    "education": "school",
+    "isced:level": "2",
+    "name": "Escuela de Educación Técnica 90",
+    "operator:type": "public",
+    "short_name": "EETP 90"
+  }
+},
+{
+  "type": "way",
+  "id": 255243309,
+  "center": {
+    "lat": -29.1332550,
+    "lon": -59.6562778
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "name": "Instituto Reconquista"
+  }
+},
+{
+  "type": "way",
+  "id": 255948946,
+  "center": {
+    "lat": -29.1420788,
+    "lon": -59.6404598
+  },
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housenumber": "485",
+    "addr:postcode": "S3560",
+    "addr:street": "Calle 10 Ludueña",
+    "amenity": "school",
+    "name": "Escuela 1246 Martha Alcira Salotti"
+  }
+},
+{
+  "type": "way",
+  "id": 255948958,
+  "center": {
+    "lat": -29.1460126,
+    "lon": -59.6649653
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Facultad Regional Reconquista - UTN"
+  }
+},
+{
+  "type": "way",
+  "id": 255952704,
+  "center": {
+    "lat": -29.1578021,
+    "lon": -59.6395880
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "name": "Escuela 228 Jorge Newberry"
+  }
+},
+{
+  "type": "way",
+  "id": 306455358,
+  "center": {
+    "lat": -29.1564926,
+    "lon": -59.6446268
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escuela de Comercio"
+  }
+},
+{
+  "type": "way",
+  "id": 369447139,
+  "center": {
+    "lat": -29.9092501,
+    "lon": -59.8256203
+  },
+  "tags": {
+    "addr:city": "Alejandra",
+    "addr:housenumber": "1188",
+    "addr:postcode": "S3051",
+    "addr:street": "Manuel Belgrano",
+    "amenity": "school",
+    "email": "prim438_alejandra@santafe.edu.ar",
+    "name": "Escuela Joaquín V. González",
+    "ref": "438",
+    "ref:cue": "820314500"
+  }
+},
+{
+  "type": "way",
+  "id": 369447144,
+  "center": {
+    "lat": -29.9112584,
+    "lon": -59.8275553
+  },
+  "tags": {
+    "addr:street": "9 de julio",
+    "amenity": "college",
+    "name": "Almirante Brown Nº 249."
+  }
+},
+{
+  "type": "way",
+  "id": 391071899,
+  "center": {
+    "lat": -29.1503348,
+    "lon": -59.6451253
+  },
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housenumber": "1250",
+    "addr:postcode": "S3560",
+    "addr:street": "Roca",
+    "amenity": "school",
+    "building:levels": "2",
+    "name": "ENET 461 Y 462"
+  }
+},
+{
+  "type": "way",
+  "id": 399525374,
+  "center": {
+    "lat": -29.1439867,
+    "lon": -59.6414221
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "UCSF"
+  }
+},
+{
+  "type": "way",
+  "id": 441355958,
+  "center": {
+    "lat": -29.1563215,
+    "lon": -59.6499325
+  },
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:postcode": "S3560",
+    "addr:street": "2 de Abril",
+    "amenity": "school",
+    "name": "Escuela Primaria Nº 848 Domingo F. Sarmiento"
+  }
+},
+{
+  "type": "way",
+  "id": 565915291,
+  "center": {
+    "lat": -28.8408608,
+    "lon": -59.6355322
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 588168971,
+  "center": {
+    "lat": -28.9357602,
+    "lon": -58.8050211
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 588168972,
+  "center": {
+    "lat": -28.9787551,
+    "lon": -58.8379905
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 590303688,
+  "center": {
+    "lat": -29.0205279,
+    "lon": -58.9939824
+  },
+  "tags": {
+    "amenity": "school",
+    "name:signed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 594257145,
+  "center": {
+    "lat": -29.0048677,
+    "lon": -58.8904706
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 686667055,
+  "center": {
+    "lat": -29.0296423,
+    "lon": -58.9099831
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "fence_type": "barbed_wire",
+    "height": "1.5",
+    "material": "metal",
+    "name": "Escuela Primaria N.º 425 Samuel Valentín Meza"
+  }
+},
+{
+  "type": "way",
+  "id": 688625037,
+  "center": {
+    "lat": -29.0539285,
+    "lon": -58.9639502
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 693001413,
+  "center": {
+    "lat": -28.9956712,
+    "lon": -58.9782814
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 749960355,
+  "center": {
+    "lat": -28.9719290,
+    "lon": -58.7621201
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 753161937,
+  "center": {
+    "lat": -29.2103886,
+    "lon": -58.8045099
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 753612815,
+  "center": {
+    "lat": -28.9522616,
+    "lon": -58.9068493
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 753613767,
+  "center": {
+    "lat": -29.0270826,
+    "lon": -58.7915261
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 798106872,
+  "center": {
+    "lat": -29.0304652,
+    "lon": -59.1280862
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 798128529,
+  "center": {
+    "lat": -28.9844366,
+    "lon": -59.1490553
+  },
+  "tags": {
+    "addr:city": "Paraje la Loma",
+    "addr:postcode": "3443",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Primaria 688 Hernando Arias de Saavedra",
+    "official_name": "Escuela Primaria Nº 688 Hernando Arias de Saavedra",
+    "operator:type": "public",
+    "ref:cue": "180086600"
+  }
+},
+{
+  "type": "way",
+  "id": 798128533,
+  "center": {
+    "lat": -28.9392492,
+    "lon": -59.1478137
+  },
+  "tags": {
+    "addr:city": "Colonia Cecilio Echeverria",
+    "addr:postcode": "3440",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela Primaria Comun 530",
+    "official_name": "Escuela Primaria Comun Nº 530",
+    "operator:type": "public",
+    "ref:cue": "180083800"
+  }
+},
+{
+  "type": "way",
+  "id": 798128539,
+  "center": {
+    "lat": -29.1026625,
+    "lon": -59.2489475
+  },
+  "tags": {
+    "addr:city": "Remanso",
+    "addr:postcode": "3450",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 733 Adela Ots Ortiz",
+    "official_name": "Escuela Nº 733 Adela Ots Ortiz",
+    "operator:type": "public",
+    "ref:cue": "180096500"
+  }
+},
+{
+  "type": "way",
+  "id": 925579803,
+  "center": {
+    "lat": -28.7513913,
+    "lon": -58.6503654
+  },
+  "tags": {
+    "addr:city": "Pedro R. Fernández",
+    "addr:street": "Gobernador J. R. Vidal",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "Escuela 136 Dr. Pedro R. Fernández",
+    "official_name": "Escuela Nº 136 Dr. Pedro R. Fernández",
+    "operator:type": "public",
+    "ref:cue": "180031500"
+  }
+},
+{
+  "type": "way",
+  "id": 1070108247,
+  "center": {
+    "lat": -29.1511137,
+    "lon": -59.6604155
+  },
+  "tags": {
+    "addr:city": "Reconquista",
+    "addr:housenumber": "1820",
+    "addr:postcode": "S3560",
+    "addr:street": "Jorge Newbery",
+    "amenity": "school",
+    "email": "prim588_reconquista@santafe.edu.ar",
+    "grades": "1-7",
+    "isced:level": "1",
+    "name": "Escuela Nº 588 \"Lanceros del Sauce\"",
+    "phone": "+54 9 3482 438831"
+  }
+},
+{
+  "type": "way",
+  "id": 1078385339,
+  "center": {
+    "lat": -29.1535295,
+    "lon": -59.6748323
+  },
+  "tags": {
+    "addr:housenumber": "2935",
+    "addr:street": "Bulevar Presidente Perón",
+    "amenity": "school",
+    "email": "prim893_reconquista@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela Provincial Nº 893 \"Mariano Moreno\"",
+    "phone": "+54 9 3482 487013"
+  }
+},
+{
+  "type": "way",
+  "id": 1081645511,
+  "center": {
+    "lat": -29.1537615,
+    "lon": -59.6364490
+  },
+  "tags": {
+    "addr:city": "Reconquista",
+    "alt_name": "Centro de Atención Familiar Nº 2 \"Arcoiris\"",
+    "amenity": "kindergarten",
+    "name": "CAF Nº 2 \"Arcoiris\""
+  }
+},
+{
+  "type": "way",
+  "id": 1087816765,
+  "center": {
+    "lat": -29.0720876,
+    "lon": -59.6196089
+  },
+  "tags": {
+    "addr:city": "Avellaneda",
+    "addr:place": "Barrio Stechina",
+    "addr:postcode": "S3561",
+    "amenity": "school",
+    "education": "school",
+    "email": "prim6314_avellaneda@santafe.edu.ar",
+    "isced:level": "1",
+    "name": "Escuela 6314 Fray Luis Beltran",
+    "phone": "+54 9 3482 471201;+54 3482 305026",
+    "ref:cue": "820137900"
+  }
+},
+{
+  "type": "way",
+  "id": 1109974066,
+  "center": {
+    "lat": -29.1568426,
+    "lon": -59.2518472
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Mz.56",
+    "operator": "primaria"
+  }
+},
+{
+  "type": "way",
+  "id": 1115223359,
+  "center": {
+    "lat": -29.1508770,
+    "lon": -59.2682463
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Mz.299",
+    "operator": "escuela comercial"
+  }
+},
+{
+  "type": "way",
+  "id": 1116541837,
+  "center": {
+    "lat": -29.1490612,
+    "lon": -59.2707009
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Mz.332",
+    "operator": "escuela superior N66"
+  }
+},
+{
+  "type": "way",
+  "id": 1121224984,
+  "center": {
+    "lat": -29.1317972,
+    "lon": -59.2607373
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Mz.558",
+    "operator": "jardin de infantes N12"
+  }
+},
+{
+  "type": "way",
+  "id": 1124986647,
+  "center": {
+    "lat": -29.1710393,
+    "lon": -59.2675603
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Mz.962",
+    "operator": "escuela primaria 370"
+  }
+},
+{
+  "type": "way",
+  "id": 1125370659,
+  "center": {
+    "lat": -29.1710168,
+    "lon": -59.2606094
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Mz.864",
+    "operator": "escuela primaria comun N°118"
+  }
+},
+{
+  "type": "way",
+  "id": 1199506707,
+  "center": {
+    "lat": -28.9124206,
+    "lon": -58.9377958
+  },
+  "tags": {
+    "addr:city": "Gobernador Juan E. Martínez",
+    "addr:postcode": "3461",
+    "addr:street": "Belgrano",
+    "amenity": "kindergarten",
+    "name": "J.I.N. Nº66"
+  }
+},
+{
+  "type": "way",
+  "id": 1293279924,
+  "center": {
+    "lat": -28.8838544,
+    "lon": -58.7847601
+  },
+  "tags": {
+    "addr:city": "Algarrobal",
+    "addr:place": "Paraje Los Adobes",
+    "amenity": "school",
+    "isced:level": "0;1",
+    "name": "Escuela Primaria 830",
+    "official_name": "Escuela Primaria Común Nº 830",
+    "operator:type": "public"
+  }
+}
+
+  ]
+}

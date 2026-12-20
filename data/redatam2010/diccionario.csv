@@ -1,0 +1,56 @@
+#,Nombre Entidad/Variable,Rótulo,Alias,Grupo,Tipo,Rango Min,Rango Max,entidad
+,,,,,,,,DICVIV
+6.0,VIVIENDA,Vivienda,,,,,,DICVIV
+6.1,V01,Tipo de vivienda particular,,,INTEGER,1.0,9.0,DICVIV
+6.2,V02,Condición de ocupación,,,INTEGER,1.0,7.0,DICVIV
+6.3,V00,Tipo de vivienda colectiva,,,INTEGER,1.0,10.0,DICVIV
+6.4,TIPVV,Tipo de vivienda agrupado,,,INTEGER,1.0,2.0,DICVIV
+6.5,URP,Area Urbano - Rural,,,INTEGER,1.0,3.0,DICVIV
+6.6,AGLO,Aglomerado Nacional,,,INTEGER,0.0,8900.0,DICVIV
+6.7,INCALSERV,Calidad de Conexiones a Servicios Básicos,,,INTEGER,1.0,3.0,DICVIV
+6.8,INMAT,Calidad de los materiales,,,INTEGER,1.0,4.0,DICVIV
+6.9,MUNI,Municipio,,,INTEGER,0.0,950000000.0,DICVIV
+6.1,ENTIDAD,Barrio / Entidad,,,INTEGER,20010101.0,940280000.0,DICVIV
+6.11,TOTHOG,Cantidad de Hogares en la Vivienda,,,INTEGER,1.0,2.0,DICVIV
+6.12,V01C,Tipo de Casa,,,INTEGER,0.0,1.0,DICVIV
+6.13,LOCAL,Localidad,,,INTEGER,0.0,95000000.0,DICVIV
+6.14,INCALCONS,Calidad constructiva de la vivienda,,,INTEGER,1.0,3.0,DICVIV
+6.15,CC7,Servicio regular de recolección de residuos,,,INTEGER,1.0,2.0,DICVIV
+6.16,CC8,Transporte público a 300 metros,,,INTEGER,1.0,2.0,DICVIV
+6.17,CC9,Teléfono público a 300 metros,,,INTEGER,1.0,2.0,DICVIV
+6.18,CC13,Existencia de al menos de una cuadra pavimentada,,,INTEGER,1.0,2.0,DICVIV
+6.19,CC14,Existencia de al menos una boca de tormenta,,,INTEGER,1.0,2.0,DICVIV
+6.2,CC15,Existencia de alumbrado público,,,INTEGER,1.0,2.0,DICVIV
+,,,,,,,,DICHOG
+7.0,HOGAR,Hogar,,,,,,DICHOG
+7.1,NHOG,hogar-numero,,,INTEGER,1.0,999.0,DICHOG
+7.2,H0705,Material predominante de los pisos,,,INTEGER,1.0,4.0,DICHOG
+7.3,H1006,Material predominante de la cubierta exterior del techo,,,INTEGER,1.0,8.0,DICHOG
+7.4,H1107,Revestimiento interior o cielorraso del techo,,,INTEGER,1.0,2.0,DICHOG
+7.5,H1308,Tenencia de agua,,,INTEGER,1.0,3.0,DICHOG
+7.6,H1409,Procedencia del agua para beber y cocinar,,,INTEGER,1.0,6.0,DICHOG
+7.7,H1510,Tiene baño / letrina,,,INTEGER,1.0,2.0,DICHOG
+7.8,H1611,"Tiene botón, cadena, mochila para limpieza del inodoro",,,INTEGER,1.0,2.0,DICHOG
+7.9,H1712,Desagüe del inodoro,,,INTEGER,1.0,4.0,DICHOG
+7.1,H1813,Baño / letrina de uso exclusivo,,,INTEGER,1.0,2.0,DICHOG
+7.11,H2014,Combustible usado principalmente para cocinar,,,INTEGER,1.0,7.0,DICHOG
+7.12,H2115,Total de habitaciones o piezas para dormir,,,INTEGER,1.0,30.0,DICHOG
+7.13,H2216,Total de habitaciones o piezas,,,INTEGER,1.0,30.0,DICHOG
+7.14,H2819A,Heladera,,,INTEGER,1.0,2.0,DICHOG
+7.15,H2819B,Computadora,,,INTEGER,1.0,2.0,DICHOG
+7.16,H2819C,Teléfono celular,,,INTEGER,1.0,2.0,DICHOG
+7.17,H2819D,Teléfono de línea,,,INTEGER,1.0,2.0,DICHOG
+7.18,NBI1,NBI Vivienda,,,INTEGER,0.0,1.0,DICHOG
+7.19,NBI4,NBI Asistencia escolar,,,INTEGER,0.0,1.0,DICHOG
+7.2,PROP,Régimen de tenencia,,,INTEGER,1.0,6.0,DICHOG
+7.21,TOTPERS,Total de Personas en el Hogar,,,INTEGER,1.0,8.0,DICHOG
+7.22,NBI3,NBI Hacinamiento,,,INTEGER,0.0,1.0,DICHOG
+7.23,NBI5,NBI Capacidad de subsistencia,,,INTEGER,0.0,1.0,DICHOG
+7.24,ALGUNBI,Al menos un indicador NBI,,,INTEGER,0.0,1.0,DICHOG
+7.25,TIPOHOGAR,Tipo de Hogar,,,INTEGER,0.0,20.0,DICHOG
+7.26,HINCALSERV,Calidad de Conexiones a Servicios Básicos,,,INTEGER,1.0,3.0,DICHOG
+7.27,HINMAT,Calidad de los materiales,,,INTEGER,1.0,4.0,DICHOG
+7.28,HV01,Tipo de vivienda,,,INTEGER,1.0,9.0,DICHOG
+7.29,HINCALCONS,Calidad constructiva de la vivienda,,,INTEGER,1.0,3.0,DICHOG
+7.3,NBI2,NBI Condiciones sanitarias,,,INTEGER,0.0,1.0,DICHOG
+7.31,INDHAC,Hacinamiento agrupado,,,INTEGER,1.0,6.0,DICHOG

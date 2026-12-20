@@ -1,0 +1,116 @@
+# -*- coding: utf-8 -*-
+"""
+Mapas comparativos 2010 vs 2022 de Goya, con la misma escala de colores en los dos censos.
+Uso: python3 mapas_comparados.py <shp radios 2010 (CONICET)> <shp radios 2022 (CONICET v1.0)> [salida.pdf]
+Usa salida/radios2010.csv y salida/radios2022.csv (replica_wisconsin.py).
+Los radios cambiaron entre censos: cada ano se dibuja con su propia cartografia; el recuadro de la ciudad es el mismo.
+"""
+import os
+import sys
+import numpy as np
+import pandas as pd
+import geopandas as gpd
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.backends.backend_pdf import PdfPages
+from matplotlib.patches import Patch
+from matplotlib.colors import to_rgba
+from shapely.geometry import box
+
+SHP10, SHP22 = sys.argv[1], sys.argv[2]
+OUT = os.environ.get("OUT", "salidas")
+PDF = sys.argv[3] if len(sys.argv) > 3 else os.path.join(OUT, "Mapas_Goya_comparados_2010_2022.pdf")
+CMAP = plt.get_cmap("YlOrRd")
+GRIS_SD, GRIS_FUERA = to_rgba("#9e9e9e"), to_rgba("#eeeeee")
+
+
+def cargar(anio, shp, cod):
+    R = pd.read_csv(os.path.join(OUT, f"radios{anio}.csv"))
+    R = R[R.dpto == 18070]
+    g = gpd.read_file(shp)
+    g["radio"] = pd.to_numeric(g[cod], errors="coerce")
+    g = g[g.radio // 10000 == 18070].to_crs(22185).dissolve("radio", aggfunc="first").reset_index()
+    g["km2"] = g.geometry.area / 1e6
+    G = g.merge(R, on="radio", how="left")
+    G["urbano"] = G.h_en_goya / G.hogares >= 0.5
+    if "TIPO" in G:
+        G["urbano"] = G.urbano & (G.TIPO == "U")
+
+    # radios sin hogares en la muestra (2010): son urbanos si caen dentro de la mancha de los radios urbanos
+    _mancha = G[G.urbano].union_all().convex_hull
+    _sd = G.hogares.isna() | (G.hogares == 0)
+    G.loc[_sd & G.geometry.representative_point().within(_mancha), "urbano"] = True
+    return G
+
+
+G = {2010: cargar(2010, SHP10, "COD_2010"), 2022: cargar(2022, SHP22, "LINK")}
+CAJA = box(*G[2022][G[2022].urbano].total_bounds).buffer(150)
+
+
+def ind(G, anio):
+    p = lambda a, b: 100 * G[a] / G[b].replace(0, np.nan)
+    nbi = "h_nbi" if anio == 2010 else "h_of_nbi_tot"
+    return {
+        "Densidad de la poblacion (hab/km2)": G.pob / G.km2,
+        "Poblacion de 0 a 14 anos (%)": p("p0_14", "pob"),
+        "Poblacion de 60 anos y mas (%)": p("p60m", "pob"),
+        "Poblacion con NBI (%)": p("pob_nbi", "pers_hog"),
+        "Hogares con NBI (%)": p(nbi, "hogares"),
+        "Hogares con hacinamiento critico (%)": p("h_hac", "hogares"),
+        "Hogares con condiciones sanitarias inadecuadas (%)": p("h_san", "hogares"),
+        "Hogares con vivienda inadecuada (%)": p("h_viv_nbi", "hogares"),
+        "Hogares con conexion satisfactoria a agua y cloaca (%)": p("h_incal_sat", "hogares"),
+        "Hogares con conexion insuficiente a agua y cloaca (%)": p("h_incal_insuf", "hogares"),
+        "Hogares sin agua de red publica (%)": 100 - p("h_proc_red", "hogares"),
+        "Hogares sin desague a cloaca (%)": 100 - p("h_des_cloaca", "hogares"),
+        "Hogares con computadora (%)": p("h_compu", "hogares"),
+        "Poblacion de 20 a 29 anos con secundario completo o mas (%)": p("sec20_29", "p20_29"),
+        "Tasa de desocupacion, 14 anos y mas (%)": 100 * G.desoc14m / (G.ocup14m + G.desoc14m),
+        "Poblacion de 25 a 54 anos no economicamente activa (%)": p("inac25_54", "p25_54"),
+    }
+
+
+I = {a: ind(G[a], a) for a in G}
+fmt = lambda x: f"{x:,.1f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+with PdfPages(PDF) as pdf:
+    for tit in I[2010]:
+        v10, v22 = I[2010][tit].replace([np.inf, -np.inf], np.nan), I[2022][tit].replace([np.inf, -np.inf], np.nan)
+        # misma escala: quintiles de los radios urbanos de los dos censos juntos
+        base = pd.concat([v10[G[2010].urbano], v22[G[2022].urbano]]).dropna()
+        br = np.unique(np.round(np.nanquantile(base, [0, .2, .4, .6, .8, 1]), 1))
+        br[0], br[-1] = min(br[0], np.nanmin(pd.concat([v10, v22]))), max(br[-1], np.nanmax(pd.concat([v10, v22])))
+        n = len(br) - 1
+        col = [CMAP(0.15 + 0.8 * i / max(n - 1, 1)) for i in range(n)]
+        for escala in ["ciudad", "departamento"]:
+            fig, axes = plt.subplots(1, 2, figsize=(11.7, 8.3))
+            fig.suptitle(f"{tit}\nGoya - {escala} - Censo 2010 y Censo 2022 (misma escala)", fontsize=13, fontweight="bold")
+            for j, anio in enumerate([2010, 2022]):
+                Gd = G[anio].copy(); Gd["_v"] = (v10 if anio == 2010 else v22).to_numpy()
+                k = np.clip(np.searchsorted(br, Gd._v, side="right") - 1, 0, n - 1)
+                sd = ~np.isfinite(Gd._v.to_numpy())
+                Gd["_c"] = [GRIS_SD if s_ else col[c] for c, s_ in zip(k, sd)]
+                ax = axes[j]
+                if escala == "ciudad":
+                    U = gpd.clip(Gd, CAJA)
+                    U = U[U.geometry.area > 500].copy()
+                    U["_c"] = [c if u else GRIS_FUERA for c, u in zip(U._c, U.urbano.fillna(False))]
+                    U.plot(ax=ax, color=list(U._c), edgecolor="#4d4d4d", linewidth=0.4)
+                    U[(~np.isfinite(U._v)) & U.urbano.fillna(False)].plot(ax=ax, facecolor="none", edgecolor="#4d4d4d", hatch="///", linewidth=0.4)
+                    x0, y0, x1, y1 = CAJA.bounds; ax.set_xlim(x0, x1); ax.set_ylim(y0, y1)
+                else:
+                    Gd.plot(ax=ax, color=list(Gd._c), edgecolor="#4d4d4d", linewidth=0.25)
+                ax.set_title(str(anio), fontsize=12, fontweight="bold")
+                ax.set_axis_off()
+            hand = [Patch(facecolor=c, edgecolor="#4d4d4d", label=f"{fmt(br[i])} a {fmt(br[i + 1])}") for i, c in enumerate(col)]
+            hand.append(Patch(facecolor=GRIS_SD, edgecolor="#4d4d4d", hatch="///", label="2010: radio sin hogares en la muestra"))
+            if escala == "ciudad":
+                hand.append(Patch(facecolor=GRIS_FUERA, edgecolor="#999999", label="Fuera de la ciudad"))
+            fig.legend(handles=hand, loc="lower center", ncol=4, fontsize=9, frameon=False, bbox_to_anchor=(0.5, 0.03))
+            fig.text(0.01, 0.008, "Elaboracion propia con microdatos INDEC, censos 2010 (cuestionario ampliado, expandido) y "
+                     "2022 (REDATAM, pachadotdev/redatam-microdata 2.0.2). Cartografia: CONICET. "
+                     "NBI 2022: indicador de INDEC.", fontsize=6.5, color="#444444")
+            fig.subplots_adjust(left=0.02, right=0.98, top=0.88, bottom=0.12, wspace=0.03)
+            pdf.savefig(fig); plt.close(fig)
+print("mapas comparados:", len(I[2010]), "->", PDF)
