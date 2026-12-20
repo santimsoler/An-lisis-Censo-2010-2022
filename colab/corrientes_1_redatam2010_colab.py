@@ -8,9 +8,10 @@
 import pandas as pd, io, os, re, json, zipfile
 from playwright.async_api import async_playwright
 CARPETA = "redatam2010_ctes"; os.makedirs(CARPETA, exist_ok=True)
-for f in os.listdir(CARPETA):            # capturas de errores de una corrida anterior
-    if f.endswith("_error.png") or f == "fallas.json":
-        os.remove(os.path.join(CARPETA, f))
+for f in os.listdir(CARPETA):            # capturas de errores y tablas mal bajadas de una corrida anterior
+    p_ = os.path.join(CARPETA, f)
+    if f.endswith("_error.png") or f == "fallas.json" or (f.endswith(".csv") and sum(1 for _ in open(p_, encoding="utf-8", errors="ignore")) < 200):
+        os.remove(p_)
 URL_PROG = "https://redatam.indec.gob.ar/argbin/RpWebStats.exe/CmdSet?BASE=CPV2010B&ITEM=PROGRED&lang=ESP"
 DPTOS = [18007, 18014, 18021, 18028, 18035, 18042, 18049, 18056, 18063, 18070, 18077, 18084, 18091,
          18098, 18105, 18112, 18119, 18126, 18133, 18140, 18147, 18154, 18161, 18168, 18175]
@@ -64,9 +65,11 @@ async def correr(prog, nombre, esperar=420):
                     h = await fr.content()
                 except Exception:
                     continue
-                if "Descargar" in h or h.count("<tr") > 20:
+                # solo sirve la tabla de resultados (con la columna Codigo y cientos de radios); la pagina tambien
+                # muestra el diccionario de variables (unas 80 filas), que no hay que confundir con el resultado
+                if "digo" in h and h.count("<tr") > 200:
                     try:
-                        tablas += [t for t in pd.read_html(io.StringIO(h)) if len(t) > 5]
+                        tablas += [t for t in pd.read_html(io.StringIO(h)) if len(t) > 200]
                     except ValueError:
                         pass
             if tablas:
