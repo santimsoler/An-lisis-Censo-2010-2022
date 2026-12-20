@@ -23,7 +23,7 @@ Para sumar un municipio: agregar su entrada en `src/config.py`, correr las celda
 | 2022, comparable con 2010 | `mapas_wisconsin.py 2022` | Censo 2022 llevado a la geografía 2010 y con los cortes de Wisconsin |
 | 2022, método nuevo | `mapas_goya.py 2022` | Geografía 2022 propia y NBI oficial del INDEC |
 
-**Inactividad:** en las versiones mejoradas se mide sobre la población de 18 a 64 años (total, mujeres y varones). La versión Wisconsin conserva su definición (25 a 54 años sobre la población total) para poder compararla con el estudio.
+**Inactividad:** las versiones mejoradas traen los dos criterios: 18 a 64 años (toda la edad de trabajar) y 25 a 54 (la franja de Wisconsin), cada uno en total, mujeres, varones y densidad. La versión Wisconsin conserva solo su definición para poder compararla con el estudio. En 2010, la franja 18 a 64 sale por ahora de la muestra del cuestionario ampliado (solo radios de la ciudad) hasta bajar la tabla del censo completo del REDATAM.
 
 ## Ampliaciones
 
@@ -76,8 +76,8 @@ Las tablas están en `salidas/goya/` y los atlas en PDF, en `atlas/goya/`:
 |---|---|
 | `Atlas_2010_metodo_Wisconsin.pdf` | 2010 con el método del estudio (99 páginas) |
 | `Atlas_2022_comparable_2010.pdf` | 2022 en la geografía y con los cortes de 2010 (88 páginas) |
-| `Atlas_2010_metodo_mejorado.pdf` | 2010 por radio, método mejorado (104 páginas; la inactividad todavía es de 25 a 54 años, hasta bajar la tabla de 18 a 64 del REDATAM) |
-| `Atlas_2022_metodo_nuevo.pdf` | 2022 por radio, método nuevo, inactividad de 18 a 64 (86 páginas) |
+| `Atlas_2010_metodo_mejorado.pdf` | 2010 por radio, método mejorado (112 páginas; inactividad 18-64 de la muestra y 25-54 del censo completo) |
+| `Atlas_2022_metodo_nuevo.pdf` | 2022 por radio, método nuevo, inactividad de 18 a 64 (94 páginas) |
 | `Comparacion_mapas_Wisconsin_vs_replica_2010.pdf` | Mapas del estudio al lado de la réplica |
 | `Mapas_Goya_comparados_2010_2022.pdf` | 2010 y 2022 lado a lado, misma escala |
 | `Atlas_escolar_Goya_2022.pdf` | Distancia a las escuelas y no asistencia |

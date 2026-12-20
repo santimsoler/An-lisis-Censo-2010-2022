@@ -5,7 +5,7 @@ Uso: python3 mapas_goya.py 2010 <shapefile de radios> [salida.pdf]
 Usa salida/radios{anio}.csv, generado por replica_wisconsin.py.
 El shapefile 2010 es el de CONICET (Rodriguez, 2022), campo COD_2010 de 9 digitos (prov, dpto, fraccion, radio).
 """
-import os
+import os, textwrap
 import sys
 import numpy as np
 import pandas as pd
@@ -35,6 +35,14 @@ g = g[g.radio // 10000 == M["dpto"]].to_crs(22185)          # POSGAR 2007 faja 5
 g = g.dissolve("radio", aggfunc="first").reset_index()
 g["km2"] = g.geometry.area / 1e6
 G = g.merge(R, on="radio", how="left")
+# 2010 con censo completo: la tabla del REDATAM todavia no trae la franja 18-64; mientras tanto se toma de la
+# muestra del cuestionario ampliado (expandida, solo radios de la ciudad) y el titulo lo aclara
+NOTA1864 = ""
+_m = os.path.join(OUT, "radios2010.csv")
+if ANIO == 2010 and "inac18_64" not in G and os.path.exists(_m):
+    _c = ["p18_64", "inac18_64", "v18_64", "vinac18_64", "m18_64", "minac18_64"]
+    _s = pd.read_csv(_m)[["radio"] + _c]
+    G = G.merge(_s, on="radio", how="left"); NOTA1864 = " (muestra del cuestionario ampliado)"
 G["urbano"] = G.h_en_goya / G.hogares >= 0.5
 if "TIPO" in G:                              # 2022: el shapefile marca el tipo de radio (U urbano, M mixto, R rural)
     G["urbano"] = G.urbano & (G.TIPO == "U")
@@ -82,10 +90,15 @@ IND = [  # (seccion, titulo, serie, unidad)
     ("Desocupacion", "Tasa de desocupacion de 20 a 24 anos", 100 * col("desoc20_24") / (col("ocup20_24") + col("desoc20_24")), "%"),
     ("Desocupacion", "Tasa de desocupacion de 25 a 29 anos", 100 * col("desoc25_29") / (col("ocup25_29") + col("desoc25_29")), "%"),
     ("Desocupacion", "Tasa de desocupacion de 30 a 34 anos", 100 * col("desoc30_34") / (col("ocup30_34") + col("desoc30_34")), "%"),
-    ("Desocupacion", "Poblacion de 18 a 64 anos no economicamente activa", pct("inac18_64", "p18_64"), "%"),
-    ("Desocupacion", "Mujeres de 18 a 64 anos no economicamente activas", pct("minac18_64", "m18_64"), "%"),
-    ("Desocupacion", "Varones de 18 a 64 anos no economicamente activos", pct("vinac18_64", "v18_64"), "%"),
-    ("Desocupacion", "Densidad de la poblacion de 18 a 64 anos no economicamente activa", den("inac18_64"), "hab/km2"),
+    ("Desocupacion", "Poblacion de 18 a 64 anos no economicamente activa" + NOTA1864, pct("inac18_64", "p18_64"), "%"),
+    ("Desocupacion", "Mujeres de 18 a 64 anos no economicamente activas" + NOTA1864, pct("minac18_64", "m18_64"), "%"),
+    ("Desocupacion", "Varones de 18 a 64 anos no economicamente activos" + NOTA1864, pct("vinac18_64", "v18_64"), "%"),
+    ("Desocupacion", "Densidad de la poblacion de 18 a 64 anos no economicamente activa" + NOTA1864, den("inac18_64"), "hab/km2"),
+    # mismo indicador con la franja de Wisconsin (25 a 54), para comparar ambos criterios
+    ("Desocupacion", "Poblacion de 25 a 54 anos no economicamente activa (criterio Wisconsin)", pct("inac25_54", "p25_54"), "%"),
+    ("Desocupacion", "Mujeres de 25 a 54 anos no economicamente activas (criterio Wisconsin)", pct("minac25_54", "m25_54"), "%"),
+    ("Desocupacion", "Varones de 25 a 54 anos no economicamente activos (criterio Wisconsin)", pct("vinac25_54", "v25_54"), "%"),
+    ("Desocupacion", "Densidad de la poblacion de 25 a 54 anos no economicamente activa (criterio Wisconsin)", den("inac25_54"), "hab/km2"),
     ("Hogares", "Viviendas con 2 o mas hogares", pct("viv_2mas_hog", "viviendas"), "%"),
     ("Hogares", "Promedio de personas por hogar", col("pers_hog") / col("hogares"), "personas"),
     ("Hogares", "Hogares con conexion satisfactoria a agua y desague", pct("h_incal_sat", "hogares"), "%"),
@@ -161,11 +174,11 @@ def pagina(pdf, tit, sec, uni, sub, urbano, escala):
         G.dissolve().boundary.plot(ax=ax, color="black", linewidth=1.0, zorder=10)
         ax.set_xlim(xa, xb); ax.set_ylim(ya, yb)
     ax.set_axis_off()
-    fig.suptitle(f"{tit}\nGoya - {escala} - Censo {ANIO}", fontsize=14, fontweight="bold", y=0.97)
+    fig.suptitle(textwrap.fill(tit, 62) + f"\nGoya - {escala} - Censo {ANIO}", fontsize=14, fontweight="bold", y=0.97)
     hand = [Patch(facecolor=c, edgecolor="#4d4d4d", label=f"{fmt(br[i])} a {fmt(br[i + 1])}") for i, c in enumerate(col)]
     if sd[~fuera].any():
         hand.append(Patch(facecolor=GRIS_SD, edgecolor="#4d4d4d", hatch="///" if urbano else None,
-                          label="Sin hogares en la muestra" if (ANIO == 2010 and "completo" not in os.environ.get("RADIOS", "")) else "Sin poblacion"))
+                          label="Sin hogares en la muestra" if (ANIO == 2010 and ("completo" not in os.environ.get("RADIOS", "") or "muestra" in tit)) else "Sin poblacion"))
     if fuera.any():
         hand.append(Patch(facecolor=GRIS_FUERA, edgecolor="#999999", label="Fuera de la ciudad"))
     fig.legend(handles=hand, title=uni, loc="lower center", ncol=min(4, len(hand)), fontsize=9, title_fontsize=10,
