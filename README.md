@@ -70,4 +70,16 @@ python src/accesibilidad_salud.py && python src/mapas_salud.py
 - **Salud:** el 8,6% de la población vive a más de 10 km de un centro público con atención diaria.
 - **Inactividad de 18 a 64 años:** 41% en 2010 (muestra) y 36% en 2022; en mujeres, 56% y 47%.
 
-Las tablas están en `salidas/goya/`. Los atlas en PDF pesan alrededor de 30 MB cada uno y se publican como archivos de la versión (Releases), no dentro del repositorio.
+Las tablas están en `salidas/goya/` y los atlas en PDF, en `atlas/goya/`:
+
+| Archivo | Contenido |
+|---|---|
+| `Atlas_2010_metodo_Wisconsin.pdf` | 2010 con el método del estudio (99 páginas) |
+| `Atlas_2022_comparable_2010.pdf` | 2022 en la geografía y con los cortes de 2010 (88 páginas) |
+| `Atlas_2010_metodo_mejorado.pdf` | 2010 por radio, método mejorado (104 páginas; la inactividad todavía es de 25 a 54 años, hasta bajar la tabla de 18 a 64 del REDATAM) |
+| `Atlas_2022_metodo_nuevo.pdf` | 2022 por radio, método nuevo, inactividad de 18 a 64 (86 páginas) |
+| `Comparacion_mapas_Wisconsin_vs_replica_2010.pdf` | Mapas del estudio al lado de la réplica |
+| `Mapas_Goya_comparados_2010_2022.pdf` | 2010 y 2022 lado a lado, misma escala |
+| `Atlas_escolar_Goya_2022.pdf` | Distancia a las escuelas y no asistencia |
+| `Atlas_social_Goya.pdf` | Trabajo, jubilaciones, hábitat, evolución por zona y tipología |
+| `Atlas_salud_publica_Goya.pdf` | Acceso a la salud pública |
