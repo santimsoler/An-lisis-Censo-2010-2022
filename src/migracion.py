@@ -16,11 +16,12 @@ Uso: python3 migracion.py   (necesita salida/nbi_hogar2010.parquet y nbi_hogar20
 import os, zipfile
 import numpy as np
 import pandas as pd
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
 RAW = os.environ.get("RAW", "data/censo_raw")
-OUT = os.environ.get("OUT", "salidas")
-GOYA, CTES = 18070, 18
-GOYA_MUN = [180140, 180137]   # municipios de Goya y Carolina (codigo de p10 en 2010)
+OUT = os.environ.get("OUT", SAL)
+GOYA, CTES = M["dpto"], M["prov"]
+GOYA_MUN = M["municipios_2010"]   # municipios de Goya y Carolina (codigo de p10 en 2010)
 
 
 def municipios():

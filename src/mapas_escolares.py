@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Mapas de accesibilidad escolar del departamento Goya (lee salida/accesibilidad_escolar.gpkg)."""
+import os
 import sys
 import numpy as np
 import pandas as pd
@@ -10,10 +11,11 @@ import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.patches import Patch
 from matplotlib.lines import Line2D
-sys.path.insert(0, "src")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from capas_osm import fondo
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
-OUT = "salidas"
+OUT = SAL
 R = gpd.read_file(f"{OUT}/accesibilidad_escolar.gpkg")
 E = gpd.read_file(f"{OUT}/accesibilidad_escolar.gpkg", layer="escuelas")
 R["no_sec"] = 100 * R.noasis13_17 / R.p13_17.replace(0, np.nan)
@@ -23,7 +25,7 @@ xb = R.total_bounds
 pad = 0.03 * (xb[2] - xb[0])
 CAJA_D = (xb[0] - pad, xb[1] - pad, xb[2] + pad, xb[3] + pad)
 from shapely.geometry import Point as _P
-_c = gpd.GeoSeries([_P(-59.265, -29.143)], crs=4326).to_crs(R.crs).iloc[0]            # centro de Goya
+_c = gpd.GeoSeries([_P(*M["centro"])], crs=4326).to_crs(R.crs).iloc[0]            # centro de Goya
 u = R[R.urbano.astype(bool) & (R.centroid.distance(_c) < 5000)].total_bounds          # radios urbanos de la ciudad
 pu = 0.06 * max(u[2] - u[0], u[3] - u[1])
 CAJA_C = (u[0] - pu, u[1] - pu, u[2] + pu, u[3] + pu)

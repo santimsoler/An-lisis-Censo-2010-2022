@@ -10,17 +10,18 @@ from matplotlib.patches import Patch
 from matplotlib.backends.backend_pdf import PdfPages
 
 import sys
-ARCH = sys.argv[1] if len(sys.argv) > 1 else "salidas/radios2010_completo.csv"
-R = pd.read_csv(ARCH); R = R[R.dpto == 18070].copy()
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
+ARCH = sys.argv[1] if len(sys.argv) > 1 else f"{SAL}/radios2010_completo.csv"
+R = pd.read_csv(ARCH); R = R[R.dpto == M["dpto"]].copy()
 R["frac"] = R.radio // 100
 F = R.drop(columns=["radio", "dpto", "prov"]).groupby("frac").sum().reset_index()
-g = gpd.read_file("data/cartografia/radios2010/radios2010_goya.shp")
-g = g[g.COD_2010.str.startswith("18070")].to_crs(22185)
+g = gpd.read_file(f"{DATA}/cartografia/radios2010/radios2010_goya.shp")
+g = g[g.COD_2010.str.startswith(str(M["dpto"]))].to_crs(22185)
 g["frac"] = pd.to_numeric(g.COD_2010) // 100
 G = g.dissolve("frac").reset_index()[["frac", "geometry"]].merge(F, on="frac", how="left")
 g["radio"] = pd.to_numeric(g.COD_2010)
 GR = g.dissolve("radio").reset_index()[["radio", "geometry"]].merge(R, on="radio", how="left")   # por radio
-CIUDAD = [1807001, 1807020, 1807021, 1807022]           # fracciones de la ciudad de Goya
+CIUDAD = M["fracciones_ciudad_2010"]           # fracciones de la ciudad de Goya
 x0, y0, x1, y1 = G[G.frac.isin(CIUDAD)].total_bounds
 pad = 0.12 * max(x1 - x0, y1 - y0)
 CAJA = (x0 - pad, y0 - pad, x1 + pad, y1 + pad)
@@ -42,7 +43,7 @@ casos = [  # titulo, valores, cortes, colores, ciudad?, pagina del PDF original 
      "w_83-083.jpg", "p. 81"),
 ]
 fmt = lambda x: f"{x:.0f}"
-OUT = "salidas/Comparacion_mapas_Wisconsin_vs_replica_2010.pdf"
+OUT = f"{SAL}/Comparacion_mapas_Wisconsin_vs_replica_2010.pdf"
 with PdfPages(OUT) as pdf:
     casos = [c for c in casos if c[1] is not None]
     for tit, v, br, cols, ciudad, wimg, pag in casos:

@@ -19,18 +19,19 @@ from matplotlib.colors import to_rgba
 from shapely.geometry import box
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from capas_osm import fondo
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
 ANIO = int(sys.argv[1])
 SHP = sys.argv[2]
-OUT = os.environ.get("OUT", "salidas")
+OUT = os.environ.get("OUT", SAL)
 PDF = sys.argv[3] if len(sys.argv) > 3 else os.path.join(OUT, f"Mapas_Goya_{ANIO}.pdf")
 COD = sys.argv[4] if len(sys.argv) > 4 else ("COD_2010" if ANIO == 2010 else "cod_indec")
 
 R = pd.read_csv(os.environ.get("RADIOS", os.path.join(OUT, f"radios{ANIO}.csv")))
-R = R[R.dpto == 18070].copy()
+R = R[R.dpto == M["dpto"]].copy()
 g = gpd.read_file(SHP)
 g["radio"] = pd.to_numeric(g[COD], errors="coerce")
-g = g[g.radio // 10000 == 18070].to_crs(22185)          # POSGAR 2007 faja 5, en metros
+g = g[g.radio // 10000 == M["dpto"]].to_crs(22185)          # POSGAR 2007 faja 5, en metros
 g = g.dissolve("radio", aggfunc="first").reset_index()
 g["km2"] = g.geometry.area / 1e6
 G = g.merge(R, on="radio", how="left")

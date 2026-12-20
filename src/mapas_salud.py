@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Mapas de acceso a la salud publica (lee salida/accesibilidad_salud.gpkg)."""
+import os
 import sys
 import numpy as np, pandas as pd, geopandas as gpd
 import matplotlib; matplotlib.use("Agg")
@@ -8,16 +9,17 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.patches import Patch
 from matplotlib.lines import Line2D
 from shapely.geometry import Point
-sys.path.insert(0, "src")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from capas_osm import fondo
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
-OUT = "salidas"
+OUT = SAL
 R = gpd.read_file(f"{OUT}/accesibilidad_salud.gpkg", layer="radios")
 E = gpd.read_file(f"{OUT}/accesibilidad_salud.gpkg", layer="efectores")
 C = gpd.read_file(f"{OUT}/accesibilidad_salud.gpkg", layer="casas")
 LIM = R.union_all().buffer(500)
 b = R.total_bounds; p = 0.03 * (b[2] - b[0]); CAJA_D = (b[0] - p, b[1] - p, b[2] + p, b[3] + p)
-c = gpd.GeoSeries([Point(-59.265, -29.143)], crs=4326).to_crs(R.crs).iloc[0]
+c = gpd.GeoSeries([Point(*M["centro"])], crs=4326).to_crs(R.crs).iloc[0]
 u = R[(R.TIPO == "U") & (R.centroid.distance(c) < 5000)].total_bounds; pu = 0.06 * max(u[2] - u[0], u[3] - u[1])
 CAJA_C = (u[0] - pu, u[1] - pu, u[2] + pu, u[3] + pu)
 FUENTE = "Fuente: REFES 2024 (solo efectores publicos provinciales y municipales); INDEC Censo 2022; construcciones Overture Maps; red vial OpenStreetMap."

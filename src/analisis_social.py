@@ -15,12 +15,13 @@ import geopandas as gpd
 from sklearn.preprocessing import StandardScaler
 from sklearn.decomposition import PCA
 from sklearn.cluster import KMeans
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
-RAW, OUT = "data/censo_raw", "salidas"
-SHP10 = "data/cartografia/radios2010/radios2010_goya.shp"
-SHP22 = "data/cartografia/radios2022/radios2022_goya.shp"
-EDIF = "data/construcciones/goya_edificios2.csv"
-GOYA = 18070
+RAW, OUT = "data/censo_raw", SAL
+SHP10 = f"{DATA}/cartografia/radios2010/radios2010_goya.shp"
+SHP22 = f"{DATA}/cartografia/radios2022/radios2022_goya.shp"
+EDIF = f"{DATA}/construcciones/goya_edificios2.csv"
+GOYA = M["dpto"]
 pct = lambda a, b: 100 * a / b.replace(0, np.nan) if isinstance(b, pd.Series) else (100 * a / b if b else np.nan)
 
 # ===================================================================== A) 2022 por radio
@@ -170,11 +171,11 @@ print(FEC)
 
 # ===================================================================== C/D) geografia 2010: evolucion por zona y crecimiento
 g10 = gpd.read_file(SHP10)
-g10 = g10[g10.COD_2010.str.startswith("18070")].to_crs(22185)
+g10 = g10[g10.COD_2010.str.startswith(str(M["dpto"]))].to_crs(22185)
 g10["radio"] = pd.to_numeric(g10.COD_2010)
 G10 = g10.dissolve("radio").reset_index()[["radio", "geometry"]]
 g22 = gpd.read_file(SHP22)
-g22 = g22[g22.LINK.astype(str).str.startswith("18070")].to_crs(22185)
+g22 = g22[g22.LINK.astype(str).str.startswith(str(M["dpto"]))].to_crs(22185)
 g22["radio"] = pd.to_numeric(g22.LINK)
 G22 = g22.dissolve("radio", aggfunc="first").reset_index()[["radio", "TIPO", "geometry"]]
 inter = gpd.overlay(G22.rename(columns={"radio": "r22"})[["r22", "geometry"]], G10.rename(columns={"radio": "r10"}), how="intersection", keep_geom_type=True)

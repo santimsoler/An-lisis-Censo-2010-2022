@@ -8,21 +8,23 @@ Niveles (tipologia REFES):
   3 = cualquier efector publico con atencion medica (incluye salas con atencion al menos 3 dias por semana)
 Ubicacion: OpenStreetMap por nombre; si no esta, calle o paraje (marcado como aproximado).
 """
+import os
 import json, re, sys
 import numpy as np
 import pandas as pd
 import geopandas as gpd
 import networkx as nx
 from scipy.spatial import cKDTree
-sys.path.insert(0, "src")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from capas_osm import capas
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
-OUT = "salidas"
-REFES = "data/salud/refes_goya.csv"
-OSM = "data/salud/osm_salud.json"
-RED = "data/escuelas/osm_red_vial.json"
-EDIF = "data/construcciones/goya_edificios2.csv"
-SHP22 = "data/cartografia/radios2022/radios2022_goya.shp"
+OUT = SAL
+REFES = f"{DATA}/salud/refes_goya.csv"
+OSM = f"{DATA}/salud/osm_salud.json"
+RED = f"{DATA}/escuelas/osm_red_vial.json"
+EDIF = f"{DATA}/construcciones/goya_edificios2.csv"
+SHP22 = f"{DATA}/cartografia/radios2022/radios2022_goya.shp"
 
 # ---------------------------------------------------------------- efectores publicos y su nivel
 F = pd.read_csv(REFES, dtype=str)
@@ -121,7 +123,7 @@ _, ii = arbol.query(np.c_[Fg.geometry.x, Fg.geometry.y]); Fg["nodo"] = ids[ii]
 dist = {k: nx.multi_source_dijkstra_path_length(G, set(Fg.loc[Fg.nivel <= k, "nodo"]), weight="w") for k in (1, 2, 3)}
 
 # ---------------------------------------------------------------- casas, radios y poblacion sin cobertura
-R = gpd.read_file(SHP22); R = R[R.LINK.astype(str).str.startswith("18070")].to_crs(22185)
+R = gpd.read_file(SHP22); R = R[R.LINK.astype(str).str.startswith(str(M["dpto"]))].to_crs(22185)
 R["radio"] = pd.to_numeric(R.LINK); R = R.dissolve("radio", aggfunc="first").reset_index()[["radio", "TIPO", "geometry"]]
 S = gpd.read_file(f"{OUT}/analisis_social.gpkg", layer="radios2022")[["radio", "pob", "sin_cobertura", "solo_plan_estatal"]]
 R = R.merge(S, on="radio", how="left")

@@ -1,6 +1,7 @@
 """Lee las tablas AREALIST exportadas del REDATAM del INDEC (CPV2010B) a DataFrames por radio."""
 import glob, os, re
 import pandas as pd
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
 def leer(path):
     raw = pd.read_csv(path, header=None, dtype=str, skiprows=1)
@@ -27,6 +28,6 @@ def leer_todo(carpeta):
     return out
 
 if __name__ == "__main__":
-    T = leer_todo("data/redatam2010")
+    T = leer_todo(f"{DATA}/redatam2010")
     for n, t in T.items():
         print(f"{n:24s} {t.shape}  {list(t.columns)}")

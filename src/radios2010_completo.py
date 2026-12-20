@@ -1,11 +1,13 @@
 """Arma la tabla por radio de Goya 2010 a partir del censo COMPLETO (REDATAM CPV2010B), con los mismos
 nombres de columnas que replica_wisconsin.py, para usarla en los mapas y tablas."""
+import os
 import sys
 import pandas as pd
-sys.path.insert(0, "src")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from leer_redatam import leer_todo
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
-CARPETA = sys.argv[1] if len(sys.argv) > 1 else "data/redatam2010"
+CARPETA = sys.argv[1] if len(sys.argv) > 1 else f"{DATA}/redatam2010"
 T = leer_todo(CARPETA)
 R = pd.DataFrame(index=T["sexo"].index)
 c = lambda n, col: T[n][col].reindex(R.index).fillna(0)
@@ -70,9 +72,9 @@ for k, n, si in [("recoleccion", "recoleccion", "Sí"), ("transporte", "transpor
 R = R.reset_index()
 R["dpto"], R["prov"] = R.radio // 10000, R.radio // 10000000
 # zona urbana: la de la muestra 2010 (vivienda en la localidad Goya)
-M = pd.read_csv("salidas/radios2010.csv")[["radio", "h_en_goya", "hogares"]]
+M = pd.read_csv(f"{SAL}/radios2010.csv")[["radio", "h_en_goya", "hogares"]]
 R = R.merge(M.rename(columns={"hogares": "_hm"}), on="radio", how="left")
 R["h_en_goya"] = (R.h_en_goya / R._hm) * R.hogares   # NaN: radio sin hogares en la muestra
 R = R.drop(columns="_hm")
-R.to_csv("salidas/radios2010_completo.csv", index=False)
+R.to_csv(f"{SAL}/radios2010_completo.csv", index=False)
 print(R.shape, "| poblacion:", int(R.pob.sum()), "| hogares:", int(R.hogares.sum()))

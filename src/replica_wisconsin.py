@@ -18,14 +18,15 @@ import sys
 import zipfile
 import numpy as np
 import pandas as pd
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
 ANIO = int(sys.argv[1])
 RAW = os.environ.get("RAW", "data/censo_raw")
-OUT = os.environ.get("OUT", "salidas")
+OUT = os.environ.get("OUT", SAL)
 os.makedirs(OUT, exist_ok=True)
 SEP = ";" if ANIO == 2010 else ","
 Z = zipfile.ZipFile(os.path.join(RAW, f"ARG{ANIO}.zip"))
-PROV_CTES, DPTO_GOYA = 18, 18070
+PROV_CTES, DPTO_GOYA = M["prov"], M["dpto"]
 
 
 def leer(f, cols, chunk=None):
@@ -67,7 +68,7 @@ if ANIO == 2010:
     m_seg = mapa(sg.seg_ref_id, sg.radio_ref_id)
     vi = leer("vivienda.csv", ["vivienda_ref_id", "seg_ref_id", "v01", "local", "cc7", "cc8", "cc13", "cc14", "cc15"])
     vi["rix"] = m_radio_ix[m_seg[vi.seg_ref_id]]
-    vi["en_goya"] = vi.local == 18070020          # localidad Goya (18070000 = zona rural)
+    vi["en_goya"] = vi.local == M["localidad"]          # localidad Goya (18070000 = zona rural)
     # Entorno (caratula del segmento, diccionario CPV2010B): cc7 recoleccion de residuos, cc8 transporte publico
     # a 300 m, cc13 al menos una cuadra pavimentada, cc14 boca de tormenta, cc15 alumbrado publico (1 = si)
     ENT = {"recoleccion": "cc7", "transporte": "cc8", "pavimento": "cc13", "boca_tormenta": "cc14",
@@ -77,7 +78,7 @@ if ANIO == 2010:
 else:
     vi = leer("vivienda.csv", ["vivienda_ref_id", "radio_ref_id", "v01", "codloc"])
     vi["rix"] = m_radio_ix[vi.radio_ref_id]
-    vi["en_goya"] = vi.codloc == 18070020         # localidad Goya
+    vi["en_goya"] = vi.codloc == M["localidad"]         # localidad Goya
     ENT = {}                                       # el censo 2022 no releva el entorno
     VIV_NBI = [3, 5, 6, 7]          # casilla, pieza inquilinato/hotel/pension, local no construido, movil
     VIV_PREC = [2, 3, 5, 6, 7]

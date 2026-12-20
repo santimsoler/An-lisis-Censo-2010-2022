@@ -3,8 +3,9 @@ import json, os
 import geopandas as gpd
 from shapely.geometry import LineString, Polygon, Point, MultiPolygon
 from shapely.ops import unary_union, polygonize
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
-DIR = os.environ.get("OSM", "data/osm")
+DIR = os.environ.get("OSM", f"{DATA}/osm")
 
 
 def _carga(nombre):

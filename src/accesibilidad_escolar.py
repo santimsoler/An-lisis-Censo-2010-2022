@@ -14,11 +14,12 @@ import geopandas as gpd
 import networkx as nx
 from shapely.geometry import Point
 from scipy.spatial import cKDTree
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
-ESC = sys.argv[1] if len(sys.argv) > 1 else "data/escuelas"
+ESC = sys.argv[1] if len(sys.argv) > 1 else f"{DATA}/escuelas"
 PADRON = sys.argv[2] if len(sys.argv) > 2 else None
-OUT = "salidas"
-SHP22 = "data/cartografia/radios2022/radios2022_goya.shp"
+OUT = SAL
+SHP22 = f"{DATA}/cartografia/radios2022/radios2022_goya.shp"
 
 # ---------------------------------------------------------------- red vial
 el = json.load(open(f"{ESC}/osm_red_vial.json"))["elements"]
@@ -70,7 +71,7 @@ def nivel_por_nombre(n):
 if PADRON and os.path.exists(PADRON):
     # padron oficial: columnas de oferta de educacion COMUN (Primario, Secundario, Secundario - INET)
     P = pd.read_csv(PADRON, dtype=str)
-    P = P[P["Código de departamento"].astype(str).str.strip() == "18070"].copy()
+    P = P[P["Código de departamento"].astype(str).str.strip() == str(M["dpto"])].copy()
     P["cueanexo"] = P.Cueanexo.str.replace(r"\D", "", regex=True).str.zfill(9)
     si = lambda c: P[c].fillna("").str.strip().eq("1") if c in P else False
     P["p_prim"] = si("Primario")
@@ -119,7 +120,7 @@ for niv in ["primario", "secundario"]:
 
 # ---------------------------------------------------------------- radios y demanda
 R = gpd.read_file(SHP22)
-R = R[R.LINK.astype(str).str.startswith("18070")].to_crs(22185)
+R = R[R.LINK.astype(str).str.startswith(str(M["dpto"]))].to_crs(22185)
 R["radio"] = pd.to_numeric(R.LINK)
 R = R.dissolve("radio", aggfunc="first").reset_index()[["radio", "TIPO", "geometry"]]
 Pp = pd.read_parquet(f"{OUT}/personas_goya2022_edu.parquet")
@@ -131,7 +132,7 @@ dem = pd.DataFrame({
 }).fillna(0)
 R = R.merge(dem, left_on="radio", right_index=True, how="left").fillna({c: 0 for c in dem.columns})
 nb = pd.read_csv(f"{OUT}/radios2022.csv")
-nb = nb[nb.radio // 10000 == 18070][["radio", "hogares", "h_of_nbi_tot"]]
+nb = nb[nb.radio // 10000 == M["dpto"]][["radio", "hogares", "h_of_nbi_tot"]]
 R = R.merge(nb, on="radio", how="left")
 R["pct_nbi"] = 100 * R.h_of_nbi_tot / R.hogares.replace(0, np.nan)
 

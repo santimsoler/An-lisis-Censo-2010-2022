@@ -17,9 +17,10 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.patches import Patch
 from matplotlib.colors import to_rgba
 from shapely.geometry import box
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
 SHP10, SHP22 = sys.argv[1], sys.argv[2]
-OUT = os.environ.get("OUT", "salidas")
+OUT = os.environ.get("OUT", SAL)
 PDF = sys.argv[3] if len(sys.argv) > 3 else os.path.join(OUT, "Mapas_Goya_comparados_2010_2022.pdf")
 CMAP = plt.get_cmap("YlOrRd")
 GRIS_SD, GRIS_FUERA = to_rgba("#9e9e9e"), to_rgba("#eeeeee")
@@ -27,10 +28,10 @@ GRIS_SD, GRIS_FUERA = to_rgba("#9e9e9e"), to_rgba("#eeeeee")
 
 def cargar(anio, shp, cod):
     R = pd.read_csv(os.path.join(OUT, f"radios{anio}.csv"))
-    R = R[R.dpto == 18070]
+    R = R[R.dpto == M["dpto"]]
     g = gpd.read_file(shp)
     g["radio"] = pd.to_numeric(g[cod], errors="coerce")
-    g = g[g.radio // 10000 == 18070].to_crs(22185).dissolve("radio", aggfunc="first").reset_index()
+    g = g[g.radio // 10000 == M["dpto"]].to_crs(22185).dissolve("radio", aggfunc="first").reset_index()
     g["km2"] = g.geometry.area / 1e6
     G = g.merge(R, on="radio", how="left")
     G["urbano"] = G.h_en_goya / G.hogares >= 0.5

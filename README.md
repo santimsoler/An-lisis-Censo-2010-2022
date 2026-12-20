@@ -1,8 +1,18 @@
-# Goya en los censos 2010 y 2022: réplica del estudio de Wisconsin y ampliaciones
+# Análisis de los censos 2010 y 2022 por municipio
 
 Lic. Santiago Martínez Soler
 
-Réplica del estudio "Mapas y Estadísticas de Goya" (Municipalidad de Goya y Universidad de Wisconsin-Madison, 2015, sobre el censo 2010) y su actualización con el censo 2022. Se agregan migración, acceso a la escuela y a la salud pública, trabajo, jubilaciones, hábitat y una tipología de barrios.
+Atlas y estadísticas de los censos 2010 y 2022 para municipios argentinos, con el detalle de cada radio censal. Empieza por **Goya (Corrientes)**: réplica del estudio "Mapas y Estadísticas de Goya" (Municipalidad de Goya y Universidad de Wisconsin-Madison, 2015, sobre el censo 2010), su actualización con el censo 2022 y ampliaciones sobre migración, acceso a la escuela y a la salud pública, trabajo, jubilaciones, hábitat y una tipología de barrios. Después se sigue con el resto de Corrientes y, más adelante, con las demás ciudades del país.
+
+## Estructura
+
+- `src/config.py`: datos de cada municipio (códigos INDEC, centro de la ciudad, municipios del censo 2010). Se elige con la variable de entorno `MUNICIPIO` (por defecto `goya`).
+- `data/censo_raw/`: microdatos nacionales de los censos (sirven para todos los municipios; no incluidos por tamaño).
+- `data/<municipio>/`: insumos propios de cada municipio (cartografía, OpenStreetMap, escuelas, salud, construcciones, tablas del REDATAM).
+- `salidas/<municipio>/`: resultados de cada municipio.
+- `colab/`: celdas de Google Colab para bajar lo que no se descarga directamente (REDATAM del INDEC, OpenStreetMap, escuelas, salud, construcciones).
+
+Para sumar un municipio: agregar su entrada en `src/config.py`, correr las celdas de `colab/` con su recuadro y poner los insumos en `data/<municipio>/`. Algunas ubicaciones manuales (salas de salud sin coordenadas, por ejemplo) son propias de cada municipio.
 
 ## Cuatro versiones del atlas
 
@@ -24,18 +34,18 @@ Réplica del estudio "Mapas y Estadísticas de Goya" (Municipalidad de Goya y Un
 | Salud pública | `accesibilidad_salud.py`, `mapas_salud.py` | Distancia al Hospital Regional, a los centros con atención diaria y a las salas; población sin cobertura |
 | Social | `analisis_social.py`, `mapas_social.py` | Informalidad, ramas de actividad, jubilaciones, privación material, tenencia, internet, maternidad adolescente, evolución 2010-2022 por zona, crecimiento y tipología de radios |
 
-## Orden de ejecución (desde la raíz del repositorio)
+## Orden de ejecución (desde la raíz del repositorio, con `MUNICIPIO=goya` o sin la variable)
 
 ```
 NBI_HOGAR=1 python src/replica_wisconsin.py 2010
 NBI_HOGAR=1 python src/replica_wisconsin.py 2022
 python src/radios2010_completo.py
-python src/mapas_wisconsin.py 2010 salidas/radios2010_completo.csv data/cartografia/radios2010/radios2010_goya.shp salidas/Atlas_2010_metodo_Wisconsin.pdf
-python src/mapas_wisconsin.py 2022 salidas/radios2022.csv data/cartografia/radios2010/radios2010_goya.shp salidas/Atlas_2022_comparable_2010.pdf data/cartografia/radios2022/radios2022_goya.shp
-RADIOS=salidas/radios2010_completo.csv python src/mapas_goya.py 2010 data/cartografia/radios2010/radios2010_goya.shp salidas/Atlas_2010_metodo_mejorado.pdf
-python src/mapas_goya.py 2022 data/cartografia/radios2022/radios2022_goya.shp salidas/Atlas_2022_metodo_nuevo.pdf LINK
+python src/mapas_wisconsin.py 2010 salidas/goya/radios2010_completo.csv data/goya/cartografia/radios2010/radios2010_goya.shp salidas/goya/Atlas_2010_metodo_Wisconsin.pdf
+python src/mapas_wisconsin.py 2022 salidas/goya/radios2022.csv data/goya/cartografia/radios2010/radios2010_goya.shp salidas/goya/Atlas_2022_comparable_2010.pdf data/goya/cartografia/radios2022/radios2022_goya.shp
+RADIOS=salidas/goya/radios2010_completo.csv python src/mapas_goya.py 2010 data/goya/cartografia/radios2010/radios2010_goya.shp salidas/goya/Atlas_2010_metodo_mejorado.pdf
+python src/mapas_goya.py 2022 data/goya/cartografia/radios2022/radios2022_goya.shp salidas/goya/Atlas_2022_metodo_nuevo.pdf LINK
 python src/migracion.py
-python src/accesibilidad_escolar.py data/escuelas data/escuelas/padron_padron_corrientes.csv data/construcciones/goya_edificios2.csv
+python src/accesibilidad_escolar.py data/goya/escuelas data/goya/escuelas/padron_padron_corrientes.csv data/goya/construcciones/goya_edificios2.csv
 python src/mapas_escolares.py
 python src/analisis_social.py && python src/mapas_social.py
 python src/accesibilidad_salud.py && python src/mapas_salud.py
@@ -44,11 +54,11 @@ python src/accesibilidad_salud.py && python src/mapas_salud.py
 ## Datos
 
 - **Censos:** microdatos REDATAM convertidos a CSV, [pachadotdev/redatam-microdata](https://github.com/pachadotdev/redatam-microdata), release 2.0.2 (`data/censo_raw/ARG2010.zip` y `ARG2022.zip`, no incluidos por tamaño). El microdato 2010 es el cuestionario ampliado, que en la ciudad es una muestra.
-- **Censo 2010 completo por radio:** tablas del REDATAM en línea del INDEC (`data/redatam2010/`, bajadas con `colab/redatam2010_goya_colab.py`).
-- **Cartografía:** radios 2010 y 2022 del CONICET (`data/cartografia/`, solo Goya); calles, rutas, agua y referencias de OpenStreetMap (`data/osm/`).
-- **Escuelas:** padrón oficial 2026 del Ministerio de Educación, API Georef y OpenStreetMap (`data/escuelas/`).
-- **Salud:** REFES 2024 del Ministerio de Salud, solo efectores públicos (`data/salud/`).
-- **Construcciones:** Overture Maps (Google Open Buildings, Microsoft y OpenStreetMap), `data/construcciones/`.
+- **Censo 2010 completo por radio:** tablas del REDATAM en línea del INDEC (`data/goya/redatam2010/`, bajadas con `colab/redatam2010_goya_colab.py`).
+- **Cartografía:** radios 2010 y 2022 del CONICET (`data/goya/cartografia/`, solo Goya); calles, rutas, agua y referencias de OpenStreetMap (`data/goya/osm/`).
+- **Escuelas:** padrón oficial 2026 del Ministerio de Educación, API Georef y OpenStreetMap (`data/goya/escuelas/`).
+- **Salud:** REFES 2024 del Ministerio de Salud, solo efectores públicos (`data/goya/salud/`).
+- **Construcciones:** Overture Maps (Google Open Buildings, Microsoft y OpenStreetMap), `data/goya/construcciones/`.
 - Las celdas de Colab de `colab/` bajan lo que no se puede descargar directamente.
 
 ## Resultados principales
@@ -60,4 +70,4 @@ python src/accesibilidad_salud.py && python src/mapas_salud.py
 - **Salud:** el 8,6% de la población vive a más de 10 km de un centro público con atención diaria.
 - **Inactividad de 18 a 64 años:** 41% en 2010 (muestra) y 36% en 2022; en mujeres, 56% y 47%.
 
-Las tablas están en `salidas/`. Los atlas en PDF pesan alrededor de 30 MB cada uno y se publican como archivos de la versión (Releases), no dentro del repositorio.
+Las tablas están en `salidas/goya/`. Los atlas en PDF pesan alrededor de 30 MB cada uno y se publican como archivos de la versión (Releases), no dentro del repositorio.

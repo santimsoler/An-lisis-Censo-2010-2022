@@ -26,20 +26,21 @@ from shapely.geometry import box
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from capas_osm import fondo
+from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
 ANIO, ARCH, SHP10, PDF = int(sys.argv[1]), sys.argv[2], sys.argv[3], sys.argv[4]
 SHP22 = sys.argv[5] if len(sys.argv) > 5 else None
 
 # ---------------------------------------------------------------- geografia 2010
 g = gpd.read_file(SHP10)
-g = g[g.COD_2010.str.startswith("18070")].to_crs(22185)
+g = g[g.COD_2010.str.startswith(str(M["dpto"]))].to_crs(22185)
 g["radio"] = pd.to_numeric(g.COD_2010)
 G10 = g.dissolve("radio").reset_index()[["radio", "geometry"]]
 G10["frac"] = G10.radio // 100
 
 # ---------------------------------------------------------------- datos por radio (en la geografia 2010)
 R = pd.read_csv(ARCH)
-R = R[R.radio // 10000 == 18070].copy()
+R = R[R.radio // 10000 == M["dpto"]].copy()
 if ANIO == 2022:
     # NBI oficial del INDEC 2022
     for a, b in [("h_nbi", "h_of_nbi_tot"), ("h_viv_nbi", "h_of_nbi_viv"), ("h_san", "h_of_nbi_san"),
@@ -47,7 +48,7 @@ if ANIO == 2022:
         if b in R:
             R[a] = R[b]
     g22 = gpd.read_file(SHP22)
-    g22 = g22[g22.LINK.astype(str).str.startswith("18070")].to_crs(22185)
+    g22 = g22[g22.LINK.astype(str).str.startswith(str(M["dpto"]))].to_crs(22185)
     g22["radio"] = pd.to_numeric(g22.LINK)
     g22 = g22.dissolve("radio").reset_index()[["radio", "geometry"]]
     inter = gpd.overlay(g22.rename(columns={"radio": "r22"}), G10[["radio", "geometry"]].rename(columns={"radio": "r10"}),
@@ -66,7 +67,7 @@ FRA = G10.dissolve("frac").reset_index()[["frac", "geometry"]].merge(
     R.assign(frac=R.radio // 100).drop(columns="radio").groupby("frac").sum().reset_index(), on="frac", how="left")
 FRA["km2"] = FRA.area / 1e6
 
-CIUDAD_FR = [1807001, 1807020, 1807021, 1807022]
+CIUDAD_FR = M["fracciones_ciudad_2010"]
 x0, y0, x1, y1 = FRA[FRA.frac.isin(CIUDAD_FR)].total_bounds
 pad = 0.06 * max(x1 - x0, y1 - y0)
 CAJA = (x0 - pad, y0 - pad, x1 + pad, y1 + pad)
