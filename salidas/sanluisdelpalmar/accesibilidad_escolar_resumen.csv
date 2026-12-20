@@ -1,0 +1,13 @@
+tr,nivel,chicos,no_asisten,% de los chicos,% no asiste
+hasta 0.5 km,primario,404.8,17.7,16.9,4.4
+0.5-1 km,primario,1055.3,49.4,44.1,4.7
+1-2 km,primario,652.3,27.1,27.3,4.1
+2-5 km,primario,230.0,12.2,9.6,5.3
+5-10 km,primario,40.0,2.9,1.7,7.2
+mas de 10 km,primario,9.6,0.8,0.4,8.2
+hasta 0.5 km,secundario,115.5,7.6,6.6,6.6
+0.5-1 km,secundario,413.1,27.0,23.6,6.5
+1-2 km,secundario,692.8,53.8,39.6,7.8
+2-5 km,secundario,254.8,21.9,14.6,8.6
+5-10 km,secundario,85.6,13.3,4.9,15.6
+mas de 10 km,secundario,188.1,34.4,10.7,18.3

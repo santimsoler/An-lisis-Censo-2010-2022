@@ -17,12 +17,15 @@ Cada departamento se trata como el municipio de Goya: su cabecera (la localidad 
 | Mapas por radio 2010 y 2022 lado a lado, cada departamento | `mapas_comparados.py` | `atlas/<departamento>/Mapas_<departamento>_comparados_2010_2022.pdf` |
 | Atlas 2022 por radio con calles, ríos y referencias, cada departamento | `osm_provincia.py` y `mapas_goya.py` | `atlas/<departamento>/Atlas_<departamento>_2022_metodo_nuevo.pdf` |
 | Acceso a la salud pública por departamento | `salud_provincia.py` | `salidas/provincias/18/Salud_acceso_departamentos.csv` |
+| Distancia a la escuela primaria y secundaria, cada departamento | `accesibilidad_escolar.py` (con `MUNICIPIO`) y `escuelas_provincia.py` | `salidas/<departamento>/accesibilidad_escolar_*.csv`, `salidas/provincias/18/Escuelas_*.csv` |
 
 El microdato 2010 es completo en las localidades de menos de 50.000 habitantes. En Corrientes solo Capital y Goya son muestra, y para esas dos el censo completo por radio sale del REDATAM (`colab/corrientes_1_redatam2010_colab.py`).
 
 **Salud pública.** Los establecimientos públicos del REFES se ubican en su localidad, porque el registro no trae coordenadas: la distancia mide bien el acceso desde el campo y los pueblos, pero no distingue barrios dentro de una ciudad (para eso está el análisis exacto de Goya). En la provincia, el 8,2% de la población vive a más de 10 km en línea recta de un hospital público y el 4,3%, a más de 20 km. Los departamentos más alejados son General Paz (23% a más de 20 km), Berón de Astrada (20%) y Esquina (17%).
 
-**Pendiente:** la red vial de Concepción, General Alvear, Mburucuyá, Mercedes y Sauce (para su atlas 2022), las escuelas con coordenadas de toda la provincia (`colab/corrientes_4_escuelas_georef_colab.py`) y 21 tablas del REDATAM 2010 completo.
+**Escuelas.** 1.966 escuelas con coordenadas (Georef) y su nivel según el padrón oficial 2026; la distancia se mide por calles y caminos de toda la provincia (la escuela más cercana puede estar en otro departamento) desde cada construcción. Cuando Georef ubica una escuela fuera del área de la localidad que dice el padrón, se la mueve al centro de esa localidad (83 casos; por ejemplo, el colegio de Paso de la Patria figuraba en San Cosme). En la provincia, el 7,2% de los chicos de 13 a 17 vive a más de 5 km de una secundaria; en General Paz, San Miguel y Empedrado, más del 20%. La inasistencia sube con la distancia: 8% de los que viven a menos de 1 km de una secundaria no va a la escuela, contra 19% entre 5 y 10 km y 26% a más de 10 km.
+
+**Pendiente:** 7 tablas del REDATAM 2010 completo (hogar y educación).
 
 **Resultados provinciales**
 

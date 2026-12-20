@@ -92,6 +92,18 @@ with PdfPages(os.path.join(A, f"Atlas_{NOMPROV}_por_departamento.pdf")) as pdf:
             fig.text(0.01, 0.01, "2010: donde vivia hace 5 anos (cuestionario ampliado). 2022: donde vivia hace 5 anos (solo provincia de origen).",
                      fontsize=6.5, color="#444")
             pdf.savefig(fig); plt.close(fig)
+    ES = os.path.join(S, "Escuelas_acceso_departamentos.csv")
+    if os.path.exists(ES):
+        ES = pd.read_csv(ES, index_col=0)
+        for ind in ["% 13-17 a mas de 5 km de una secundaria", "% 13-17 a mas de 10 km de una secundaria",
+                    "% 6-12 a mas de 2 km de una primaria", "% 13-17 que no asiste"]:
+            v = ES[ind]
+            fig, ax = plt.subplots(figsize=(11.7, 8.3))
+            panel(ax, v, "Purples", 0, np.nanmax(v.drop("Provincia", errors="ignore")), f"Escuelas (provincia: {fmt(v.get('Provincia'))})")
+            fig.suptitle(f"{NOMPROV} por departamento: {ind}", fontsize=13, fontweight="bold")
+            fig.text(0.01, 0.01, "Escuelas: Georef y padron oficial 2026 (educacion comun). Distancia por calles y caminos (OpenStreetMap) "
+                     "desde cada construccion (Overture). Chicos: censo 2022.", fontsize=6.5, color="#444")
+            pdf.savefig(fig); plt.close(fig)
     SA = os.path.join(S, "Salud_acceso_departamentos.csv")
     if os.path.exists(SA):
         SA = pd.read_csv(SA, index_col=0)
@@ -109,6 +121,9 @@ with pd.ExcelWriter(os.path.join(A, f"Indicadores_{NOMPROV}_por_departamento.xls
     W[2010].T.to_excel(x, sheet_name="Wisconsin 2010"); W[2022].T.to_excel(x, sheet_name="Wisconsin 2022")
     (W[2022] - W[2010]).T.round(2).to_excel(x, sheet_name="Cambio 2010-2022")
     SO.to_excel(x, sheet_name="Social 2022")
+    if os.path.exists(os.path.join(S, "Escuelas_acceso_departamentos.csv")):
+        pd.read_csv(os.path.join(S, "Escuelas_acceso_departamentos.csv"), index_col=0).to_excel(x, sheet_name="Escuelas")
+        pd.read_csv(os.path.join(S, "Escuelas_distancia_asistencia_provincia.csv")).to_excel(x, sheet_name="Escuelas por distancia", index=False)
     if os.path.exists(os.path.join(S, "Salud_acceso_departamentos.csv")):
         pd.read_csv(os.path.join(S, "Salud_acceso_departamentos.csv"), index_col=0).to_excel(x, sheet_name="Salud publica")
     if os.path.exists(os.path.join(S, "Migracion_departamentos_2010_2022.csv")):

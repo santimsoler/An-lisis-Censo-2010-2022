@@ -1,1 +1,1 @@
-{"elements": []}
+{"elements": [{"type": "node", "lat": -28.03981, "lon": -57.69089, "tags": {"name": "El Caim\u00e1n", "place": "village", "population": "586"}}, {"type": "node", "lat": -27.77805, "lon": -57.27625, "tags": {"name": "Loreto", "place": "town", "population": "2575"}}, {"type": "node", "lat": -28.00095, "lon": -57.58597, "tags": {"name": "San Miguel", "place": "town", "population": "5509"}}]}

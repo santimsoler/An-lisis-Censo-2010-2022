@@ -14,15 +14,21 @@ import geopandas as gpd
 import networkx as nx
 from shapely.geometry import Point
 from scipy.spatial import cKDTree
-from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
+from config import M, SAL, DATA, NAC   # municipio elegido (variable de entorno MUNICIPIO)
 
 ESC = sys.argv[1] if len(sys.argv) > 1 else f"{DATA}/escuelas"
 PADRON = sys.argv[2] if len(sys.argv) > 2 else None
 OUT = SAL
-SHP22 = f"{DATA}/cartografia/radios2022/radios2022_goya.shp"
+SHP22 = os.environ.get("SHP22", f"{DATA}/cartografia/radios2022/radios2022_goya.shp")
+# para los demas departamentos de la provincia (escuelas_provincia.py pasa estas rutas)
+RED = os.environ.get("RED", f"{ESC}/osm_red_vial.json")
+GEOREF = os.environ.get("GEOREF", f"{ESC}/georef_establecimientos_goya.json")
+OSMESC = os.environ.get("OSMESC", f"{ESC}/osm_escuelas.json")
+PERSONAS = os.environ.get("PERSONAS", f"{OUT}/personas_goya2022_edu.parquet")
+SLUG = M["nombre"].lower().replace(" ", "_")
 
 # ---------------------------------------------------------------- red vial
-el = json.load(open(f"{ESC}/osm_red_vial.json"))["elements"]
+el = json.load(open(RED))["elements"]
 VEL = {"motorway": 80, "trunk": 70, "primary": 60, "secondary": 50, "tertiary": 40}   # solo para referencia
 G = nx.Graph()
 coords = {}
@@ -49,7 +55,7 @@ arbol = cKDTree(XY)
 print("red:", G.number_of_nodes(), "nodos,", G.number_of_edges(), "tramos, km:", round(sum(d["w"] for *_, d in G.edges(data=True)) / 1000))
 
 # ---------------------------------------------------------------- escuelas y nivel
-E = pd.DataFrame(json.load(open(f"{ESC}/georef_establecimientos_goya.json"))["establecimientos_educativos"])
+E = pd.DataFrame(json.load(open(GEOREF))["establecimientos_educativos"])
 E["lat"], E["lon"] = E.centroide.str["lat"], E.centroide.str["lon"]
 E["cueanexo"] = E.id.astype(str)
 E["cue"] = E.cueanexo.str[:7]
@@ -71,18 +77,21 @@ def nivel_por_nombre(n):
 if PADRON and os.path.exists(PADRON):
     # padron oficial: columnas de oferta de educacion COMUN (Primario, Secundario, Secundario - INET)
     P = pd.read_csv(PADRON, dtype=str)
-    P = P[P["Código de departamento"].astype(str).str.strip() == str(M["dpto"])].copy()
+    # con escuelas de toda la provincia (escuelas_provincia) se usa el padron de la provincia: la escuela mas cercana
+    # puede estar en otro departamento
+    P = P[P["Código de departamento"].astype(str).str.strip().str[:2] == str(M["dpto"])[:2]].copy() if os.environ.get("TODA_PROVINCIA") \
+        else P[P["Código de departamento"].astype(str).str.strip() == str(M["dpto"])].copy()
     P["cueanexo"] = P.Cueanexo.str.replace(r"\D", "", regex=True).str.zfill(9)
     si = lambda c: P[c].fillna("").str.strip().eq("1") if c in P else False
     P["p_prim"] = si("Primario")
     P["p_sec"] = si("Secundario") | si("Secundario - INET")
     P["p_adult"] = si("Adultos")
-    E = E.merge(P[["cueanexo", "p_prim", "p_sec", "p_adult", "Sector", "Ámbito", "Localidad"]], on="cueanexo", how="left")
+    E = E.merge(P[["cueanexo", "p_prim", "p_sec", "p_adult", "Sector", "Ámbito", "Localidad", "Código de departamento"]], on="cueanexo", how="left")
     sin = E.p_prim.isna()
     print("escuelas con coordenadas sin dato en el padron:", int(sin.sum()), "| en el padron sin coordenadas:",
           int((~P.cueanexo.isin(E.cueanexo)).sum()), list(P.loc[~P.cueanexo.isin(E.cueanexo), "Nombre"])[:10])
     # escuelas del padron sin coordenadas en Georef: se ubican con OpenStreetMap por numero o nombre
-    osm = [(e["tags"].get("name", "").upper(), e.get("center", e)) for e in json.load(open(f"{ESC}/osm_escuelas.json"))["elements"]]
+    osm = [(e["tags"].get("name", "").upper(), e.get("center", e)) for e in json.load(open(OSMESC))["elements"]] if os.path.exists(OSMESC) else []
     nuevas = []
     for _, f in P[~P.cueanexo.isin(E.cueanexo)].iterrows():
         nom = f.Nombre.upper()
@@ -99,6 +108,29 @@ if PADRON and os.path.exists(PADRON):
                            "p_prim": f.p_prim, "p_sec": f.p_sec, "p_adult": f.p_adult, "Sector": f.Sector, "Ámbito": f["Ámbito"], "Localidad": f.Localidad})
     print("ubicadas con OSM:", [x["nombre"] for x in nuevas])
     E = pd.concat([E, pd.DataFrame(nuevas)], ignore_index=True)
+    if os.environ.get("TODA_PROVINCIA"):
+        # Georef a veces ubica la escuela en otra localidad (ej.: el colegio de Paso de la Patria aparece en San Cosme).
+        # Si queda a mas de 4 km del centro de la localidad que dice el padron (censo 2022, mismo departamento y mismo
+        # nombre; los codigos de localidad del padron no son los del censo), se la mueve ahi.
+        import unicodedata
+        llano = lambda t: unicodedata.normalize("NFKD", str(t)).encode("ascii", "ignore").decode().upper().strip()
+        # Si la escuela cae a mas de 1 km del area de los radios de su localidad, se la mueve al centro de la localidad.
+        LG = gpd.read_file(f"data/provincias/{str(M['dpto'])[:2]}/localidades_2022.gpkg").to_crs(22185)
+        LOC = {(int(r.dpto), llano(r.localidad)): (r.lon, r.lat, r.geometry.buffer(1000)) for r in LG.itertuples()}
+        movidas = []
+        for i, f in E.iterrows():
+            try:
+                dp = int(str(f.get("Código de departamento")).strip())
+            except ValueError:
+                continue
+            q = LOC.get((dp, llano(f.get("Localidad", ""))))
+            if q is None or pd.isna(f.lat):
+                continue
+            pt = gpd.GeoSeries(gpd.points_from_xy([f.lon], [f.lat]), crs=4326).to_crs(22185).iloc[0]
+            if not q[2].contains(pt):
+                movidas.append((f.nombre, f.Localidad, round(q[2].distance(pt) / 1000 + 1, 1)))
+                E.loc[i, ["lon", "lat"]] = (q[0], q[1])
+        print("escuelas movidas a su localidad (Georef las ubicaba lejos):", len(movidas), movidas[:8])
     E["niveles"] = [({"primario"} if a else set()) | ({"secundario"} if b else set()) if isinstance(a, (bool, np.bool_)) else nivel_por_nombre(n)
                     for a, b, n in zip(E.p_prim, E.p_sec, E.nombre)]
     FUENTE = "padron oficial 2026"
@@ -123,7 +155,7 @@ R = gpd.read_file(SHP22)
 R = R[R.LINK.astype(str).str.startswith(str(M["dpto"]))].to_crs(22185)
 R["radio"] = pd.to_numeric(R.LINK)
 R = R.dissolve("radio", aggfunc="first").reset_index()[["radio", "TIPO", "geometry"]]
-Pp = pd.read_parquet(f"{OUT}/personas_goya2022_edu.parquet")
+Pp = pd.read_parquet(PERSONAS); Pp = Pp[Pp.radio // 10000 == M["dpto"]]
 dem = pd.DataFrame({
     "p6_12": Pp[Pp.edad.between(6, 12)].groupby("radio").size(),
     "noasis6_12": Pp[Pp.edad.between(6, 12) & (Pp.conasi != 1)].groupby("radio").size(),
@@ -131,7 +163,7 @@ dem = pd.DataFrame({
     "noasis13_17": Pp[Pp.edad.between(13, 17) & (Pp.conasi != 1)].groupby("radio").size(),
 }).fillna(0)
 R = R.merge(dem, left_on="radio", right_index=True, how="left").fillna({c: 0 for c in dem.columns})
-nb = pd.read_csv(f"{OUT}/radios2022.csv")
+nb = pd.read_csv(f"{NAC}/radios2022.csv")
 nb = nb[nb.radio // 10000 == M["dpto"]][["radio", "hogares", "h_of_nbi_tot"]]
 R = R.merge(nb, on="radio", how="left")
 R["pct_nbi"] = 100 * R.h_of_nbi_tot / R.hogares.replace(0, np.nan)
@@ -197,7 +229,7 @@ for niv, pob, no in [("primario", "p6_12", "noasis6_12"), ("secundario", "p13_17
     t.insert(0, "nivel", niv)
     filas.append(t.reset_index())
 res = pd.concat(filas).round(1)
-print("\nDistancia por calles/caminos a la escuela mas cercana (chicos del dpto Goya, censo 2022) -", METODO)
+print(f"\nDistancia por calles/caminos a la escuela mas cercana (chicos del dpto {M['nombre']}, censo 2022) -", METODO)
 print(res.to_string(index=False))
 for zona, m in [("urbano", R.urbano), ("rural/mixto", ~R.urbano)]:
     print(f"{zona}: km promedio ponderado a primaria {np.average(R.km_prim[m], weights=R.p6_12[m] + 1e-9):.2f}, "
@@ -208,7 +240,7 @@ print("correlacion (radios) distancia a secundaria vs % 13-17 que no asiste:",
 R.drop(columns="geometry").to_csv(f"{OUT}/accesibilidad_escolar_radios2022.csv", index=False)
 res.to_csv(f"{OUT}/accesibilidad_escolar_resumen.csv", index=False)
 Eg.drop(columns=["geometry", "centroide", "departamento", "provincia"], errors="ignore").assign(
-    niveles=lambda d: d.niveles.map(lambda s: ", ".join(sorted(s)))).to_csv(f"{OUT}/escuelas_goya.csv", index=False)
+    niveles=lambda d: d.niveles.map(lambda s: ", ".join(sorted(s)))).to_csv(f"{OUT}/escuelas_{SLUG}.csv", index=False)
 R.to_file(f"{OUT}/accesibilidad_escolar.gpkg", driver="GPKG")
 if B is not None:
     B[["radio", "m2", "acceso", "d_primario", "d_secundario", "geometry"]].to_file(f"{OUT}/accesibilidad_escolar.gpkg", layer="casas", driver="GPKG")
