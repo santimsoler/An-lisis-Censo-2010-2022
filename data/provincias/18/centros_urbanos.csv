@@ -1,0 +1,81 @@
+dpto,codloc,localidad,lugar,metodo,lon,lat,dist_al_casco_m
+18007,18007010,Bella Vista,Plaza Pedro Ferré,plaza junto a la municipalidad,-59.045275,-28.507679,765
+18014,18014010,San Antonio de Itatí,Municipalidad,municipalidad,-57.528025,-27.551709,408
+18014,18014020,Yahapé,centro del casco,centro del casco (sin plaza en OSM),-57.647465,-27.434801,0
+18021,18021020,Corrientes,peatonal Junin,correccion manual,-58.834807,-27.467784,2017
+18021,18021040,Riachuelo,centro del casco,centro del casco (sin plaza en OSM),-58.75159,-27.58426,0
+18021,18021050,San Cayetano,centro del casco,centro del casco (sin plaza en OSM),-58.694998,-27.570221,0
+18021,18021015,Barrio Santa Lucía,centro del casco,centro del casco (sin plaza en OSM),-58.694737,-27.504501,0
+18028,18028020,Santa Rosa,Municipalidad,municipalidad,-58.122575,-28.267743,1016
+18028,18028010,Concepción del Yaguareté Corá,centro del casco,centro del casco (sin plaza en OSM),-57.892357,-28.392768,0
+18028,18028030,Tabay,centro del casco,centro del casco (sin plaza en OSM),-58.269747,-28.320383,0
+18028,18028040,Tatacuá,centro del casco,centro del casco (sin plaza en OSM),-58.323921,-28.375471,0
+18035,18035020,Curuzú Cuatiá,Plaza General Manuel Belgrano,plaza junto a la municipalidad,-58.049828,-29.791494,887
+18035,18035030,Perugorría,centro del casco,centro del casco (sin plaza en OSM),-58.607766,-29.34089,0
+18035,18035010,Cazadores Correntinos,centro del casco,centro del casco (sin plaza en OSM),-58.300026,-29.983393,0
+18042,18042020,Empedrado,Plaza 25 de Mayo,plaza junto a la municipalidad,-58.808917,-27.954313,331
+18042,18042010,El Sombrero,centro del casco,centro del casco (sin plaza en OSM),-58.76724,-27.70402,0
+18049,18049010,Esquina,Plaza 25 de Mayo,plaza junto a la municipalidad,-59.534125,-30.017122,626
+18049,18049020,Pueblo Libertador,centro del casco,centro del casco (sin plaza en OSM),-59.380215,-30.22041,0
+18056,18056010,Alvear,Municipalidad,municipalidad,-56.552574,-29.097973,480
+18056,18056020,Estación Torrent,centro del casco,centro del casco (sin plaza en OSM),-56.420032,-28.79563,0
+18063,18063030,Nuestra Señora del Rosario de Caá Catí,Plaza 25 de Mayo,plaza junto a la municipalidad,-57.622044,-27.75212,572
+18063,18063010,Itá Ibaté,centro del casco,centro del casco (sin plaza en OSM),-57.335127,-27.425728,0
+18063,18063040,Palmar Grande,centro del casco,centro del casco (sin plaza en OSM),-57.902436,-27.940377,0
+18063,18063020,Lomas de Vallejos,centro del casco,centro del casco (sin plaza en OSM),-57.895498,-27.655841,0
+18070,18070020,Goya,plaza Plaza Mitre,correccion manual,-59.265221,-29.143998,853
+18070,18070010,Carolina,centro del casco,centro del casco (sin plaza en OSM),-59.183168,-29.147717,0
+18070,18070030,San Isidro,centro del casco,centro del casco (sin plaza en OSM),-59.314703,-29.499074,0
+18077,18077010,Itatí,Municipalidad,municipalidad,-58.241536,-27.269796,164
+18077,18077020,Ramada Paso,centro del casco,centro del casco (sin plaza en OSM),-58.294466,-27.387591,0
+18084,18084020,Ituzaingó,Plaza Centenario,plaza junto a la municipalidad,-56.689334,-27.589812,331
+18084,18084010,Colonia Liebig,centro del casco,centro del casco (sin plaza en OSM),-55.826516,-27.916244,0
+18084,18084040,San Carlos,centro del casco,centro del casco (sin plaza en OSM),-55.895514,-27.746283,0
+18084,18084050,Villa Olivari,centro del casco,centro del casco (sin plaza en OSM),-56.960187,-27.652743,0
+18084,18084030,San Antonio de Apipé Grande,centro del casco,centro del casco (sin plaza en OSM),-56.82195,-27.529989,0
+18084,18084025,Puerto Valle,centro del casco,centro del casco (sin plaza en OSM),-56.418154,-27.61178,0
+18084,18084023,Puerto San Gará,centro del casco,centro del casco (sin plaza en OSM),-56.806467,-27.617602,0
+18091,18091040,Santa Lucía,Municipalidad,municipalidad,-59.101494,-28.990188,623
+18091,18091030,Lavalle,centro del casco,centro del casco (sin plaza en OSM),-59.185331,-29.02839,0
+18091,18091020,Gobernador Martínez,centro del casco,centro del casco (sin plaza en OSM),-58.936492,-28.911877,0
+18091,18091060,Yatay Ti Calle,centro del casco,centro del casco (sin plaza en OSM),-58.919608,-29.050227,0
+18091,18091050,Villa Córdoba,centro del casco,centro del casco (sin plaza en OSM),-59.077436,-28.993525,0
+18091,18091010,Cruz de los Milagros,centro del casco,centro del casco (sin plaza en OSM),-59.005615,-28.835938,0
+18098,18098010,Mburucuyá,Plaza 25 de Mayo,plaza junto a la municipalidad,-58.230325,-28.046844,377
+18105,18105030,Mercedes,Plaza 25 de Mayo,plaza junto a la municipalidad,-58.07355,-29.184675,771
+18105,18105020,Mariano Indalecio Loza (Estación Justino Solari),Municipalidad,municipalidad,-58.194869,-29.374915,666
+18105,18105010,Felipe Yofre,centro del casco,centro del casco (sin plaza en OSM),-58.341296,-29.104051,0
+18112,18112050,Monte Caseros,Plaza Colón,plaza junto a la municipalidad,-57.62949,-30.249447,1322
+18112,18112040,Mocoretá,centro del casco,centro del casco (sin plaza en OSM),-57.972469,-30.620705,0
+18112,18112030,Juan Pujol,centro del casco,centro del casco (sin plaza en OSM),-57.838818,-30.41486,0
+18112,18112010,Colonia Libertad,centro del casco,centro del casco (sin plaza en OSM),-57.820799,-30.042587,0
+18112,18112070,Parada Labougle,centro del casco,centro del casco (sin plaza en OSM),-57.731312,-30.316442,0
+18112,18112020,Estación Libertad,centro del casco,centro del casco (sin plaza en OSM),-57.866831,-29.990616,0
+18112,18112060,Parada Acuña,centro del casco,centro del casco (sin plaza en OSM),-57.991485,-29.941733,0
+18119,18119030,Paso de los Libres,Plaza Independencia,plaza junto a la municipalidad,-57.085488,-29.71371,1443
+18119,18119010,Bonpland,centro del casco,centro del casco (sin plaza en OSM),-57.431388,-29.823971,0
+18119,18119040,Tapebicuá,centro del casco,centro del casco (sin plaza en OSM),-56.973664,-29.545868,0
+18119,18119020,Parada Pucheta,centro del casco,centro del casco (sin plaza en OSM),-57.608633,-29.958654,0
+18126,18126010,Saladas,Municipalidad,municipalidad,-58.622939,-28.254417,140
+18126,18126020,San Lorenzo,centro del casco,centro del casco (sin plaza en OSM),-58.767272,-28.13248,0
+18133,18133020,Paso de la Patria,Municipalidad,municipalidad,-58.578395,-27.317126,726
+18133,18133030,San Cosme,Plaza Bartolome Mitre,plaza junto a la municipalidad,-58.512625,-27.370368,468
+18133,18133040,Santa Ana de los Guácaras,Plaza Gral. San Martín,plaza junto a la municipalidad,-58.65477,-27.455324,474
+18140,18140010,San Luis del Palmar,Municipalidad,municipalidad,-58.55592,-27.508502,336
+18147,18147030,La Cruz,Municipalidad,municipalidad,-56.641599,-29.176308,467
+18147,18147040,Yapeyú,centro del casco,centro del casco (sin plaza en OSM),-56.818408,-29.465885,0
+18147,18147010,Colonia Carlos Pellegrini,centro del casco,centro del casco (sin plaza en OSM),-57.171811,-28.534457,0
+18147,18147020,Guaviraví,centro del casco,centro del casco (sin plaza en OSM),-56.815856,-29.31237,0
+18154,18154020,San Miguel,Plaza San Martín,plaza junto a la municipalidad,-57.587331,-27.998344,651
+18154,18154010,Loreto,centro del casco,centro del casco (sin plaza en OSM),-57.297809,-27.829311,0
+18154,18154005,El Caimán,centro del casco,centro del casco (sin plaza en OSM),-57.690509,-28.040829,0
+18161,18161050,San Roque,Plaza Libertad,plaza mas cercana al casco,-58.712003,-28.570873,221
+18161,18161010,Chavarría,centro del casco,centro del casco (sin plaza en OSM),-58.576292,-28.954348,0
+18161,18161030,9 de Julio,centro del casco,centro del casco (sin plaza en OSM),-58.827931,-28.842937,0
+18161,18161040,Pedro Ramón Fernández (Estación Mantilla),centro del casco,centro del casco (sin plaza en OSM),-58.653841,-28.751089,0
+18168,18168030,Gobernador Ingeniero Valentín Virasoro,Plaza Libertad,plaza junto a la municipalidad,-56.022725,-28.05224,400
+18168,18168040,Santo Tomé,centro del casco,centro del casco (sin plaza en OSM),-56.043388,-28.556341,0
+18168,18168010,Garaví,centro del casco,centro del casco (sin plaza en OSM),-55.785352,-28.226043,0
+18168,18168020,Garruchos,centro del casco,centro del casco (sin plaza en OSM),-55.651919,-28.173639,0
+18168,18168005,Coronel Desiderio Sosa,centro del casco,centro del casco (sin plaza en OSM),-56.150942,-28.302319,0
+18175,18175010,Sauce,Plaza San Martín,plaza junto a la municipalidad,-58.78731,-30.085522,411

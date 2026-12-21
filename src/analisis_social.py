@@ -208,28 +208,45 @@ A22 = W_.merge(A22, left_on="r22", right_on="radio")
 A22[cols22] = A22[cols22].mul(A22.w, axis=0)
 A22 = A22.groupby("r10")[cols22].sum().reset_index().rename(columns={"r10": "radio"})
 
-# zonas de la ciudad: radios 2010 urbanos agrupados por cercania (k-medias sobre centroides, pesado por hogares)
+# zonas de la ciudad. Centro: la plaza principal (data/provincias/18/centros_urbanos.csv, de centros_urbanos.py; en Goya
+# Plaza Mitre, en Corrientes la peatonal Junin). "Centro" = radios a menos de R de ese punto (R crece con el tamano de la
+# ciudad, entre 400 m y 1,5 km); el resto se agrupa por cercania (k-medias pesado por hogares) y cada grupo se nombra por
+# su rumbo desde la plaza ("Norte", "Norte lejano", ...).
 urb = A10[(A10.h_en_goya / A10.hogares) >= 0.5].radio
 GU = G10[G10.radio.isin(urb)].copy()
-cen = GU.geometry.centroid
-xy = np.c_[cen.x, cen.y]
+_fc = "data/provincias/18/centros_urbanos.csv"
+_c = None
+if os.path.exists(_fc):
+    _t = pd.read_csv(_fc)
+    _t = _t[_t.codloc == M.get("localidad", -1)] if M.get("localidad") else _t[_t.dpto == M["dpto"]].head(0)
+    if len(_t):
+        _c = gpd.GeoSeries(gpd.points_from_xy(_t.lon, _t.lat), crs=4326).to_crs(22185).iloc[0]
+if _c is None:
+    _c = gpd.GeoSeries(gpd.points_from_xy([M["centro"][0]], [M["centro"][1]]), crs=4326).to_crs(22185).iloc[0]
+c0 = np.array([_c.x, _c.y])
+pts = GU.geometry.representative_point()
+xy = np.c_[pts.x, pts.y]
+R_CENTRO = float(np.clip(250 * np.sqrt(GU.area.sum() / 1e6), 400, 1500))
+en_centro = np.hypot(xy[:, 0] - c0[0], xy[:, 1] - c0[1]) < R_CENTRO
 NZ = min(10, max(2, len(GU) // 3))   # 10 zonas en Goya; menos en ciudades chicas (unos 3 radios por zona)
-km = KMeans(NZ, n_init=20, random_state=1).fit(xy, sample_weight=A10.set_index("radio").loc[GU.radio, "hogares"].to_numpy())
-GU["zona_n"] = km.labels_
-c0 = np.average(xy, axis=0, weights=A10.set_index("radio").loc[GU.radio, "hogares"])
-nombre = {}
-for z, (x, y) in enumerate(km.cluster_centers_):
-    dx, dy = x - c0[0], y - c0[1]
-    if np.hypot(dx, dy) < 900:
-        nombre[z] = "Centro"
-    else:
-        ang = (np.degrees(np.arctan2(dy, dx)) + 360) % 360
-        rumbos = ["Este", "Noreste", "Norte", "Noroeste", "Oeste", "Sudoeste", "Sur", "Sudeste"]
-        nombre[z] = rumbos[int(((ang + 22.5) % 360) // 45)]
+resto = ~en_centro
+GU["zona_n"] = -1
+k_ = max(1, min(NZ - 1, int(resto.sum())))
+if resto.sum():
+    km = KMeans(k_, n_init=20, random_state=1).fit(xy[resto], sample_weight=A10.set_index("radio").loc[GU.radio[resto], "hogares"].to_numpy())
+    GU.loc[resto, "zona_n"] = km.labels_
+    centros_z = km.cluster_centers_
+else:
+    centros_z = np.zeros((0, 2))
+rumbos = ["Este", "Noreste", "Norte", "Noroeste", "Oeste", "Sudoeste", "Sur", "Sudeste"]
+nombre = {-1: "Centro"}
 cuenta = {}
-for z in sorted(nombre, key=lambda z: np.hypot(*(km.cluster_centers_[z] - c0))):
-    n = nombre[z]; cuenta[n] = cuenta.get(n, 0) + 1
-    nombre[z] = n if cuenta[n] == 1 else f"{n} {cuenta[n]}"
+for z in sorted(range(len(centros_z)), key=lambda z: np.hypot(*(centros_z[z] - c0))):
+    dx, dy = centros_z[z] - c0
+    n = rumbos[int((((np.degrees(np.arctan2(dy, dx)) + 360) % 360 + 22.5) % 360) // 45)]
+    cuenta[n] = cuenta.get(n, 0) + 1
+    nombre[z] = n if cuenta[n] == 1 else (f"{n} lejano" if cuenta[n] == 2 else f"{n} {cuenta[n]}")
+print("centro de la ciudad:", _c, "| radio del centro:", round(R_CENTRO), "m | radios en el centro:", int(en_centro.sum()))
 GU["zona"] = GU.zona_n.map(nombre)
 zona_de = GU.set_index("radio").zona
 
