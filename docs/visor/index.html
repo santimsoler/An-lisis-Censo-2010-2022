@@ -24,7 +24,7 @@ select{font:inherit;font-size:13px;padding:4px 6px;border:1px solid #bbb;border-
 <span class="nota">Toca un radio para ver todos sus valores. Colores por quintiles de la provincia.</span></header>
 <div id="map"></div></div>
 <script>
-const IND = [["nbi", "Hogares con NBI (%)", true], ["hac", "Hogares con hacinamiento critico (%)", true], ["cloaca", "Hogares con desague a cloaca (%)", false], ["agua", "Hogares con agua de red (%)", false], ["compu", "Hogares con computadora (%)", false], ["internet", "Hogares sin internet (%)", true], ["sec", "20 a 29 anos con secundario completo (%)", false], ["desoc", "Desocupacion (%)", true], ["inac", "Inactividad 18 a 64 (%)", true], ["sinos", "Sin obra social, prepaga ni plan estatal (%)", true], ["informal", "Asalariados sin descuento jubilatorio (%)", true], ["jub", "65+ que cobra jubilacion o pension (%)", false], ["madres", "Madres de 15 a 19 anos (% de las mujeres)", true], ["men14", "Poblacion de 0 a 14 (%)", null], ["may65", "Poblacion de 65 y mas (%)", null], ["km_sec", "Km por calles a la secundaria mas cercana", true]];
+const IND = [["dens", "Densidad (hab/km2)", null, "Poblacion"], ["men14", "Poblacion de 0 a 14 (%)", null, "Poblacion"], ["may65", "Poblacion de 65 y mas (%)", null, "Poblacion"], ["nbi", "Hogares con NBI (%)", true, "Hogares y vivienda"], ["ipmh", "Hogares con privacion convergente IPMH (%)", true, "Hogares y vivienda"], ["hac", "Hacinamiento critico (%)", true, "Hogares y vivienda"], ["mat", "Materiales de calidad III y IV (%)", true, "Hogares y vivienda"], ["tierra", "Piso de tierra (%)", true, "Hogares y vivienda"], ["papeles", "Propietarios sin documentacion (%)", true, "Hogares y vivienda"], ["agua", "Agua de red (%)", false, "Hogares y vivienda"], ["cloaca", "Desague a cloaca (%)", false, "Hogares y vivienda"], ["compu", "Con computadora (%)", false, "Hogares y vivienda"], ["internet", "Sin internet (%)", true, "Hogares y vivienda"], ["sec", "20 a 29 con secundario completo (%)", false, "Educacion"], ["clima", "Hogares con clima educativo bajo (%)", true, "Educacion"], ["noasis", "13 a 17 que no asiste a la escuela (%)", true, "Educacion"], ["km_prim", "Km por calles a la primaria mas cercana", true, "Educacion"], ["km_sec", "Km por calles a la secundaria mas cercana", true, "Educacion"], ["desoc", "Desocupacion (%)", true, "Trabajo"], ["inac", "Inactividad 18 a 64 (%)", true, "Trabajo"], ["inf_ocup", "Ocupados sin aportes jubilatorios (%)", true, "Trabajo"], ["informal", "Asalariados sin descuento jubilatorio (%)", true, "Trabajo"], ["r_agro", "Ocupados en el agro (%)", null, "Trabajo"], ["r_com", "Ocupados en comercio (%)", null, "Trabajo"], ["r_cons", "Ocupados en construccion (%)", null, "Trabajo"], ["r_dom", "Ocupados en servicio domestico (%)", null, "Trabajo"], ["r_adm", "Ocupados en administracion publica (%)", null, "Trabajo"], ["r_ens", "Ocupados en ensenanza (%)", null, "Trabajo"], ["sinos", "Sin obra social, prepaga ni plan estatal (%)", true, "Salud y proteccion"], ["km_salud", "Km en linea recta al centro de salud publico", true, "Salud y proteccion"], ["jub", "65+ que cobra jubilacion o pension (%)", false, "Salud y proteccion"], ["madres", "Madres de 15 a 19 anos (% de las mujeres)", true, "Salud y proteccion"], ["altura", "Altura sobre el nivel del agua (m, areas urbanas)", false, "Territorio"], ["expuesta", "Construcciones bajas o que estuvieron bajo agua (%)", true, "Territorio"], ["tipologia", "Tipologia social del radio (relativa al departamento)", "cat", "Tipologias"], ["categoria", "NBI alto y lejos de la oferta publica (areas urbanas)", "cat", "Tipologias"]];
 let D = null;
 const PAL_MALO = ["#fff5eb","#fdd0a2","#fd8d3c","#d94801","#7f2704"], PAL_BUENO = ["#7f2704","#d94801","#fd8d3c","#fdd0a2","#fff5eb"],
       PAL_NEUTRO = ["#f2f0f7","#cbc9e2","#9e9ac8","#756bb1","#54278f"];
@@ -56,33 +56,57 @@ fetch("contexto.json").then(r => r.json()).then(C => {
   L.control.layers(base, capasCtx, {collapsed: true}).addTo(map);
 });
 const selI = document.getElementById("ind"), selD = document.getElementById("dep"), selL = document.getElementById("loc");
-IND.forEach(([k, n]) => selI.add(new Option(n, k)));
+const grupos = {}; IND.forEach(([k, n, m, g]) => { if (!grupos[g]) { grupos[g] = document.createElement("optgroup"); grupos[g].label = g; selI.appendChild(grupos[g]); } grupos[g].appendChild(new Option(n, k)); });
+selI.value = "nbi";
+const CATCOL = ["#1a9850", "#91cf60", "#fee08b", "#fc8d59", "#d73027", "#7f0000", "#4575b4", "#999999"];
+const CATORD = {"categoria": ["NBI alto, lejos de salud y de secundaria", "NBI alto, lejos de salud", "NBI alto, lejos de secundaria", "NBI alto, con oferta cerca", "resto"]};
+const CATCOLS = {"categoria": ["#67000d", "#cb181d", "#fb6a4a", "#fcbba1", "#f0f0f0"]};
+let cats = [];
+const esCat = () => IND.find(x => x[0] === selI.value)[2] === "cat";
 let cortes = [], capa = null, ley = null;
-const fmt = v => v == null ? "-" : (Math.round(v * 10) / 10).toLocaleString("es-AR");
+const fmt = v => v == null ? "-" : typeof v === "string" ? v : (Math.round(v * 10) / 10).toLocaleString("es-AR");
 function quintiles(k) {
   const v = D.features.map(f => f.properties[k]).filter(x => x != null).sort((a, b) => a - b);
-  return [0.2, 0.4, 0.6, 0.8].map(q => v[Math.floor(q * (v.length - 1))]);
+  const c = [0.2, 0.4, 0.6, 0.8].map(q => v[Math.floor(q * (v.length - 1))]);
+  // sin cortes repetidos ni por debajo del minimo (por ejemplo, muchos radios en 0%)
+  return [...new Set(c)].filter(x => x > v[0]);
 }
 function pal() { const m = IND.find(x => x[0] === selI.value)[2]; return m === true ? PAL_MALO : m === false ? PAL_BUENO : PAL_NEUTRO; }
-function color(v) { if (v == null) return "#ffffff"; let i = 0; while (i < 4 && v > cortes[i]) i++; return pal()[i]; }
+function color(v) {
+  if (v == null) return "#ffffff";
+  if (esCat()) { const i = cats.indexOf(v); return (CATCOLS[selI.value] || CATCOL)[i] || "#cccccc"; }
+  const p = pal(), n = cortes.length; let i = 0; while (i < n && v > cortes[i]) i++;
+  return p[Math.round(i * (p.length - 1) / Math.max(n, 1))];
+}
 function ficha(p) {
   let h = `<div class="ficha"><b>Radio ${p.radio}</b><br>${p.loc} - Municipio ${p.mun || "-"} - Dpto. ${p.dep}<table>`;
   h += `<tr><td>Poblacion</td><td>${fmt(p.pob)}</td></tr><tr><td>Hogares</td><td>${fmt(p.hog)}</td></tr>`;
-  IND.forEach(([k, n]) => h += `<tr><td>${n}</td><td>${fmt(p[k])}</td></tr>`);
+  let g0 = "";
+  IND.forEach(([k, n, m, g]) => { if (m === "cat") return; if (g !== g0) { h += `<tr><td colspan=2 style="padding-top:6px"><b>${g}</b></td></tr>`; g0 = g; }
+    h += `<tr><td>${n}</td><td>${fmt(p[k])}</td></tr>`; });
+  if (p.tipologia) h += `<tr><td colspan=2 style="padding-top:6px"><b>Tipologia:</b> ${p.tipologia}</td></tr>`;
   if (p.categoria && p.categoria !== "resto") h += `<tr><td colspan=2><i>${p.categoria}</i></td></tr>`;
   return h + "</table></div>";
 }
 function dibujar() {
-  const k = selI.value; cortes = quintiles(k);
+  const k = selI.value;
+  if (esCat()) { const vs = [...new Set(D.features.map(f => f.properties[k]).filter(x => x != null))];
+    cats = CATORD[k] ? CATORD[k].filter(c => vs.includes(c)) : vs.sort(); }
+  else cortes = quintiles(k);
   if (capa) map.removeLayer(capa);
   const filtro = f => (!selD.value || f.properties.dep === selD.value) && (!selL.value || f.properties.loc === selL.value);
   capa = L.geoJSON(D, {filter: filtro, style: f => ({fillColor: color(f.properties[k]), fillOpacity: .62, color: "#555", weight: .35}),
     onEachFeature: (f, l) => l.bindPopup(ficha(f.properties), {maxWidth: 320, maxHeight: 320})}).addTo(map);
   if (ley) map.removeControl(ley);
   ley = L.control({position: "bottomright"});
-  ley.onAdd = () => { const d = L.DomUtil.create("div", "leyenda"); const p = pal(), c = cortes;
-    const r = ["hasta " + fmt(c[0]), fmt(c[0]) + " a " + fmt(c[1]), fmt(c[1]) + " a " + fmt(c[2]), fmt(c[2]) + " a " + fmt(c[3]), "mas de " + fmt(c[3])];
-    d.innerHTML = "<b>" + IND.find(x => x[0] === k)[1] + "</b><br>" + r.map((t, i) => `<i style="background:${p[i]}"></i>${t}`).join("<br>"); return d; };
+  ley.onAdd = () => { const d = L.DomUtil.create("div", "leyenda"); const tit = "<b>" + IND.find(x => x[0] === k)[1] + "</b><br>";
+    if (esCat()) { d.innerHTML = tit + cats.map(c => `<i style="background:${color(c)}"></i>${c}`).join("<br>"); return d; }
+    const p = pal(), c = cortes, n = c.length, vmin = Math.min(...D.features.map(f => f.properties[k]).filter(x => x != null));
+    const r = [];
+    for (let i = 0; i <= n; i++) r.push([i === 0 ? fmt(vmin) + " a " + fmt(c[0]) : i === n ? "mas de " + fmt(c[n - 1]) : fmt(c[i - 1]) + " a " + fmt(c[i]),
+                                         p[Math.round(i * (p.length - 1) / Math.max(n, 1))]]);
+    if (!n) r.splice(0, r.length, [fmt(vmin), p[0]]);
+    d.innerHTML = tit + r.map(([t, col]) => `<i style="background:${col}"></i>${t}`).join("<br>"); return d; };
   ley.addTo(map);
 }
 function encuadrar() { if (capa && capa.getLayers().length) map.fitBounds(capa.getBounds(), {padding: [10, 10]}); }

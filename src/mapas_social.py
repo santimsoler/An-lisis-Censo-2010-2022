@@ -57,12 +57,14 @@ def pagina(pdf, D, col, tit, sub, cmap, escala, cortes=None, unidad="%", categor
     else:
         v = D[col]
         cortes = cortes or cortes_q(v)
+        vmin = float(np.nanmin(v)) if v.notna().any() else 0.0
+        cortes = sorted(set(c for c in cortes if c > vmin)) or [vmin + 1e-9]   # sin cortes por debajo del minimo (ej. 0%)
         k = np.searchsorted(cortes, v.fillna(-1e18).to_numpy(), side="right")
         n = len(cortes) + 1
         cm = plt.get_cmap(cmap)
         cols = [cm(0.1 + 0.85 * i / (n - 1)) for i in range(n)]
         fc = [cols[i] if np.isfinite(x) else (0.85, 0.85, 0.85, 1) for i, x in zip(k, v)]
-        et = [f"menos de {fmt(cortes[0])}"] + [f"{fmt(a)} a {fmt(b)}" for a, b in zip(cortes[:-1], cortes[1:])] + [f"{fmt(cortes[-1])} o mas"]
+        et = [f"{fmt(max(vmin, 0) if vmin >= 0 else vmin)} a {fmt(cortes[0])}"] + [f"{fmt(a)} a {fmt(b)}" for a, b in zip(cortes[:-1], cortes[1:])] + [f"{fmt(cortes[-1])} o mas"]
         hand = [Patch(facecolor=c_, edgecolor="#555", label=e) for c_, e in zip(cols, et)]
     D.plot(ax=ax, color=fc, edgecolor="white" if escala == "ciudad" else "#888", linewidth=0.4, zorder=1)
     ax.set_xlim(caja[0], caja[2]); ax.set_ylim(caja[1], caja[3]); ax.set_aspect("equal"); ax.axis("off")
