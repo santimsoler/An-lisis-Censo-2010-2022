@@ -52,6 +52,77 @@ for f in gj["features"]:
     f["geometry"]["coordinates"] = red(f["geometry"]["coordinates"])
     f["properties"] = {k: (None if isinstance(v, float) and np.isnan(v) else v) for k, v in f["properties"].items()}
 
+
+# ---------------------------------------------------------------- capas de contexto (para que se vea sin mapa base)
+import glob
+from shapely.geometry import LineString, Polygon, mapping
+from shapely.ops import unary_union
+
+
+def _lin(el):
+    g = el.get("geometry")
+    return LineString([(c["lon"], c["lat"]) for c in g]) if g and len(g) >= 2 else None
+
+
+def _carga(f):
+    return json.load(open(f))["elements"] if os.path.exists(f) else []
+
+
+def _gj(geoms, props, tol, dec=4):
+    feats = []
+    for g, p in zip(geoms, props):
+        g = g.simplify(tol, preserve_topology=False)
+        if g.is_empty:
+            continue
+        m = mapping(g)
+        def red2(c):
+            return [red2(x) for x in c] if isinstance(c[0], (list, tuple)) else [round(c[0], dec), round(c[1], dec)]
+        m = {"type": m["type"], "coordinates": red2(m["coordinates"])}
+        feats.append({"type": "Feature", "geometry": m, "properties": p})
+    return feats
+
+
+CTX = {}
+rios, lagos = [], []
+for e in _carga("data/provincia_corrientes/osm/osm_agua_dpto.json"):
+    t = e.get("tags", {}); ln = _lin(e)
+    if ln is None:
+        continue
+    if t.get("waterway") in ("river",) :
+        rios.append((ln, {"n": t.get("name", "")}))
+    elif ln.is_closed and len(ln.coords) >= 4 and Polygon(ln.coords).area > 2e-4:
+        lagos.append((Polygon(ln.coords), {"n": t.get("name", "")}))
+CTX["rios"] = _gj([g for g, _ in rios], [p for _, p in rios], 0.0008)
+CTX["lagos"] = _gj([g for g, _ in lagos], [p for _, p in lagos], 0.0008)
+rut = [(_lin(e), e.get("tags", {})) for e in _carga("data/provincia_corrientes/osm/osm_rutas_dpto.json")]
+rut = [(g, {"r": t.get("ref", "").split(";")[0], "t": 1 if t.get("highway") in ("trunk", "primary") else 2})
+       for g, t in rut if g is not None and t.get("highway") in ("trunk", "primary", "secondary")]
+CTX["rutas"] = _gj([g for g, _ in rut], [p for _, p in rut], 0.0005)
+cal = []
+for f in glob.glob("data/*/osm/osm_calles_ciudad.json"):
+    for e in _carga(f):
+        t = e.get("tags", {}); g = _lin(e)
+        if g is None:
+            continue
+        pr = t.get("highway") in ("primary", "secondary", "tertiary", "trunk")
+        cal.append((g, {"p": 1 if pr else 0, "n": t.get("name", "") if pr else ""}))
+CTX["calles"] = _gj([g for g, _ in cal], [p for _, p in cal], 0.00004, 5)
+# localidades: centro de los radios de cada area urbana del censo 2022
+lug = []
+Gl = gpd.read_file("data/provincias/18/cartografia/radios2022_ctes.shp")
+Gl["radio"] = pd.to_numeric(Gl.LINK, errors="coerce")
+loc_r = may("codloc")
+for _, a in AU[AU.pob >= 1000].iterrows():
+    g = Gl[Gl.radio.isin(loc_r[loc_r == a.codloc].index)]
+    if g.empty:
+        continue
+    g = g.to_crs(22185); g = g[g.area < 3e6] if (g.area < 3e6).any() else g
+    c = gpd.GeoSeries([g.union_all().centroid], crs=22185).to_crs(4326).iloc[0]
+    lug.append({"n": a.localidad, "p": int(a.pob), "x": round(c.x, 4), "y": round(c.y, 4)})
+CTX["lugares"] = lug
+open("docs/visor/contexto.json", "w", encoding="utf-8").write(json.dumps(CTX, separators=(",", ":"), ensure_ascii=False))
+print("contexto:", {k: len(v) for k, v in CTX.items()}, round(os.path.getsize("docs/visor/contexto.json") / 1e6, 1), "MB")
+
 IND = [  # clave, nombre, mayor es peor
     ("nbi", "Hogares con NBI (%)", True), ("hac", "Hogares con hacinamiento critico (%)", True),
     ("cloaca", "Hogares con desague a cloaca (%)", False), ("agua", "Hogares con agua de red (%)", False),
@@ -79,6 +150,8 @@ select{font:inherit;font-size:13px;padding:4px 6px;border:1px solid #bbb;border-
 .ficha{font-size:12.5px;line-height:1.45;min-width:220px}.ficha b{font-size:13.5px}.ficha td{padding:1px 6px 1px 0}
 .ficha td:last-child{text-align:right;font-variant-numeric:tabular-nums}
 .nota{font-size:11px;color:#666}
+.lug{background:none;border:0;box-shadow:none;font-weight:600;color:#222;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff}.lug::before{display:none}
+.leaflet-control-layers-toggle{background-image:none!important;width:auto!important;height:auto!important;padding:7px 11px;font-size:13px;color:#222;text-decoration:none}.leaflet-control-layers-toggle::after{content:"Capas y mapa base"}
 </style></head><body><div id="app">
 <header><h1>Corrientes - radios censales 2022</h1>
 <select id="ind"></select><select id="dep"><option value="">Toda la provincia</option></select>
@@ -91,8 +164,32 @@ let D = null;
 const PAL_MALO = ["#fff5eb","#fdd0a2","#fd8d3c","#d94801","#7f2704"], PAL_BUENO = ["#7f2704","#d94801","#fd8d3c","#fdd0a2","#fff5eb"],
       PAL_NEUTRO = ["#f2f0f7","#cbc9e2","#9e9ac8","#756bb1","#54278f"];
 const map = L.map("map", {preferCanvas: true}).setView([-28.8, -58.0], 7);
-L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
-  {attribution: "&copy; OpenStreetMap, &copy; CARTO", maxZoom: 18}).addTo(map);
+map.createPane("ctx"); map.getPane("ctx").style.zIndex = 450; map.getPane("ctx").style.pointerEvents = "none";
+map.createPane("nom"); map.getPane("nom").style.zIndex = 460; map.getPane("nom").style.pointerEvents = "none";
+const base = {
+  "Calles (OpenStreetMap)": L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {attribution: "&copy; OpenStreetMap", maxZoom: 19}),
+  "Claro (CARTO)": L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {attribution: "&copy; OpenStreetMap, &copy; CARTO", maxZoom: 19}),
+  "Satelite (Esri)": L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {attribution: "Esri, Maxar", maxZoom: 19})};
+base["Claro (CARTO)"].addTo(map);
+const capasCtx = {};
+fetch("contexto.json").then(r => r.json()).then(C => {
+  const r = L.canvas({pane: "ctx"});
+  capasCtx["Rios y lagunas"] = L.layerGroup([
+    L.geoJSON(C.lagos, {pane: "ctx", renderer: r, style: {color: "#3f7fb5", weight: .6, fillColor: "#8fc1e3", fillOpacity: .9}}),
+    L.geoJSON(C.rios, {pane: "ctx", renderer: r, style: {color: "#2f6fa8", weight: 1.6}})]).addTo(map);
+  capasCtx["Rutas"] = L.geoJSON(C.rutas, {pane: "ctx", renderer: r, style: f => ({color: "#333", weight: f.properties.t === 1 ? 1.8 : .9})}).addTo(map);
+  const calles = L.geoJSON(C.calles, {pane: "ctx", renderer: r, style: f => ({color: "#222", weight: f.properties.p ? 1.1 : .35, opacity: .8})});
+  capasCtx["Calles (desde zoom 12)"] = calles;
+  const nombres = L.layerGroup(C.lugares.map(l => L.marker([l.y, l.x], {pane: "nom", interactive: false,
+    icon: L.divIcon({className: "", html: "", iconSize: [0, 0]})}).bindTooltip(l.n, {permanent: true, direction: "center", className: "lug", pane: "nom"})));
+  capasCtx["Nombres de localidades"] = nombres;
+  const zoomCtx = () => { const z = map.getZoom();
+    if (z >= 12) calles.addTo(map); else map.removeLayer(calles);
+    nombres.eachLayer(m => { const ok = z >= 10 || (z >= 8 && C.lugares.find(l => l.n === m.getTooltip().getContent()).p >= 5000) || C.lugares.find(l => l.n === m.getTooltip().getContent()).p >= 20000;
+      if (ok) m.openTooltip(); else m.closeTooltip(); }); };
+  nombres.addTo(map); map.on("zoomend", zoomCtx); zoomCtx();
+  L.control.layers(base, capasCtx, {collapsed: true}).addTo(map);
+});
 const selI = document.getElementById("ind"), selD = document.getElementById("dep"), selL = document.getElementById("loc");
 IND.forEach(([k, n]) => selI.add(new Option(n, k)));
 let cortes = [], capa = null, ley = null;
@@ -114,7 +211,7 @@ function dibujar() {
   const k = selI.value; cortes = quintiles(k);
   if (capa) map.removeLayer(capa);
   const filtro = f => (!selD.value || f.properties.dep === selD.value) && (!selL.value || f.properties.loc === selL.value);
-  capa = L.geoJSON(D, {filter: filtro, style: f => ({fillColor: color(f.properties[k]), fillOpacity: .78, color: "#555", weight: .3}),
+  capa = L.geoJSON(D, {filter: filtro, style: f => ({fillColor: color(f.properties[k]), fillOpacity: .62, color: "#555", weight: .35}),
     onEachFeature: (f, l) => l.bindPopup(ficha(f.properties), {maxWidth: 320, maxHeight: 320})}).addTo(map);
   if (ley) map.removeControl(ley);
   ley = L.control({position: "bottomright"});
