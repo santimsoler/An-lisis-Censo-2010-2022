@@ -19,6 +19,7 @@ from matplotlib.colors import to_rgba
 from shapely.geometry import box
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from capas_osm import fondo
+import escala_rural as ER
 from config import M, SAL, DATA, NAC   # municipio elegido (variable de entorno MUNICIPIO)
 
 ANIO = int(sys.argv[1])
@@ -159,6 +160,11 @@ def pagina(pdf, tit, sec, uni, sub, urbano, escala):
     br = cortes(base)
     if br is None:
         return False
+    if not urbano and ER.es_densidad(tit, uni):     # departamento: cortes logaritmicos fijos (ver escala_rural.py)
+        v = base.replace([np.inf, -np.inf], np.nan).dropna()
+        fac = (sub["_v"] * sub.km2).replace([np.inf, -np.inf], np.nan).sum() / max(sub.pob.sum(), 1)
+        inner = [c for c in ER.cortes_densidad(fac) if v.min() < c < v.max()]
+        br = np.array([round(v.min(), 1)] + inner + [round(v.max(), 1)])
     n = len(br) - 1
     if n < 1:                     # un solo valor en el area: no hay nada que mostrar
         return False
@@ -213,7 +219,7 @@ with PdfPages(PDF) as pdf:
         URB = gpd.clip(G, CAJA_URB)
         URB = URB[URB.geometry.area > 500]
         a = pagina(pdf, tit, sec, uni, URB, True, "radio urbano") if areas.HACER_CIUDAD else 0
-        b = pagina(pdf, tit, sec, uni, G, False, "departamento") if areas.HACER_DPTO else 0
+        b = pagina(pdf, tit, sec, uni, G, False, "departamento") if (areas.HACER_DPTO and not ER.es_servicio_urbano(tit)) else 0
         hechas += a + b
 print("paginas:", hechas, "->", PDF)
 G.drop(columns="geometry").to_csv(PDF.replace(".pdf", "_radios.csv"), index=False)

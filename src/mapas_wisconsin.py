@@ -83,6 +83,7 @@ RASTER_CIUDAD = int(os.environ.get("RASTER_CIUDAD", 0))   # dpi de la imagen de 
 x0, y0, x1, y1 = (RAD[RAD.radio.isin(CIUDAD_RAD) & (RAD.km2 < 3)].total_bounds if "CIUDAD_RAD" in globals()
                   else FRA[FRA.frac.isin(CIUDAD_FR)].total_bounds)
 import areas
+import escala_rural as ER
 CIUDAD = areas.nombre()
 if areas.AREA:                       # area urbana de un municipio: el cuadro son sus radios
     x0, y0, x1, y1 = areas.limites(RAD, 2010)   # el atlas comparable usa la geometria 2010 en los dos censos
@@ -237,5 +238,13 @@ with PdfPages(PDF) as pdf:
             hechas += pagina(pdf, sec, tit, vc, Dc, c_urb, uni, True, urb_frac)
         if c_dep != "no" and areas.HACER_DPTO:
             vd = ser(FRA, f)
+            if os.environ.get("MUNICIPIO", "goya") != "goya":   # Goya conserva los cortes del estudio (replica)
+                if ER.es_servicio_urbano(tit):
+                    continue
+                if ER.es_densidad(tit, uni):
+                    fac = (vd * FRA.km2).sum() / max(FRA.pob.sum(), 1)
+                    c_dep = [c for c in ER.cortes_densidad(fac) if c < np.nanmax(vd)]
+                elif c_dep is not None:
+                    c_dep = None if not M.get("provincia_entera") else c_dep
             hechas += pagina(pdf, sec, tit, vd, FRA, c_dep, uni, False, True)
 print("paginas:", hechas, "->", PDF)

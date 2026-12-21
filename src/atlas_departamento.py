@@ -29,32 +29,33 @@ ATLAS = {
     "escolar": (["src/mapas_escolares.py"], {}, f"Atlas_escolar_{N}_2022.pdf"),
 }
 SALIDA_FIJA = {"social": f"salidas/{k}/Atlas_social_{N}.pdf", "escolar": f"salidas/{k}/Atlas_escolar_{N}_2022.pdf"}
-pedidos = sys.argv[1:] or list(ATLAS)
-lista = areas.areas_del_departamento(M["dpto"])
-print(M["nombre"], "- areas urbanas:", ", ".join(lista.localidad), flush=True)
-base = dict(os.environ, RASTER_DPTO="1", SIMPLIFICAR="10")
-for a in pedidos:
-    args, extra, nombre = ATLAS[a]
-    partes = []
-    corridas = [("departamento", None)] + [("ciudad", int(c)) for c in lista.codloc]
-    for esc, cod in corridas:
-        pdf = os.path.join(TMP, f"{a}_{esc}_{cod}.pdf")
-        env = dict(base, **extra, ESCALAS=esc)
-        env.pop("AREA", None)
-        if cod:
-            env["AREA"] = str(cod)
-        r = subprocess.run([sys.executable] + [x.replace("{pdf}", pdf) for x in args], env=env, capture_output=True, text=True)
-        hecho = SALIDA_FIJA.get(a, pdf)
-        if r.returncode != 0 or not os.path.exists(hecho):
-            print(f"  {a} {esc} {cod}: ERROR\n", r.stderr[-800:]); continue
-        if a in SALIDA_FIJA:
-            os.replace(hecho, pdf)
-        partes.append(pdf)
-    if not partes:
-        continue
-    junto = pikepdf.new()
-    for p_ in partes:
-        junto.pages.extend(pikepdf.open(p_).pages)
-    crudo = os.path.join(TMP, f"{a}_junto.pdf"); junto.save(crudo)
-    subprocess.run([sys.executable, "src/comprimir_pdf.py", crudo, os.path.join(DEST, nombre), "65"], capture_output=True)
-    print(f"  {nombre}: {len(junto.pages)} paginas, {os.path.getsize(os.path.join(DEST, nombre)) / 1e6:.1f} MB", flush=True)
+if __name__ == "__main__":
+    pedidos = sys.argv[1:] or list(ATLAS)
+    lista = areas.areas_del_departamento(M["dpto"])
+    print(M["nombre"], "- areas urbanas:", ", ".join(lista.localidad), flush=True)
+    base = dict(os.environ, RASTER_DPTO="1", SIMPLIFICAR="10")
+    for a in pedidos:
+        args, extra, nombre = ATLAS[a]
+        partes = []
+        corridas = [("departamento", None)] + [("ciudad", int(c)) for c in lista.codloc]
+        for esc, cod in corridas:
+            pdf = os.path.join(TMP, f"{a}_{esc}_{cod}.pdf")
+            env = dict(base, **extra, ESCALAS=esc)
+            env.pop("AREA", None)
+            if cod:
+                env["AREA"] = str(cod)
+            r = subprocess.run([sys.executable] + [x.replace("{pdf}", pdf) for x in args], env=env, capture_output=True, text=True)
+            hecho = SALIDA_FIJA.get(a, pdf)
+            if r.returncode != 0 or not os.path.exists(hecho):
+                print(f"  {a} {esc} {cod}: ERROR\n", r.stderr[-800:]); continue
+            if a in SALIDA_FIJA:
+                os.replace(hecho, pdf)
+            partes.append(pdf)
+        if not partes:
+            continue
+        junto = pikepdf.new()
+        for p_ in partes:
+            junto.pages.extend(pikepdf.open(p_).pages)
+        crudo = os.path.join(TMP, f"{a}_junto.pdf"); junto.save(crudo)
+        subprocess.run([sys.executable, "src/comprimir_pdf.py", crudo, os.path.join(DEST, nombre), "65"], capture_output=True)
+        print(f"  {nombre}: {len(junto.pages)} paginas, {os.path.getsize(os.path.join(DEST, nombre)) / 1e6:.1f} MB", flush=True)

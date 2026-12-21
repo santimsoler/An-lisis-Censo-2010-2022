@@ -19,6 +19,9 @@ from matplotlib.colors import to_rgba
 from shapely.geometry import box
 from config import M, SAL, DATA, NAC
 import areas
+import escala_rural as ER
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from capas_osm import fondo
 CIUDAD = areas.nombre()
 COMPLETO = "completo" in os.environ.get("RADIOS2010", "")   # municipio elegido (variable de entorno MUNICIPIO)
 
@@ -85,13 +88,21 @@ fmt = lambda x: f"{x:,.1f}".replace(",", "X").replace(".", ",").replace("X", "."
 with PdfPages(PDF) as pdf:
     for tit in I[2010]:
         v10, v22 = I[2010][tit].replace([np.inf, -np.inf], np.nan), I[2022][tit].replace([np.inf, -np.inf], np.nan)
-        # misma escala: quintiles de los radios urbanos de los dos censos juntos
-        base = pd.concat([v10[G[2010].urbano], v22[G[2022].urbano]]).dropna()
-        br = np.unique(np.round(np.nanquantile(base, [0, .2, .4, .6, .8, 1]), 1))
-        br[0], br[-1] = min(br[0], np.nanmin(pd.concat([v10, v22]))), max(br[-1], np.nanmax(pd.concat([v10, v22])))
-        n = len(br) - 1
-        col = [CMAP(0.15 + 0.8 * i / max(n - 1, 1)) for i in range(n)]
         for escala in [e for e in ["ciudad", "departamento"] if (e == "ciudad" and areas.HACER_CIUDAD) or (e == "departamento" and areas.HACER_DPTO)]:
+            dpto = escala == "departamento"
+            if dpto and ER.es_servicio_urbano(tit):        # servicios de red: solo en las paginas de la ciudad
+                continue
+            todos = pd.concat([v10, v22]).dropna()
+            if dpto and ER.es_densidad(tit):
+                inner = [c for c in ER.cortes_densidad(1.0) if todos.min() < c < todos.max()]
+                br = np.array([todos.min()] + inner + [todos.max()])
+            else:
+                # misma escala para los dos censos: quintiles de los radios urbanos (ciudad) o de todos (departamento)
+                base = todos if dpto else pd.concat([v10[G[2010].urbano], v22[G[2022].urbano]]).dropna()
+                br = np.unique(np.round(np.nanquantile(base, [0, .2, .4, .6, .8, 1]), 1))
+                br[0], br[-1] = min(br[0], todos.min()), max(br[-1], todos.max())
+            n = len(br) - 1
+            col = [CMAP(0.15 + 0.8 * i / max(n - 1, 1)) for i in range(n)]
             fig, axes = plt.subplots(1, 2, figsize=(11.7, 8.3))
             lugar = f"{CIUDAD} - area urbana" if (escala == "ciudad" and CIUDAD) else f"{M['nombre']} - {escala}"
             fig.suptitle(f"{tit}\n{lugar} - Censo 2010 y Censo 2022 (misma escala)", fontsize=13, fontweight="bold")
@@ -108,8 +119,21 @@ with PdfPages(PDF) as pdf:
                     U.plot(ax=ax, color=list(U._c), edgecolor="#4d4d4d", linewidth=0.4)
                     U[(~np.isfinite(U._v)) & U.urbano.fillna(False)].plot(ax=ax, facecolor="none", edgecolor="#4d4d4d", hatch="///", linewidth=0.4)
                     x0, y0, x1, y1 = CAJA.bounds; ax.set_xlim(x0, x1); ax.set_ylim(y0, y1)
+                    try:                                          # calles, agua y referencias
+                        fondo(ax, "ciudad", (x0, y0, x1, y1))
+                    except Exception as e_:
+                        print("  sin fondo:", type(e_).__name__)
+                    ax.set_xlim(x0, x1); ax.set_ylim(y0, y1)
                 else:
                     Gd.plot(ax=ax, color=list(Gd._c), edgecolor="#4d4d4d", linewidth=0.25)
+                    x0, y0, x1, y1 = G[2022].total_bounds; pad = 0.03 * max(x1 - x0, y1 - y0)
+                    ax.set_xlim(x0 - pad, x1 + pad); ax.set_ylim(y0 - pad, y1 + pad)
+                    try:                                          # rios, rutas y localidades
+                        fondo(ax, "departamento", (x0 - pad, y0 - pad, x1 + pad, y1 + pad), G[2022].union_all().buffer(500))
+                    except Exception as e_:
+                        print("  sin fondo:", type(e_).__name__)
+                    G[2022].dissolve().boundary.plot(ax=ax, color="black", linewidth=0.9, zorder=10)
+                    ax.set_xlim(x0 - pad, x1 + pad); ax.set_ylim(y0 - pad, y1 + pad); ax.set_aspect("equal")
                 ax.set_title(str(anio), fontsize=12, fontweight="bold")
                 ax.set_axis_off()
             hand = [Patch(facecolor=c, edgecolor="#4d4d4d", label=f"{fmt(br[i])} a {fmt(br[i + 1])}") for i, c in enumerate(col)]
