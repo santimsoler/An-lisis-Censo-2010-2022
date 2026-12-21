@@ -25,7 +25,7 @@ El microdato 2010 es completo en las localidades de menos de 50.000 habitantes. 
 
 **Escuelas.** 1.966 escuelas con coordenadas (Georef) y su nivel según el padrón oficial 2026; la distancia se mide por calles y caminos de toda la provincia (la escuela más cercana puede estar en otro departamento) desde cada construcción. Cuando Georef ubica una escuela fuera del área de la localidad que dice el padrón, se la mueve al centro de esa localidad (83 casos; por ejemplo, el colegio de Paso de la Patria figuraba en San Cosme). En la provincia, el 7,2% de los chicos de 13 a 17 vive a más de 5 km de una secundaria; en General Paz, San Miguel y Empedrado, más del 20%. La inasistencia sube con la distancia: 8% de los que viven a menos de 1 km de una secundaria no va a la escuela, contra 19% entre 5 y 10 km y 26% a más de 10 km.
 
-**Pendiente:** 14 tablas del REDATAM 2010 completo (edad, educación y algunas de actividad).
+**Censo 2010 completo por radio de toda la provincia:** `data/provincias/18/redatam2010/` (52 tablas del REDATAM) y `salidas/provincias/18/radios2010_completo.csv` (1.632 radios, 992.595 habitantes). Los mapas comparados de Capital y Goya usan esta base; en los demás departamentos el microdato 2010 ya era completo.
 
 **Resultados provinciales**
 
