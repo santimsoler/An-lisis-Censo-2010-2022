@@ -38,7 +38,7 @@ Z = zipfile.ZipFile(f"{RAW}/ARG2022.zip")
 hc = ["hogar_ref_id", "totpobh", "inmat", "h10", "h23", "h24a", "h24c", "eduhog", "ipmh", "h18"]
 ho = pd.concat([c[c.hogar_ref_id.isin(set(H.hogar_ref_id))] for c in pd.read_csv(Z.open("hogar.csv"), usecols=hc, chunksize=3_000_000)])
 ho = ho.merge(H[["hogar_ref_id", "radio", "nbi", "en_goya"]], on="hogar_ref_id")
-pc = ["hogar_ref_id", "edad", "p02", "p19", "p20", "p21", "descapor", "p30", "p33", "letra", "condact", "mni", "p35"]
+pc = ["hogar_ref_id", "edad", "p02", "p19", "p20", "p21", "descapor", "p30", "p33", "letra", "condact", "mni", "p35", "p10"]
 pe = pd.concat([c[c.hogar_ref_id.isin(set(H.hogar_ref_id))] for c in pd.read_csv(Z.open("persona.csv"), usecols=pc, chunksize=3_000_000)])
 pe = pe.merge(H[["hogar_ref_id", "radio", "en_goya"]], on="hogar_ref_id")
 print(f"2022 {M['nombre']}: hogares", len(ho), "personas", len(pe))
@@ -133,6 +133,7 @@ T22 = pd.DataFrame({"Departamento 2022": tot22(pe.edad >= 0, ho.hogar_ref_id >= 
                     "Ciudad 2022": tot22(pe.en_goya == 1, ho.en_goya == 1)})
 # fecundidad completa por nivel educativo (mujeres 40-49)
 mm = pe[(pe.p02 == 1) & pe.edad.between(40, 49) & (pe.p35 < 100)].copy()
+mm.loc[(mm.mni == 99) & mm.p10.isin([6, 7, 8]), "mni"] = 6   # nivel superior sin dato de completitud
 mm["educ"] = pd.cut(mm.mni, [0, 3, 4, 5, 11], labels=["hasta primario", "sec. incompleto", "sec. completo", "superior"])
 FEC = mm.groupby("educ", observed=True).p35.agg(["mean", "size"]).round(2).rename(columns={"mean": "hijos promedio", "size": "mujeres 40-49"})
 

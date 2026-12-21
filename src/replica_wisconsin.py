@@ -158,7 +158,10 @@ for n, ch in enumerate(leer("persona.csv", pc, chunk=3_000_000)):
         analf = np.zeros(len(ch), dtype=bool)  # el archivo 2022 no trae la pregunta de alfabetismo
         usacomp = np.zeros(len(ch), dtype=bool)  # el censo 2022 no pregunta el uso de computadora
         resp = np.zeros(len(ch), dtype=bool)
-        mni = ch.mni.to_numpy()   # maximo nivel de instruccion: 5 secundario completo, 6 a 11 superior
+        mni = ch.mni.to_numpy().copy()   # maximo nivel de instruccion: 5 secundario completo, 6 a 11 superior
+        # mni = 99 (ignorado) cuando se sabe el nivel pero no si se completo. Si el nivel es terciario,
+        # universitario o posgrado, el secundario esta completo: se cuenta como superior incompleto.
+        mni[(mni == 99) & np.isin(ch.p10.to_numpy(), [6, 7, 8])] = 6
         secsolo = mni == 5
         sec = (mni >= 5) & (mni <= 11)
         ca = ch.condact.to_numpy()

@@ -90,6 +90,8 @@ def perfil(d, anio):
     m25 = edad >= 25
     w25 = w[m25].sum()
     mni = d.mni
+    if anio == 2022:   # mni 99 con nivel superior: el secundario esta completo
+        mni = mni.where(~((mni == 99) & d.p10.isin([6, 7, 8])), 6)
     if anio == 2010:
         grupos = {"hasta primario": [1, 2, 3], "secundario incompleto": [5], "secundario completo": [4], "superior (completo o no)": [6, 7, 8, 9]}
     else:
@@ -132,7 +134,7 @@ g = P10[(P10.dpto == GOYA) & (P10.ciudad == 1) & P10.p03.between(20, 29)]
 print("chequeo mni 2010 (sec. completo maximo, 20-29, ciudad):", round(100 * g.w[g.mni == 4].sum() / g.w.sum(), 2), "vs REDATAM 22,09")
 
 # ===================================================================== 2022
-c22 = ["hogar_ref_id", "p02", "edad", "p13", "p14", "p15", "p17", "p18", "mni", "condact"]
+c22 = ["hogar_ref_id", "p02", "edad", "p13", "p14", "p15", "p17", "p18", "mni", "condact", "p10"]
 P22 = personas(2022, c22, lambda d: (d.dpto == GOYA) | (d.p17 == 3) | (d.p18 == CTES) | (d.p14 == CTES) | (d.prov == CTES))
 n22 = nombres(2022)
 lle22 = P22[(P22.dpto == GOYA) & P22.p17.isin([2, 3, 4])]
