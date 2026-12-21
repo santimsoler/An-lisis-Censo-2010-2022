@@ -17,7 +17,8 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.patches import Patch
 from matplotlib.colors import to_rgba
 from shapely.geometry import box
-from config import M, SAL, DATA, NAC   # municipio elegido (variable de entorno MUNICIPIO)
+from config import M, SAL, DATA, NAC
+COMPLETO = "completo" in os.environ.get("RADIOS2010", "")   # municipio elegido (variable de entorno MUNICIPIO)
 
 SHP10, SHP22 = sys.argv[1], sys.argv[2]
 OUT = os.environ.get("OUT", SAL)
@@ -107,11 +108,13 @@ with PdfPages(PDF) as pdf:
                 ax.set_title(str(anio), fontsize=12, fontweight="bold")
                 ax.set_axis_off()
             hand = [Patch(facecolor=c, edgecolor="#4d4d4d", label=f"{fmt(br[i])} a {fmt(br[i + 1])}") for i, c in enumerate(col)]
-            hand.append(Patch(facecolor=GRIS_SD, edgecolor="#4d4d4d", hatch="///", label="2010: radio sin hogares en la muestra"))
+            hand.append(Patch(facecolor=GRIS_SD, edgecolor="#4d4d4d", hatch="///",
+                              label="Sin poblacion" if COMPLETO else "2010: radio sin hogares en la muestra"))
             if escala == "ciudad":
                 hand.append(Patch(facecolor=GRIS_FUERA, edgecolor="#999999", label="Fuera de la ciudad"))
             fig.legend(handles=hand, loc="lower center", ncol=4, fontsize=9, frameon=False, bbox_to_anchor=(0.5, 0.03))
-            fig.text(0.01, 0.008, "Elaboracion propia con microdatos INDEC, censos 2010 (cuestionario ampliado, expandido) y "
+            fig.text(0.01, 0.008, "Elaboracion propia con microdatos INDEC, censos 2010 (" +
+                     ("censo completo, REDATAM CPV2010B" if COMPLETO else "cuestionario ampliado, expandido") + ") y "
                      "2022 (REDATAM, pachadotdev/redatam-microdata 2.0.2). Cartografia: CONICET. "
                      "NBI 2022: indicador de INDEC.", fontsize=6.5, color="#444444")
             fig.subplots_adjust(left=0.02, right=0.98, top=0.88, bottom=0.12, wspace=0.03)
