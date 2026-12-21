@@ -12,3 +12,4 @@ data/*/osm/osm_red_vial.json
 salidas/provincias/*/viviendas_localidad_2022.parquet
 salidas/provincias/*/personas2022_edu.parquet
 data/provincias/*/osm/osm_red_vial_provincia.json
+salidas/provincias/*/viviendas_municipio_2022.parquet
