@@ -8,7 +8,7 @@ Poblacion total,45618787.0,1209671.0,106223.0
 Tasa de analfabetismo (10 anos y mas),,,
 % 3 anos y mas que utiliza computadora,,,
 % 3 anos y mas que utiliza computadora (sobre respuestas),,,
-% 20-29 con secundario completo o mas,65.8,59.27,52.46
+% 20-29 con secundario completo o mas,65.89,59.36,52.52
 % 20-29 con secundario completo (maximo nivel),25.58,24.75,25.39
 Hogares con NBI,6.59,11.41,11.54
   vivienda inadecuada,2.77,5.26,5.04
@@ -27,6 +27,12 @@ Hogares con NBI (INDEC 2022),6.74,11.8,12.06
 Tasa de desocupacion,8.49,9.23,9.66
 Tasa de empleo,58.18,50.85,47.83
 Tasa de actividad,63.58,56.02,52.94
+% inactivos 18 a 64,23.14,33.35,35.83
+% inactivos mujeres 18 a 64,31.18,43.78,47.1
+% inactivos varones 18 a 64,14.57,22.14,23.54
+% inactivos 25 a 54 (Wisconsin),16.7,26.2,29.52
+% inactivos mujeres 25 a 54 (Wisconsin),24.15,36.38,40.53
+% inactivos varones 25 a 54 (Wisconsin),8.75,15.23,17.25
 Personas por vivienda,2.91,3.26,3.24
 Hogares por vivienda,1.01,1.02,1.02
 Conexiones: satisfactoria,58.27,59.84,63.04
