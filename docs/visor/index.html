@@ -1,94 +1,159 @@
 <!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Corrientes: radios censales 2022</title>
-<meta name="claude:search" content="Mapa interactivo de los radios censales 2022 de la provincia de Corrientes. Se elige un indicador social, un departamento y una localidad, y al tocar un radio se ve su ficha con todos los valores. Es un visor tipo atlas o tablero geografico.">
+<title>Corrientes: atlas censal 2010-2022</title>
+<meta name="claude:search" content="Atlas interactivo de los radios censales 2010 y 2022 de la provincia de Corrientes: indicadores sociales, educativos, de trabajo, salud, migracion, economia, riesgo hidrico y segregacion, con escuelas, centros de salud y empresas, y tablas comparativas por departamento y ciudad. Autor: Lic. Santiago Martinez Soler.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <style>
-html,body{margin:0;height:100%;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1b1b1b}
+:root{--azul:#12355b;--acento:#c8553d;--gris:#5b6470;--fondo:#f6f5f1;--linea:#e2e0d9}
+html,body{margin:0;height:100%;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1b1b1b;background:var(--fondo)}
 #app{display:flex;flex-direction:column;height:100%}
-header{padding:10px 14px;border-bottom:1px solid #ddd;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
-header h1{font-size:16px;margin:0 8px 0 0}
-select{font:inherit;font-size:13px;padding:4px 6px;border:1px solid #bbb;border-radius:6px;max-width:100%}
-#map{flex:1;background:#f4f4f2}
-.leyenda{background:#fff;padding:8px 10px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.25);font-size:12px;line-height:1.5}
-.leyenda i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:middle}
-.ficha{font-size:12.5px;line-height:1.45;min-width:220px}.ficha b{font-size:13.5px}.ficha td{padding:1px 6px 1px 0}
+header{padding:10px 14px;background:var(--azul);color:#fff;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+header h1{font-size:16px;margin:0 6px 0 0;font-weight:650;letter-spacing:.2px}
+header h1 small{font-weight:400;opacity:.75;margin-left:6px}
+select{font:inherit;font-size:13px;padding:5px 7px;border:1px solid #c9ced6;border-radius:7px;max-width:100%;background:#fff;color:#1b1b1b}
+.btn{font:inherit;font-size:13px;padding:5px 11px;border-radius:7px;border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;cursor:pointer}
+.btn.on{background:#fff;color:var(--azul)}
+.chk{font-size:12.5px;display:flex;align-items:center;gap:4px;opacity:.95}
+#cuerpo{flex:1;display:flex;min-height:0}
+#map{flex:1;background:#eef0ee}
+#panel{width:0;overflow:hidden;background:#fff;border-left:1px solid var(--linea);display:flex;flex-direction:column;transition:width .2s}
+#panel.abierto{width:min(620px,100%)}
+#panel .pest{display:flex;gap:2px;padding:10px 12px 0;border-bottom:1px solid var(--linea)}
+#panel .pest button{font:inherit;font-size:13px;border:0;background:none;padding:7px 11px;cursor:pointer;color:var(--gris);border-bottom:2px solid transparent}
+#panel .pest button.on{color:var(--azul);border-bottom-color:var(--acento);font-weight:600}
+#panel .cont{flex:1;overflow:auto;padding:12px 14px 20px}
+table.t{border-collapse:collapse;width:100%;font-size:12.5px;font-variant-numeric:tabular-nums}
+table.t th{position:sticky;top:-12px;background:var(--azul);color:#fff;font-weight:600;text-align:right;padding:7px 8px;cursor:pointer;white-space:normal;vertical-align:bottom;line-height:1.25}
+table.t th:first-child,table.t td:first-child{text-align:left}
+table.t td{padding:5px 8px;border-bottom:1px solid var(--linea);text-align:right;white-space:nowrap}
+table.t td:first-child{white-space:normal;min-width:110px}
+table.t tr:nth-child(even) td{background:#faf9f6}
+table.t tr:hover td{background:#fdf0e9}
+table.t tr.sel td{background:#fde3d6;font-weight:600}
+table.t th .fl{opacity:.7;font-size:10px}
+.barra{display:inline-block;height:7px;border-radius:4px;background:var(--acento);opacity:.55;margin-left:6px;vertical-align:middle}
+.ficha-t td{padding:4px 6px;border-bottom:1px solid var(--linea)}.ficha-t td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.ficha-t tr.g td{background:#eef2f7;color:var(--azul);font-weight:650;border-bottom:0;padding-top:8px}
+h3{margin:4px 0 10px;font-size:15px;color:var(--azul)}
+.ayuda{font-size:12px;color:var(--gris);margin:0 0 10px}
+.leyenda{background:#fff;padding:8px 10px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.25);font-size:12px;line-height:1.5;max-width:260px}
+.leyenda i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:middle;border:1px solid #bbb}
+.ficha{font-size:12.5px;line-height:1.45;min-width:230px}.ficha b{font-size:13.5px}.ficha td{padding:1px 6px 1px 0}
 .ficha td:last-child{text-align:right;font-variant-numeric:tabular-nums}
-.nota{font-size:11px;color:#666}
 .lug{background:none;border:0;box-shadow:none;font-weight:600;color:#222;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff}.lug::before{display:none}
+.num{background:rgba(255,255,255,.8);border:0;box-shadow:none;font-size:10px;padding:0 2px;color:#333}.num::before{display:none}
 .leaflet-control-layers-toggle{background-image:none!important;width:auto!important;height:auto!important;padding:7px 11px;font-size:13px;color:#222;text-decoration:none}.leaflet-control-layers-toggle::after{content:"Capas y mapa base"}
+.firma{position:absolute;left:10px;bottom:22px;z-index:800;background:rgba(255,255,255,.94);border-radius:10px;box-shadow:0 1px 6px rgba(0,0,0,.18);
+  padding:7px 12px 7px 10px;display:flex;align-items:center;gap:9px;font-size:11.5px;color:var(--gris);pointer-events:auto}
+.firma .mono{width:30px;height:30px;border-radius:50%;background:var(--azul);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:14px;letter-spacing:-.5px;border:2px solid var(--acento)}
+.firma b{display:block;color:var(--azul);font-family:Georgia,"Times New Roman",serif;font-size:13px;font-weight:600}
+.firma a{color:var(--acento);text-decoration:none}
+.pie-tabla{margin-top:16px;padding-top:10px;border-top:1px solid var(--linea);font-size:11.5px;color:var(--gris)}
+@media (max-width:700px){#panel.abierto{position:absolute;inset:0;width:100%;z-index:1000}.firma{bottom:28px;font-size:10.5px}}
 </style></head><body><div id="app">
-<header><h1>Corrientes - radios censales 2022</h1>
+<header><h1>Corrientes<small>atlas censal 2010 - 2022</small></h1>
+<select id="anio"><option value="22">Censo 2022</option><option value="10">Censo 2010</option></select>
 <select id="ind"></select><select id="dep"><option value="">Toda la provincia</option></select>
 <select id="loc"><option value="">Todas las localidades</option></select>
-<span class="nota">Toca un radio para ver todos sus valores. Colores por quintiles de la provincia.</span></header>
-<div id="map"></div></div>
+<label class="chk"><input type="checkbox" id="nums"> N.º de radio</label>
+<button class="btn" id="bTab">Tablas</button></header>
+<div id="cuerpo"><div id="map" style="position:relative">
+<div class="firma"><div class="mono">SMS</div><div><b>Lic. Santiago Martínez Soler</b>Economista · Goya, Corrientes · <a href="https://github.com/santimsoler" target="_blank">github.com/santimsoler</a></div></div></div>
+<div id="panel"><div class="pest"><button data-p="sel" class="on">Selección</button><button data-p="Departamentos">Departamentos</button><button data-p="Ciudades">Ciudades</button><button data-p="x" style="margin-left:auto">✕</button></div><div class="cont" id="cont"></div></div></div></div>
 <script>
-const IND = [["dens", "Densidad (hab/km2)", null, "Poblacion"], ["men14", "Poblacion de 0 a 14 (%)", null, "Poblacion"], ["may65", "Poblacion de 65 y mas (%)", null, "Poblacion"], ["nbi", "Hogares con NBI (%)", true, "Hogares y vivienda"], ["ipmh", "Hogares con privacion convergente IPMH (%)", true, "Hogares y vivienda"], ["hac", "Hacinamiento critico (%)", true, "Hogares y vivienda"], ["mat", "Materiales de calidad III y IV (%)", true, "Hogares y vivienda"], ["tierra", "Piso de tierra (%)", true, "Hogares y vivienda"], ["papeles", "Propietarios sin documentacion (%)", true, "Hogares y vivienda"], ["agua", "Agua de red (%)", false, "Hogares y vivienda"], ["cloaca", "Desague a cloaca (%)", false, "Hogares y vivienda"], ["compu", "Con computadora (%)", false, "Hogares y vivienda"], ["internet", "Sin internet (%)", true, "Hogares y vivienda"], ["sec", "20 a 29 con secundario completo (%)", false, "Educacion"], ["clima", "Hogares con clima educativo bajo (%)", true, "Educacion"], ["noasis", "13 a 17 que no asiste a la escuela (%)", true, "Educacion"], ["km_prim", "Km por calles a la primaria mas cercana", true, "Educacion"], ["km_sec", "Km por calles a la secundaria mas cercana", true, "Educacion"], ["desoc", "Desocupacion (%)", true, "Trabajo"], ["inac", "Inactividad 18 a 64 (%)", true, "Trabajo"], ["inf_ocup", "Ocupados sin aportes jubilatorios (%)", true, "Trabajo"], ["informal", "Asalariados sin descuento jubilatorio (%)", true, "Trabajo"], ["r_agro", "Ocupados en el agro (%)", null, "Trabajo"], ["r_com", "Ocupados en comercio (%)", null, "Trabajo"], ["r_cons", "Ocupados en construccion (%)", null, "Trabajo"], ["r_dom", "Ocupados en servicio domestico (%)", null, "Trabajo"], ["r_adm", "Ocupados en administracion publica (%)", null, "Trabajo"], ["r_ens", "Ocupados en ensenanza (%)", null, "Trabajo"], ["sinos", "Sin obra social, prepaga ni plan estatal (%)", true, "Salud y proteccion"], ["km_salud", "Km en linea recta al centro de salud publico", true, "Salud y proteccion"], ["jub", "65+ que cobra jubilacion o pension (%)", false, "Salud y proteccion"], ["madres", "Madres de 15 a 19 anos (% de las mujeres)", true, "Salud y proteccion"], ["empleo_cerca", "Empleo formal privado a menos de 1,5 km cada 100 hab. de 18 a 64", false, "Economia"], ["comercios", "Comercios y servicios cada 1.000 habitantes", false, "Economia"], ["altura", "Altura sobre el nivel del agua (m, areas urbanas)", false, "Territorio"], ["expuesta", "Construcciones bajas o que estuvieron bajo agua (%)", true, "Territorio"], ["tipologia", "Tipologia social del radio (relativa al departamento)", "cat", "Tipologias"], ["categoria", "NBI alto y lejos de la oferta publica (areas urbanas)", "cat", "Tipologias"]];
-let D = null;
+const IND = [["dens", "Densidad (hab/km2)", null, "Poblacion", "ambos"], ["men14", "Poblacion de 0 a 14 (%)", null, "Poblacion", "ambos"], ["may65", "Poblacion de 65 y mas (%)", null, "Poblacion", "ambos"], ["crec_pob", "Crecimiento de la poblacion 2010-2022 (%, ciudad principal)", null, "Poblacion", "10"], ["crec_hog", "Crecimiento de los hogares 2010-2022 (%, ciudad principal)", null, "Poblacion", "10"], ["nbi", "Hogares con NBI (%)", true, "Hogares y vivienda", "ambos"], ["ipmh", "Hogares con privacion convergente IPMH (%)", true, "Hogares y vivienda", "22"], ["hac", "Hacinamiento critico (%)", true, "Hogares y vivienda", "ambos"], ["mat", "Materiales de calidad III y IV (%)", true, "Hogares y vivienda", "22"], ["tierra", "Piso de tierra (%)", true, "Hogares y vivienda", "22"], ["papeles", "Propietarios sin documentacion (%)", true, "Hogares y vivienda", "22"], ["agua", "Agua de red (%)", false, "Hogares y vivienda", "ambos"], ["cloaca", "Desague a cloaca (%)", false, "Hogares y vivienda", "ambos"], ["compu", "Con computadora (%)", false, "Hogares y vivienda", "ambos"], ["internet", "Sin internet (%)", true, "Hogares y vivienda", "22"], ["sec", "20 a 29 con secundario completo (%)", false, "Educacion", "ambos"], ["clima", "Hogares con clima educativo bajo (%)", true, "Educacion", "22"], ["noasis", "13 a 17 que no asiste a la escuela (%)", true, "Educacion", "22"], ["km_prim", "Km por calles a la primaria mas cercana", true, "Educacion", "22"], ["km_sec", "Km por calles a la secundaria mas cercana", true, "Educacion", "22"], ["desoc", "Desocupacion (%)", true, "Trabajo", "ambos"], ["inac", "Inactividad 18 a 64 (%)", true, "Trabajo", "ambos"], ["inac2554", "Inactividad 25 a 54 (%)", true, "Trabajo", "ambos"], ["inf_ocup", "Ocupados sin aportes jubilatorios (%)", true, "Trabajo", "22"], ["informal", "Asalariados sin descuento jubilatorio (%)", true, "Trabajo", "22"], ["r_agro", "Ocupados en el agro (%)", null, "Trabajo", "22"], ["r_com", "Ocupados en comercio (%)", null, "Trabajo", "22"], ["r_cons", "Ocupados en construccion (%)", null, "Trabajo", "22"], ["r_dom", "Ocupados en servicio domestico (%)", null, "Trabajo", "22"], ["r_adm", "Ocupados en administracion publica (%)", null, "Trabajo", "22"], ["r_ens", "Ocupados en ensenanza (%)", null, "Trabajo", "22"], ["r_ind", "Ocupados en la industria (%)", null, "Trabajo", "22"], ["r_sal", "Ocupados en salud (%)", null, "Trabajo", "22"], ["r_hot", "Ocupados en hoteles y restaurantes (%)", null, "Trabajo", "22"], ["r_tra", "Ocupados en transporte (%)", null, "Trabajo", "22"], ["sinos", "Sin obra social, prepaga ni plan estatal (%)", true, "Salud y proteccion", "22"], ["km_salud", "Km en linea recta al centro de salud publico", true, "Salud y proteccion", "22"], ["jub", "65+ que cobra jubilacion o pension (%)", false, "Salud y proteccion", "22"], ["pnc", "18 a 59 con solo pension no contributiva u otra (%)", null, "Salud y proteccion", "22"], ["madres", "Madres de 15 a 19 anos (% de las mujeres)", true, "Salud y proteccion", "22"], ["m_llego", "Hace 5 anos vivia en otra localidad (%)", null, "Migracion", "22"], ["m_prov", "Hace 5 anos vivia en otra provincia (%)", null, "Migracion", "22"], ["m_ext", "Hace 5 anos vivia en otro pais (%)", null, "Migracion", "22"], ["m_fuera", "Nacidos fuera de Corrientes (%)", null, "Migracion", "22"], ["empleo_cerca", "Empleo formal privado a menos de 1,5 km cada 100 hab. de 18 a 64", false, "Economia", "22"], ["comercios", "Comercios y servicios cada 1.000 habitantes", false, "Economia", "22"], ["altura", "Altura sobre el nivel del agua (m, areas urbanas)", false, "Territorio", "22"], ["expuesta", "Construcciones bajas o que estuvieron bajo agua (%)", true, "Territorio", "22"], ["tipologia", "Tipologia social del radio (relativa al departamento)", "cat", "Tipologias", "22"], ["categoria", "NBI alto y lejos de la oferta publica (areas urbanas)", "cat", "Tipologias", "22"], ["lisa", "Bolsones de pobreza: NBI agrupado (LISA, areas urbanas)", "cat", "Tipologias", "ambos"], ["eco_cat", "NBI alto y poco empleo formal cerca (areas urbanas)", "cat", "Tipologias", "22"], ["zona", "Zona de la ciudad desde la plaza principal", "cat", "Tipologias", "ambos"]];
+let D = null, D22 = null, D10 = null, RES = null, pest = "sel", orden = {};
 const PAL_MALO = ["#fff5eb","#fdd0a2","#fd8d3c","#d94801","#7f2704"], PAL_BUENO = ["#7f2704","#d94801","#fd8d3c","#fdd0a2","#fff5eb"],
       PAL_NEUTRO = ["#f2f0f7","#cbc9e2","#9e9ac8","#756bb1","#54278f"];
 const map = L.map("map", {preferCanvas: true}).setView([-28.8, -58.0], 7);
 map.createPane("ctx"); map.getPane("ctx").style.zIndex = 450; map.getPane("ctx").style.pointerEvents = "none";
 map.createPane("nom"); map.getPane("nom").style.zIndex = 460; map.getPane("nom").style.pointerEvents = "none";
+map.createPane("pun"); map.getPane("pun").style.zIndex = 470;
 const base = {
-  "Calles (OpenStreetMap)": L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {attribution: "&copy; OpenStreetMap", maxZoom: 19}),
   "Claro (CARTO)": L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {attribution: "&copy; OpenStreetMap, &copy; CARTO", maxZoom: 19}),
+  "Calles (OpenStreetMap)": L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {attribution: "&copy; OpenStreetMap", maxZoom: 19}),
   "Satelite (Esri)": L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {attribution: "Esri, Maxar", maxZoom: 19})};
 base["Claro (CARTO)"].addTo(map);
 const capasCtx = {};
+const ctrl = L.control.layers(base, {}, {collapsed: true}).addTo(map);
 fetch("contexto.json").then(r => r.json()).then(C => {
   const r = L.canvas({pane: "ctx"});
-  capasCtx["Rios y lagunas"] = L.layerGroup([
+  const add = (n, l, on) => { capasCtx[n] = l; ctrl.addOverlay(l, n); if (on) l.addTo(map); };
+  add("Rios y lagunas", L.layerGroup([
     L.geoJSON(C.lagos, {pane: "ctx", renderer: r, style: {color: "#3f7fb5", weight: .6, fillColor: "#8fc1e3", fillOpacity: .9}}),
-    L.geoJSON(C.rios, {pane: "ctx", renderer: r, style: {color: "#2f6fa8", weight: 1.6}})]).addTo(map);
-  capasCtx["Rutas"] = L.geoJSON(C.rutas, {pane: "ctx", renderer: r, style: f => ({color: "#333", weight: f.properties.t === 1 ? 1.8 : .9})}).addTo(map);
+    L.geoJSON(C.rios, {pane: "ctx", renderer: r, style: {color: "#2f6fa8", weight: 1.6}})]), true);
+  add("Rutas", L.geoJSON(C.rutas, {pane: "ctx", renderer: r, style: f => ({color: "#333", weight: f.properties.t === 1 ? 1.8 : .9})}), true);
   const calles = L.geoJSON(C.calles, {pane: "ctx", renderer: r, style: f => ({color: "#222", weight: f.properties.p ? 1.1 : .35, opacity: .8})});
-  capasCtx["Calles (desde zoom 12)"] = calles;
   const nombres = L.layerGroup(C.lugares.map(l => L.marker([l.y, l.x], {pane: "nom", interactive: false,
     icon: L.divIcon({className: "", html: "", iconSize: [0, 0]})}).bindTooltip(l.n, {permanent: true, direction: "center", className: "lug", pane: "nom"})));
-  capasCtx["Nombres de localidades"] = nombres;
+  add("Nombres de localidades", nombres, true);
   const zoomCtx = () => { const z = map.getZoom();
     if (z >= 12) calles.addTo(map); else map.removeLayer(calles);
-    nombres.eachLayer(m => { const ok = z >= 10 || (z >= 8 && C.lugares.find(l => l.n === m.getTooltip().getContent()).p >= 5000) || C.lugares.find(l => l.n === m.getTooltip().getContent()).p >= 20000;
-      if (ok) m.openTooltip(); else m.closeTooltip(); }); };
-  nombres.addTo(map); map.on("zoomend", zoomCtx); zoomCtx();
-  L.control.layers(base, capasCtx, {collapsed: true}).addTo(map);
+    nombres.eachLayer(m => { const p = C.lugares.find(l => l.n === m.getTooltip().getContent()).p;
+      if (z >= 10 || (z >= 8 && p >= 5000) || p >= 20000) m.openTooltip(); else m.closeTooltip(); }); };
+  map.on("zoomend", zoomCtx); zoomCtx();
 });
-const selI = document.getElementById("ind"), selD = document.getElementById("dep"), selL = document.getElementById("loc");
-const grupos = {}; IND.forEach(([k, n, m, g]) => { if (!grupos[g]) { grupos[g] = document.createElement("optgroup"); grupos[g].label = g; selI.appendChild(grupos[g]); } grupos[g].appendChild(new Option(n, k)); });
-selI.value = "nbi";
+fetch("puntos.json").then(r => r.json()).then(P => {
+  const r = L.canvas({pane: "pun"});
+  const cm = (p, o) => L.circleMarker([p.y, p.x], Object.assign({pane: "pun", renderer: r, weight: 1, color: "#fff", fillOpacity: .95}, o));
+  ctrl.addOverlay(L.layerGroup(P.escuelas.filter(e => e.p).map(e => cm(e, {radius: 4.5, fillColor: "#1f78b4"})
+    .bindPopup(`<b>${e.n}</b><br>${e.nv} - ${e.s}`))), "<span style='color:#1f78b4'>●</span> Escuelas primarias");
+  ctrl.addOverlay(L.layerGroup(P.escuelas.filter(e => e.e).map(e => cm(e, {radius: 4.5, fillColor: "#6a3d9a"})
+    .bindPopup(`<b>${e.n}</b><br>${e.nv} - ${e.s}`))), "<span style='color:#6a3d9a'>●</span> Escuelas secundarias");
+  ctrl.addOverlay(L.layerGroup(P.salud.map(e => cm(e, {radius: e.t === "hospital" ? 7 : 4.5, fillColor: "#e31a1c"})
+    .bindPopup(`<b>${e.n}</b><br>${e.t}`))), "<span style='color:#e31a1c'>●</span> Salud publica");
+  const RAD = {a: 2.5, b: 4, c: 6, d: 8, e: 10}, TR = {a: "1 a 9", b: "10 a 49", c: "50 a 199", d: "200 a 499", e: "500 o mas"};
+  ctrl.addOverlay(L.layerGroup(P.empresas.map(e => cm(e, {radius: RAD[e.t], fillColor: "#33a02c", color: "#1b5e20", weight: .5, fillOpacity: .6})
+    .bindPopup(`<b>Empresa formal</b><br>${e.a}<br>Empleados: ${TR[e.t]}<br><span style="font-size:11px;color:#666">CEP XXI 2022, ubicacion aproximada</span>`))),
+    "<span style='color:#33a02c'>●</span> Empresas formales (CEP XXI)");
+});
+const selA = document.getElementById("anio"), selI = document.getElementById("ind"), selD = document.getElementById("dep"), selL = document.getElementById("loc"),
+      chN = document.getElementById("nums");
+function opciones() {
+  const prev = selI.value; selI.length = 0; const grupos = {};
+  IND.filter(x => selA.value === "10" ? x[4] !== "22" : x[4] !== "10").forEach(([k, n, m, g]) => {
+    if (!grupos[g]) { grupos[g] = document.createElement("optgroup"); grupos[g].label = g; selI.appendChild(grupos[g]); }
+    grupos[g].appendChild(new Option(n, k)); });
+  selI.value = [...selI.options].some(o => o.value === prev) ? prev : "nbi";
+}
 const CATCOL = ["#1a9850", "#91cf60", "#fee08b", "#fc8d59", "#d73027", "#7f0000", "#4575b4", "#999999"];
-const CATORD = {"categoria": ["NBI alto, lejos de salud y de secundaria", "NBI alto, lejos de salud", "NBI alto, lejos de secundaria", "NBI alto, con oferta cerca", "resto"]};
-const CATCOLS = {"categoria": ["#67000d", "#cb181d", "#fb6a4a", "#fcbba1", "#f0f0f0"]};
+const CATORD = {"categoria": ["NBI alto, lejos de salud y de secundaria", "NBI alto, lejos de salud", "NBI alto, lejos de secundaria", "NBI alto, con oferta cerca", "resto"],
+  "lisa": ["alto-alto (bolson)", "alto rodeado de bajo", "bajo rodeado de alto", "bajo-bajo", "no significativo"],
+  "eco_cat": ["NBI alto y poco empleo formal cerca", "NBI alto", "poco empleo formal cerca", "resto"],
+  "zona": ["Centro", "Norte", "Noreste", "Este", "Sudeste", "Sur", "Sudoeste", "Oeste", "Noroeste"]};
+const CATCOLS = {"categoria": ["#67000d", "#cb181d", "#fb6a4a", "#fcbba1", "#f0f0f0"],
+  "lisa": ["#b2182b", "#f4a582", "#92c5de", "#2166ac", "#f0f0f0"], "eco_cat": ["#67000d", "#ef3b2c", "#fdae6b", "#f0f0f0"],
+  "zona": ["#525252", "#1f78b4", "#a6cee3", "#33a02c", "#b2df8a", "#e31a1c", "#fb9a99", "#ff7f00", "#cab2d6"]};
 let cats = [];
 const esCat = () => IND.find(x => x[0] === selI.value)[2] === "cat";
 let cortes = [], capa = null, ley = null;
 const UNIDAD = k => { const n = IND.find(x => x[0] === k)[1];
   if (n.includes("(%") || n.includes("%)")) return " %"; if (n.includes("hab/km2")) return " hab/km²";
-  if (n.startsWith("Km")) return " km"; if (n.includes("cada 100 hab")) return " c/100 hab."; if (n.includes("cada 1.000")) return " c/1.000 hab."; if (n.includes("(m,") || n.includes("(m)")) return " m"; return ""; };
+  if (n.startsWith("Km")) return " km"; if (n.includes("cada 100 hab")) return " c/100 hab."; if (n.includes("cada 1.000")) return " c/1.000 hab.";
+  if (n.includes("(m,") || n.includes("(m)")) return " m"; return ""; };
 const fmt = v => v == null ? "-" : typeof v === "string" ? v : (Math.round(v * 10) / 10).toLocaleString("es-AR");
 function quintiles(k) {
   const v = D.features.map(f => f.properties[k]).filter(x => x != null).sort((a, b) => a - b);
   const c = [0.2, 0.4, 0.6, 0.8].map(q => v[Math.floor(q * (v.length - 1))]);
-  // sin cortes repetidos ni por debajo del minimo (por ejemplo, muchos radios en 0%)
   return [...new Set(c)].filter(x => x > v[0]);
 }
 function pal() { const m = IND.find(x => x[0] === selI.value)[2]; return m === true ? PAL_MALO : m === false ? PAL_BUENO : PAL_NEUTRO; }
 function color(v) {
   if (v == null) return "#ffffff";
-  if (esCat()) { const i = cats.indexOf(v); return (CATCOLS[selI.value] || CATCOL)[i] || "#cccccc"; }
+  if (esCat()) { const i = cats.indexOf(v); return (CATCOLS[selI.value] ? CATCOLS[selI.value][CATORD[selI.value].indexOf(v)] : CATCOL[i]) || "#cccccc"; }
   const p = pal(), n = cortes.length; let i = 0; while (i < n && v > cortes[i]) i++;
   return p[Math.round(i * (p.length - 1) / Math.max(n, 1))];
 }
 function ficha(p) {
-  let h = `<div class="ficha"><b>Radio ${p.radio}</b><br>${p.loc} - Municipio ${p.mun || "-"} - Dpto. ${p.dep}<table>`;
+  const an = selA.value === "10" ? "2010" : "2022";
+  let h = `<div class="ficha"><b>Radio ${p.radio}</b> <span style="color:#888">censo ${an}</span><br>${p.loc}${p.mun ? " - Municipio " + p.mun : ""} - Dpto. ${p.dep}<table>`;
   h += `<tr><td>Poblacion</td><td>${fmt(p.pob)}</td></tr><tr><td>Hogares</td><td>${fmt(p.hog)}</td></tr>`;
   let g0 = "";
-  IND.forEach(([k, n, m, g]) => { if (m === "cat") return; if (g !== g0) { h += `<tr><td colspan=2 style="padding-top:6px"><b>${g}</b></td></tr>`; g0 = g; }
+  IND.forEach(([k, n, m, g]) => { if (m === "cat" || !(k in p)) return; if (g !== g0) { h += `<tr><td colspan=2 style="padding-top:6px"><b>${g}</b></td></tr>`; g0 = g; }
     h += `<tr><td>${n}</td><td>${fmt(p[k])}${p[k] == null ? "" : UNIDAD(k)}</td></tr>`; });
-  if (p.tipologia) h += `<tr><td colspan=2 style="padding-top:6px"><b>Tipologia:</b> ${p.tipologia}</td></tr>`;
-  if (p.categoria && p.categoria !== "resto") h += `<tr><td colspan=2><i>${p.categoria}</i></td></tr>`;
+  const tx = [["tipologia", "Tipologia"], ["zona_det", "Zona"], ["lisa", "Bolsones (LISA)"], ["categoria", "Oferta publica"], ["eco_cat", "Empleo y NBI"]];
+  tx.forEach(([k, n]) => { if (p[k] && p[k] !== "resto" && p[k] !== "no significativo") h += `<tr><td colspan=2><b>${n}:</b> ${p[k]}</td></tr>`; });
   return h + "</table></div>";
 }
 function dibujar() {
@@ -99,28 +164,79 @@ function dibujar() {
   if (capa) map.removeLayer(capa);
   const filtro = f => (!selD.value || f.properties.dep === selD.value) && (!selL.value || f.properties.loc === selL.value);
   capa = L.geoJSON(D, {filter: filtro, style: f => ({fillColor: color(f.properties[k]), fillOpacity: .62, color: "#555", weight: .35}),
-    onEachFeature: (f, l) => l.bindPopup(ficha(f.properties), {maxWidth: 320, maxHeight: 320})}).addTo(map);
+    onEachFeature: (f, l) => { l.bindPopup(ficha(f.properties), {maxWidth: 330, maxHeight: 340});
+      l.bindTooltip(String(f.properties.radio).slice(-5), {permanent: true, direction: "center", className: "num"}); }}).addTo(map);
+  numeros();
   if (ley) map.removeControl(ley);
   ley = L.control({position: "bottomright"});
   ley.onAdd = () => { const d = L.DomUtil.create("div", "leyenda"); const tit = "<b>" + IND.find(x => x[0] === k)[1] + "</b><br>";
     if (esCat()) { d.innerHTML = tit + cats.map(c => `<i style="background:${color(c)}"></i>${c}`).join("<br>"); return d; }
     const p = pal(), c = cortes, n = c.length, vmin = Math.min(...D.features.map(f => f.properties[k]).filter(x => x != null));
-    const r = [];
-    const u = UNIDAD(k);
+    const r = [], u = UNIDAD(k);
     for (let i = 0; i <= n; i++) r.push([(i === 0 ? fmt(vmin) + " a " + fmt(c[0]) : i === n ? "mas de " + fmt(c[n - 1]) : fmt(c[i - 1]) + " a " + fmt(c[i])) + u,
                                          p[Math.round(i * (p.length - 1) / Math.max(n, 1))]]);
     if (!n) r.splice(0, r.length, [fmt(vmin), p[0]]);
-    d.innerHTML = tit + r.map(([t, col]) => `<i style="background:${col}"></i>${t}`).join("<br>"); return d; };
+    d.innerHTML = tit + r.map(([t, col]) => `<i style="background:${col}"></i>${t}`).join("<br>") +
+      `<div style="color:#888;margin-top:3px">Censo ${selA.value === "10" ? "2010" : "2022"} · quintiles de la provincia</div>`; return d; };
   ley.addTo(map);
+  if (pest === "sel") panel();
 }
+function numeros() { if (!capa) return; const ver = chN.checked && map.getZoom() >= 13;
+  capa.eachLayer(l => ver ? l.openTooltip() : l.closeTooltip()); }
+map.on("zoomend", numeros); chN.onchange = numeros;
 function encuadrar() { if (capa && capa.getLayers().length) map.fitBounds(capa.getBounds(), {padding: [10, 10]}); }
+function cargarLocs() { selL.length = 1;
+  if (selD.value) [...new Set(D.features.filter(f => f.properties.dep === selD.value).map(f => f.properties.loc))].sort().forEach(l => selL.add(new Option(l, l))); }
 selI.onchange = dibujar;
-selD.onchange = () => { selL.length = 1;
-  [...new Set(D.features.filter(f => f.properties.dep === selD.value).map(f => f.properties.loc))].sort()
-    .forEach(l => selL.add(new Option(l, l)));
-  dibujar(); encuadrar(); };
+selD.onchange = () => { cargarLocs(); dibujar(); encuadrar(); };
 selL.onchange = () => { dibujar(); encuadrar(); };
-fetch("radios.json").then(r => r.json()).then(j => { D = j;
+selA.onchange = () => { const l = selL.value; opciones(); cambiarAnio().then(() => { cargarLocs(); if ([...selL.options].some(o => o.value === l)) selL.value = l; dibujar(); }); };
+function cambiarAnio() {
+  if (selA.value === "22") { D = D22; return Promise.resolve(); }
+  if (D10) { D = D10; return Promise.resolve(); }
+  return fetch("radios2010.json").then(r => r.json()).then(j => { D10 = D = j; });
+}
+// ---------------------------------------------------------------- panel de tablas
+const pan = document.getElementById("panel"), cont = document.getElementById("cont");
+document.getElementById("bTab").onclick = () => { pan.classList.toggle("abierto"); document.getElementById("bTab").classList.toggle("on"); panel(); setTimeout(() => map.invalidateSize(), 250); };
+document.querySelectorAll("#panel .pest button").forEach(b => b.onclick = () => {
+  if (b.dataset.p === "x") { pan.classList.remove("abierto"); document.getElementById("bTab").classList.remove("on"); setTimeout(() => map.invalidateSize(), 250); return; }
+  pest = b.dataset.p; document.querySelectorAll("#panel .pest button").forEach(x => x.classList.toggle("on", x === b)); panel(); });
+const PIE = `<div class="pie-tabla">Fuentes: INDEC (censos 2010 y 2022), CEP XXI, BCRA, Overture Maps, OpenStreetMap, REFES, Ministerio de Educacion.<br>
+  Elaboracion: <b style="color:var(--azul);font-family:Georgia,serif">Lic. Santiago Martínez Soler</b></div>`;
+function filasFicha(o, g0) { let h = g0 ? `<tr class="g"><td colspan=2>${g0}</td></tr>` : "", ga = g0;
+  Object.entries(o).forEach(([k, v]) => { const m = k.match(/^(Migracion|Escuelas|Salud): (.*)$/);
+    if (m && m[1] !== ga) { h += `<tr class="g"><td colspan=2>${m[1] === "Migracion" ? "Migración" : m[1]}</td></tr>`; ga = m[1]; }
+    h += `<tr><td>${m ? m[2] : k}</td><td>${fmt(v)}</td></tr>`; }); return h; }
+function panel() {
+  if (!pan.classList.contains("abierto") || !RES) return;
+  if (pest === "sel") {
+    let h = "";
+    if (selL.value && RES.loc[selL.value]) h += `<h3>${selL.value}</h3><p class="ayuda">Ciudad: pobreza estructural, segregacion, expansion, riesgo y migracion de su municipio.</p><table class="t ficha-t">${filasFicha(RES.loc[selL.value], "Ciudad")}</table><br>`;
+    if (selD.value && RES.dep[selD.value]) h += `<h3>Departamento ${selD.value}</h3><table class="t ficha-t">${filasFicha(RES.dep[selD.value], "Economía")}</table>`;
+    if (!h) h = `<h3>Elegí un departamento o una ciudad</h3><p class="ayuda">Arriba, en los selectores. Acá aparece su ficha; en las otras pestañas, la comparación entre todos los departamentos y las 44 ciudades. Tocá un encabezado para ordenar.</p>`;
+    cont.innerHTML = h + PIE; return;
+  }
+  const T = RES.tablas[pest], o = orden[pest] || {c: 0, d: 1};
+  const filas = [...T.filas].sort((a, b) => { const x = a[o.c], y = b[o.c];
+    if (x == null) return 1; if (y == null) return -1; return (typeof x === "string" ? x.localeCompare(y) : x - y) * o.d; });
+  const mx = T.cols.map((_, j) => Math.max(...T.filas.map(f => typeof f[j] === "number" ? f[j] : 0)));
+  const marca = pest === "Departamentos" ? selD.value : selL.value;
+  let h = `<h3>${pest === "Departamentos" ? "Los 25 departamentos" : "Las 44 ciudades"}</h3><p class="ayuda">Tocá un encabezado para ordenar; tocá una fila para verla en el mapa.</p><table class="t"><tr>` +
+    T.cols.map((c, j) => `<th data-j="${j}">${c} <span class="fl">${o.c === j ? (o.d > 0 ? "▲" : "▼") : ""}</span></th>`).join("") + "</tr>";
+  filas.forEach(f => { h += `<tr data-n="${f[0]}" data-d="${f[1]}" class="${f[0] === marca ? "sel" : ""}">` + f.map((v, j) => {
+    const bar = j > 0 && typeof v === "number" && mx[j] > 0 && T.cols[j].includes("%") ? `<span class="barra" style="width:${Math.round(22 * v / mx[j])}px"></span>` : "";
+    return `<td>${fmt(v)}${bar}</td>`; }).join("") + "</tr>"; });
+  cont.innerHTML = h + "</table>" + PIE;
+  cont.querySelectorAll("th").forEach(th => th.onclick = () => { const j = +th.dataset.j;
+    orden[pest] = {c: j, d: o.c === j ? -o.d : (j === 0 ? 1 : -1)}; panel(); });
+  cont.querySelectorAll("tr[data-n]").forEach(tr => tr.onclick = () => {
+    if (pest === "Departamentos") { selD.value = tr.dataset.n; cargarLocs(); }
+    else { selD.value = tr.dataset.d; cargarLocs(); selL.value = tr.dataset.n; }
+    dibujar(); encuadrar(); panel(); });
+}
+opciones();
+Promise.all([fetch("radios.json").then(r => r.json()), fetch("resumen.json").then(r => r.json())]).then(([j, r]) => { D22 = D = j; RES = r;
   [...new Set(D.features.map(f => f.properties.dep))].sort().forEach(d => selD.add(new Option(d, d)));
   dibujar(); });
 </script></body></html>

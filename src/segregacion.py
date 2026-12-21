@@ -88,6 +88,8 @@ for _, a in AU.iterrows():
         mapas[(a.codloc, anio)] = gg
 T = pd.DataFrame(filas)
 T.round(3).to_csv("salidas/provincias/18/Segregacion_areas_urbanas_2010_2022.csv", index=False)
+pd.concat([g[["radio", "lisa"]].assign(anio=an, codloc=cl) for (cl, an), g in mapas.items()]).to_csv(
+    "salidas/provincias/18/Segregacion_radios_2010_2022.csv", index=False)
 W = T.pivot_table(index=["dpto", "localidad"], columns="anio",
                   values=["pct_nbi", "disimilitud", "moran_I", "pct_nbi_en_bolsones"], sort=False)
 print(W.round(1).to_string())

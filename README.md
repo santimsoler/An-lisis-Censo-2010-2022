@@ -8,7 +8,12 @@ La misma metodología, con el código preparado para cualquier provincia, está 
 
 ## Cómo ver los resultados
 
-- **Visor interactivo:** https://santimsoler.github.io/An-lisis-Censo-2010-2022/visor/ — los 1.974 radios 2022 de la provincia con 36 indicadores (población, vivienda, educación, trabajo, salud y protección social, territorio y tipologías). Se elige departamento y localidad, y tocando un radio se ve su ficha completa.
+- **Visor interactivo:** https://santimsoler.github.io/An-lisis-Censo-2010-2022/visor/
+  - **Censo 2022 y censo 2010:** se cambia de censo arriba; cada uno con su propia geografía de radios. 2022 tiene 51 indicadores; 2010, 16: los comparables (NBI, hacinamiento, agua, cloaca, computadora, secundario, desocupación, inactividad, edades, densidad, bolsones y zonas) y el crecimiento de población y hogares 2010-2022 de la ciudad principal de cada departamento.
+  - **Grupos de indicadores:** población, hogares y vivienda, educación, trabajo (informalidad, inactividad 18-64 y 25-54, ocho ramas), salud y protección, migración (llegados en los últimos 5 años, de otra provincia, del exterior, nacidos fuera de Corrientes), economía (empleo formal privado cercano y comercios), territorio (altura sobre el agua y construcciones expuestas) y tipologías (tipología social, NBI alto lejos de la oferta pública, bolsones de pobreza LISA, NBI alto con poco empleo formal cerca y zona de la ciudad desde la plaza principal).
+  - **Capas de puntos:** escuelas primarias y secundarias, centros de salud públicos y empresas formales del CEP XXI (por tamaño), además de ríos, rutas, calles, nombres de localidades y tres mapas base.
+  - **Número de radio:** se muestra sobre el mapa desde zoom 13, como en los planos.
+  - **Tablas:** el botón "Tablas" abre la ficha del departamento y de la ciudad elegidos (economía, migración, acceso a escuelas y salud, segregación, expansión y riesgo) y dos tablas comparativas que se ordenan tocando el encabezado: los 25 departamentos y las 44 ciudades. Tocando una fila, el mapa va a ese lugar.
 - **Atlas en PDF:** `atlas/<departamento>/` (por ejemplo `atlas/esquina/`), `atlas/goya/` y `atlas/provincias/18/` para el total provincial.
 - **Tablas:** `salidas/<departamento>/` y `salidas/provincias/18/`.
 
@@ -24,7 +29,7 @@ Cada atlas tiene primero las páginas del departamento entero y después las de 
 | `Mapas_<dpto>_comparados_2010_2022.pdf` | 2010 y 2022 lado a lado, con la misma escala |
 | `Atlas_social_<dpto>.pdf` | Informalidad, ramas de actividad, jubilaciones, cobertura de salud, privación, tenencia, internet, maternidad adolescente, crecimiento y tipología de radios |
 | `Atlas_escolar_<dpto>_2022.pdf` | Distancia por calles a la primaria y a la secundaria, y no asistencia |
-| `Fichas_municipales_<dpto>.pdf` | Una página por municipio: indicadores 2010 y 2022, variación, su área urbana, el departamento y la provincia |
+| `Fichas_municipales_<dpto>.pdf` | Una página por municipio: indicadores 2010 y 2022, variación, empleo formal y comercios 2022, su área urbana, el departamento y la provincia |
 | `Planos_radios_<dpto>_2022.pdf` | Plano de cada ciudad con el número de cada radio sobre las calles y la tabla de valores por radio |
 | `Segregacion_<dpto>.pdf` | Segregación de la pobreza estructural 2010 y 2022: disimilitud, Moran y bolsones |
 | `Carencias_y_oferta_<dpto>.pdf` | Radios con NBI alto lejos de un centro de salud público o de una secundaria |
@@ -129,7 +134,7 @@ NBI_HOGAR=1 python src/replica_wisconsin.py 2010
 NBI_HOGAR=1 python src/replica_wisconsin.py 2022
 # tablas provinciales
 python src/resumen_provincia.py && python src/social_provincia.py
-python src/fichas_municipales.py && python src/segregacion.py && python src/migracion_localidades.py
+python src/fichas_municipales.py && python src/segregacion.py && python src/migracion_localidades.py   # segregacion.py tambien deja los bolsones por radio
 python src/salud_ubicada.py && python src/carencia_oferta.py && python src/riesgo_expansion.py
 python src/centros_urbanos.py
 python src/economia.py                                     # tabla por departamento, indicadores por radio y Economia_<dpto>.pdf
@@ -149,5 +154,6 @@ python src/visor_web.py
 - `src/`: scripts. `config.py` define los departamentos (se cargan solos de `data/provincias/18/departamentos.csv`); `areas.py`, las áreas urbanas.
 - `data/provincias/18/`: insumos provinciales (cartografía, REDATAM 2010, escuelas, salud, construcciones, OpenStreetMap, satélite, áreas urbanas y centros).
 - `data/<departamento>/`: OpenStreetMap de cada departamento; `data/goya/`, los insumos propios de Goya.
-- `salidas/`: tablas. `atlas/`: PDF. `docs/visor/`: visor web.
+- `salidas/`: tablas. `atlas/`: PDF.
+- `docs/visor/`: visor web (`index.html`; `radios.json` y `radios2010.json` con los indicadores por radio; `puntos.json` con escuelas, salud y empresas; `resumen.json` con las fichas y tablas; `contexto.json` con ríos, rutas, calles y localidades). Lo arma `src/visor_web.py` y necesita antes las salidas de `economia.py`, `segregacion.py`, `riesgo_expansion.py`, `carencia_oferta.py` y `analisis_social.py` de cada departamento.
 - `colab/`: celdas de Google Colab para bajar lo que no se descarga directamente.
