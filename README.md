@@ -59,7 +59,7 @@ Para sumar un municipio: agregar su entrada en `src/config.py`, correr las celda
 | 2022, comparable con 2010 | `mapas_wisconsin.py 2022` | Censo 2022 llevado a la geografía 2010 y con los cortes de Wisconsin |
 | 2022, método nuevo | `mapas_goya.py 2022` | Geografía 2022 propia y NBI oficial del INDEC |
 
-**Inactividad:** las versiones mejoradas traen los dos criterios: 18 a 64 años (toda la edad de trabajar) y 25 a 54 (la franja de Wisconsin), cada uno en total, mujeres, varones y densidad. La versión Wisconsin conserva solo su definición para poder compararla con el estudio. En 2010, la franja 18 a 64 sale por ahora de la muestra del cuestionario ampliado (solo radios de la ciudad) hasta bajar la tabla del censo completo del REDATAM.
+**Inactividad:** las versiones mejoradas traen los dos criterios: 18 a 64 años (toda la edad de trabajar) y 25 a 54 (la franja de Wisconsin), cada uno en total, mujeres, varones y densidad. La versión Wisconsin conserva solo su definición para poder compararla con el estudio. En 2010 las dos franjas salen del censo completo (REDATAM). En el departamento Goya la inactividad de 18 a 64 es 34,9% (mujeres 49,5%, varones 18,7%). La muestra del cuestionario ampliado da 41,1%: la diferencia de unos 6 puntos se repite en 25 a 54 (29,9% contra 35,7%), así que viene de cómo cada cuestionario clasifica la actividad. Para 2010 se usa el censo completo.
 
 ## Ampliaciones
 
@@ -112,7 +112,7 @@ Las tablas están en `salidas/goya/` y los atlas en PDF, en `atlas/goya/`:
 |---|---|
 | `Atlas_2010_metodo_Wisconsin.pdf` | 2010 con el método del estudio (99 páginas) |
 | `Atlas_2022_comparable_2010.pdf` | 2022 en la geografía y con los cortes de 2010 (88 páginas) |
-| `Atlas_2010_metodo_mejorado.pdf` | 2010 por radio, método mejorado (112 páginas; inactividad 18-64 de la muestra y 25-54 del censo completo) |
+| `Atlas_2010_metodo_mejorado.pdf` | 2010 por radio, método mejorado (112 páginas; inactividad 18-64 y 25-54 del censo completo) |
 | `Atlas_2022_metodo_nuevo.pdf` | 2022 por radio, método nuevo, inactividad 18-64 y 25-54 (94 páginas) |
 | `Comparacion_mapas_Wisconsin_vs_replica_2010.pdf` | Mapas del estudio al lado de la réplica |
 | `Mapas_Goya_comparados_2010_2022.pdf` | 2010 y 2022 lado a lado, misma escala |
