@@ -3,6 +3,7 @@ nombres de columnas que replica_wisconsin.py, para usarla en los mapas y tablas.
 import os
 import sys
 import pandas as pd
+import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from leer_redatam import leer_todo
 from config import M, SAL, DATA, NAC   # municipio elegido (variable de entorno MUNICIPIO)
@@ -12,7 +13,8 @@ CARPETA = sys.argv[1] if len(sys.argv) > 1 else f"{DATA}/redatam2010"
 SALIDA = sys.argv[2] if len(sys.argv) > 2 else f"{SAL}/radios2010_completo.csv"
 T = leer_todo(CARPETA)
 R = pd.DataFrame(index=T["sexo"].index)
-c = lambda n, col: T[n][col].reindex(R.index).fillna(0)
+# tabla que todavia no se bajo: queda vacia (NaN) y el mapa de ese indicador se omite
+c = lambda n, col: T[n][col].reindex(R.index).fillna(0) if n in T else pd.Series(np.nan, index=R.index)
 tot = lambda n: c(n, "Total")
 R["pob"], R["varones"], R["mujeres"] = tot("sexo"), c("sexo", "Varón"), c("sexo", "Mujer")
 R["p0_14"], R["p60m"] = tot("pob_0a14"), tot("pob_60mas")
