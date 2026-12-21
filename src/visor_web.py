@@ -422,7 +422,7 @@ h3{margin:4px 0 10px;font-size:15px;color:var(--azul)}
 </style></head><body><div id="app">
 <header><h1>Corrientes<small>atlas censal 2010 - 2022</small></h1>
 <select id="anio"><option value="22">Censo 2022</option><option value="10">Censo 2010</option></select>
-<select id="ind"></select><select id="dep"><option value="">Toda la provincia</option></select>
+<select id="tema" title="Tema"></select><select id="ind" title="Indicador"></select><select id="dep"><option value="">Toda la provincia</option></select>
 <select id="loc"><option value="">Todas las localidades</option></select>
 <label class="chk"><input type="checkbox" id="nums"> N.º de radio</label>
 <button class="btn" id="bTab">Tablas</button></header>
@@ -476,15 +476,26 @@ fetch("puntos.json").then(r => r.json()).then(P => {
     .bindPopup(`<b>Empresa formal</b><br>${e.a}<br>Empleados: ${TR[e.t]}<br><span style="font-size:11px;color:#666">CEP XXI 2022, ubicacion aproximada</span>`))),
     "<span style='color:#33a02c'>●</span> Empresas formales (CEP XXI)");
 });
-const selA = document.getElementById("anio"), selI = document.getElementById("ind"), selD = document.getElementById("dep"), selL = document.getElementById("loc"),
+const selT = document.getElementById("tema"), selA = document.getElementById("anio"), selI = document.getElementById("ind"), selD = document.getElementById("dep"), selL = document.getElementById("loc"),
       chN = document.getElementById("nums");
-function opciones() {
-  const prev = selI.value; selI.length = 0; const grupos = {};
-  IND.filter(x => selA.value === "10" ? x[4] !== "22" : x[4] !== "10").forEach(([k, n, m, g]) => {
-    if (!grupos[g]) { grupos[g] = document.createElement("optgroup"); grupos[g].label = g; selI.appendChild(grupos[g]); }
-    grupos[g].appendChild(new Option(n, k)); });
-  selI.value = [...selI.options].some(o => o.value === prev) ? prev : "nbi";
+const TEMAS = {"Poblacion": "Población", "Hogares y vivienda": "Hogares y vivienda", "Educacion": "Educación", "Trabajo": "Trabajo",
+  "Salud y proteccion": "Salud y protección", "Migracion": "Migración", "Economia": "Economía", "Territorio": "Territorio y riesgo hídrico",
+  "Tipologias": "Tipologías y segregación"};
+const disp = () => IND.filter(x => selA.value === "10" ? x[4] !== "22" : x[4] !== "10");
+function temas() {
+  const prev = selT.value; selT.length = 0;
+  [...new Set(disp().map(x => x[3]))].forEach(g => selT.add(new Option(TEMAS[g] || g, g)));
+  selT.value = [...selT.options].some(o => o.value === prev) ? prev : "Hogares y vivienda";
 }
+function opciones() {
+  const prev = selI.value; temas(); llenarInd(prev);
+}
+function llenarInd(prev) {
+  selI.length = 0;
+  disp().filter(x => x[3] === selT.value).forEach(([k, n]) => selI.add(new Option(n, k)));
+  if ([...selI.options].some(o => o.value === prev)) selI.value = prev;
+}
+selT.onchange = () => { llenarInd(); dibujar(); };
 const CATCOL = ["#1a9850", "#91cf60", "#fee08b", "#fc8d59", "#d73027", "#7f0000", "#4575b4", "#999999"];
 const CATORD = {"categoria": ["NBI alto, lejos de salud y de secundaria", "NBI alto, lejos de salud", "NBI alto, lejos de secundaria", "NBI alto, con oferta cerca", "resto"],
   "lisa": ["alto-alto (bolson)", "alto rodeado de bajo", "bajo rodeado de alto", "bajo-bajo", "no significativo"],
