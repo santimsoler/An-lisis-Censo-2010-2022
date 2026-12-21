@@ -29,6 +29,7 @@ Cada atlas tiene primero las páginas del departamento entero y después las de 
 | `Segregacion_<dpto>.pdf` | Segregación de la pobreza estructural 2010 y 2022: disimilitud, Moran y bolsones |
 | `Carencias_y_oferta_<dpto>.pdf` | Radios con NBI alto lejos de un centro de salud público o de una secundaria |
 | `Riesgo_hidrico_y_expansion_<dpto>.pdf` | Altura sobre el nivel del agua y crecimiento de la mancha urbana 2010-2020 |
+| `Economia_<dpto>.pdf` | Empleo privado registrado, empresas y exportadoras, ramas, depósitos y préstamos (índice provincia = 100); por ciudad, empleo formal cercano, comercios y servicios, y radios con NBI alto y poco empleo cerca |
 
 Para el total provincial (`atlas/provincias/18/`): las cuatro versiones del atlas por radio, el atlas por departamento, las fichas de los 74 municipios y la segregación de las 44 ciudades.
 
@@ -78,6 +79,7 @@ Además de lo anterior, Goya tiene:
 - **Carencias y oferta:** en las 44 ciudades, 878 hogares con NBI viven en radios con NBI alto lejos de un centro de salud y de una secundaria, y otros 2.114 lejos de una secundaria.
 - **Migración:** entre 2005 y 2010, 62.700 personas dejaron su municipio (48.300 a otra provincia), en general la mitad o más de entre 15 y 34 años; los destinos principales fueron Buenos Aires, Santa Fe, Córdoba y Entre Ríos. Entre 2017 y 2022, 28.300 personas dejaron Corrientes por otra provincia.
 - **Crecimiento urbano:** las manchas urbanas de las 44 ciudades pasaron de 214 a 225 km² entre 2010 y 2020 (el satélite subestima los barrios de casas bajas y dispersas).
+- **Economía (2022):** hay 11 empleos privados registrados cada 100 habitantes de 18 a 64 en la provincia (CEP XXI). Los departamentos con más son Santo Tomé (20,3), Ituzaingó (16,9) y Capital (14,1); los que menos, San Luis del Palmar (1,7), Empedrado (2,5) y Lavalle (3,1). Goya tiene 7,6. El BCRA publica depósitos y préstamos solo de 10 departamentos; en depósitos por habitante, Capital estaba en 156 (provincia = 100) en 2022 y Goya en 112; en septiembre de 2026 Goya aparece en 217, un salto que se repite en los tres trimestres de 2026.
 - **Riesgo hídrico:** Concepción del Yaguareté Corá tiene más de la mitad de sus construcciones a menos de 5 m sobre el agua cercana; le siguen 9 de Julio, Loreto y San Cosme.
 
 ## Notas metodológicas
@@ -114,6 +116,7 @@ Además de lo anterior, Goya tiene:
 - **Salud:** REFES del Ministerio de Salud, solo efectores públicos.
 - **Construcciones:** Overture Maps.
 - **Satélite:** Copernicus DEM, JRC Global Surface Water y JRC GHSL.
+- **Economía:** establecimientos productivos y empleo por departamento y rama del CEP XXI (Ministerio de Economía, 2022; ubicación redondeada a unos 100 m y empleo por tramo, escalado al total oficial de cada departamento); depósitos y préstamos por localidad del BCRA (2010, 2022 y 2026, último trimestre publicado); comercios y servicios de Overture Maps (lugares con confianza de 0,5 o más). Están en `data/provincias/18/economia/`.
 - Las celdas de `colab/` bajan lo que no se puede descargar directamente.
 
 ## Orden de ejecución
@@ -129,6 +132,7 @@ python src/resumen_provincia.py && python src/social_provincia.py
 python src/fichas_municipales.py && python src/segregacion.py && python src/migracion_localidades.py
 python src/salud_ubicada.py && python src/carencia_oferta.py && python src/riesgo_expansion.py
 python src/centros_urbanos.py
+python src/economia.py                                     # tabla por departamento, indicadores por radio y Economia_<dpto>.pdf
 # cada departamento
 MUNICIPIO=<dpto> python src/accesibilidad_escolar.py
 MUNICIPIO=<dpto> python src/analisis_social.py

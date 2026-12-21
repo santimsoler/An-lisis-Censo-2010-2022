@@ -1,0 +1,17 @@
+[
+ {
+  "dataset": "Asistencia de Emergencia al Trabajo y la Producción (ATP)",
+  "recurso": "Cantidad de firmas empleadoras que obtuvieron al menos un ATP",
+  "url": "https://datos.produccion.gob.ar/dataset/eb540680-66a2-47d4-9508-d54f7ff5a4dd/resource/3fbe3800-2ac6-4f87-ab05-b7be5fe9a0d3/download/cant-empleadoras-sector-sede.csv"
+ },
+ {
+  "dataset": "Asistencia de Emergencia al Trabajo y la Producción (ATP)",
+  "recurso": "Cantidad de puestos de trabajo en los que se pagó al menos un ATP",
+  "url": "https://datos.produccion.gob.ar/dataset/eb540680-66a2-47d4-9508-d54f7ff5a4dd/resource/05da7fd9-4459-4ae4-90b9-f7c30fcac1f0/download/cant-personas-sector-sede.csv"
+ },
+ {
+  "dataset": "Asistencia de Emergencia al Trabajo y la Producción (ATP)",
+  "recurso": "Monto en pesos abonado a las empresas de un determinado sector en un determinado partido/departamento",
+  "url": "https://datos.produccion.gob.ar/dataset/eb540680-66a2-47d4-9508-d54f7ff5a4dd/resource/5605b3f0-ced6-4765-9942-031cfb1a5c83/download/monto-sector-sede.csv"
+ }
+]

@@ -73,6 +73,8 @@ car = pd.read_csv(f"{S}/Carencias_y_oferta_radios_2022.csv")[["radio", "categori
 I = I.merge(car, on="radio", how="left")
 rh = pd.read_csv(f"{S}/Riesgo_hidrico_radios_2022.csv")[["radio", "alt_media", "pct_expuesta"]]
 I = I.merge(rh.rename(columns={"alt_media": "altura", "pct_expuesta": "expuesta"}).round(1), on="radio", how="left")
+eco = pd.read_csv(f"{S}/Economia_radios_2022.csv")[["radio", "empleo_cercano_100", "comercios_1000hab"]]
+I = I.merge(eco.rename(columns={"empleo_cercano_100": "empleo_cerca", "comercios_1000hab": "comercios"}).round(1), on="radio", how="left")
 G = gpd.read_file("data/provincias/18/cartografia/radios2022_ctes.shp").to_crs(22185)
 G["radio"] = pd.to_numeric(G.LINK, errors="coerce")
 G = G[["radio", "geometry"]].merge(I, on="radio")
@@ -181,6 +183,8 @@ IND = [  # grupo, clave, nombre, mayor es peor (None: neutro; "cat": categorias)
     ("Salud y proteccion", "km_salud", "Km en linea recta al centro de salud publico", True),
     ("Salud y proteccion", "jub", "65+ que cobra jubilacion o pension (%)", False),
     ("Salud y proteccion", "madres", "Madres de 15 a 19 anos (% de las mujeres)", True),
+    ("Economia", "empleo_cerca", "Empleo formal privado a menos de 1,5 km cada 100 hab. de 18 a 64", False),
+    ("Economia", "comercios", "Comercios y servicios cada 1.000 habitantes", False),
     ("Territorio", "altura", "Altura sobre el nivel del agua (m, areas urbanas)", False),
     ("Territorio", "expuesta", "Construcciones bajas o que estuvieron bajo agua (%)", True),
     ("Tipologias", "tipologia", "Tipologia social del radio (relativa al departamento)", "cat"),
@@ -254,7 +258,7 @@ const esCat = () => IND.find(x => x[0] === selI.value)[2] === "cat";
 let cortes = [], capa = null, ley = null;
 const UNIDAD = k => { const n = IND.find(x => x[0] === k)[1];
   if (n.includes("(%") || n.includes("%)")) return " %"; if (n.includes("hab/km2")) return " hab/km²";
-  if (n.startsWith("Km")) return " km"; if (n.includes("(m,") || n.includes("(m)")) return " m"; return ""; };
+  if (n.startsWith("Km")) return " km"; if (n.includes("cada 100 hab")) return " c/100 hab."; if (n.includes("cada 1.000")) return " c/1.000 hab."; if (n.includes("(m,") || n.includes("(m)")) return " m"; return ""; };
 const fmt = v => v == null ? "-" : typeof v === "string" ? v : (Math.round(v * 10) / 10).toLocaleString("es-AR");
 function quintiles(k) {
   const v = D.features.map(f => f.properties[k]).filter(x => x != null).sort((a, b) => a - b);

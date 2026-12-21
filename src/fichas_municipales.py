@@ -36,6 +36,9 @@ R22 = R22[R22.prov == 18].merge(pd.read_csv(f"{S}/social_radios2022.csv").drop(c
 V = pd.read_parquet(f"{S}/viviendas_municipio_2022.parquet")
 may = lambda col: (V.groupby(["redcoden", col]).totpobv.sum().reset_index()
                    .sort_values("totpobv").groupby("redcoden").tail(1).set_index("redcoden")[col])
+_eco = pd.read_csv(f"{S}/Economia_radios_2022.csv")[["radio", "empleo_en_radio", "comercios"]]
+R22 = R22.merge(_eco, on="radio", how="left")
+R22["comercios_x10"] = 10 * R22.comercios      # para que 100 * num / pob quede cada 1.000 habitantes
 R22["codgl"] = R22.radio.map(may("codgl"))
 R22["codloc"] = R22.radio.map(may("codloc"))
 AU = pd.read_csv("data/provincias/18/areas_urbanas.csv")
@@ -83,6 +86,8 @@ IND = [
     ("Solo censo 2022", "65 anos y mas que cobra jubilacion o pension", "p65m_jub", "p65m", "22"),
     ("Solo censo 2022", "Hogares sin internet", "h_sin_internet", "hogares", "22"),
     ("Solo censo 2022", "Madres de 15 a 19 anos (% de las mujeres)", "m15_19_madre", "m15_19", "22"),
+    ("Economia 2022", "Empleo formal privado (CEP XXI) cada 100 hab. de 18 a 64", "empleo_en_radio", "p18_64", "22"),
+    ("Economia 2022", "Comercios y servicios cada 1.000 habitantes", "comercios_x10", "pob", "22"),
 ]
 for R in (R10, R22):
     R["pea14m"] = R.ocup14m + R.desoc14m
