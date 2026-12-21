@@ -55,14 +55,13 @@ for e in el:
     filas.append((t.get("name"), lon, lat))
 SAL = gpd.GeoDataFrame(filas, columns=["nombre", "lon", "lat"], geometry=[Point(x, y) for _, x, y in filas], crs=4326).to_crs(CRS)
 SAL = SAL.drop_duplicates("nombre")   # nodo y edificio del mismo establecimiento
-# si ya estan los establecimientos del REFES ubicados por direccion (colab/corrientes_6), se usan esos
+# si esta la capa armada por salud_ubicada.py (REFES ubicado por direccion y validado, mas OSM sin repetidos), se usa esa
 F_REFES = "data/provincias/18/salud/refes_publicos_ubicados.csv"
 FUENTE = "OpenStreetMap"
 if os.path.exists(F_REFES):
     rf = pd.read_csv(F_REFES).dropna(subset=["lon", "lat"])
-    rf = rf[rf.lon.between(-60, -55) & rf.lat.between(-31, -27)]
     SAL = gpd.GeoDataFrame({"nombre": rf.ESTABLECIMIENTO_NOMBRE}, geometry=gpd.points_from_xy(rf.lon, rf.lat), crs=4326).to_crs(CRS)
-    FUENTE = "REFES (direccion)"
+    FUENTE = "REFES por direccion y OpenStreetMap"
 REFES = pd.read_csv("salidas/provincias/18/salud_establecimientos_ubicados.csv")
 print("centros de salud publicos ubicados con OSM:", len(SAL), "| publicos en REFES:", len(REFES))
 
