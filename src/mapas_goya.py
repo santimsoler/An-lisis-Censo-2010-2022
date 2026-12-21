@@ -26,6 +26,7 @@ SHP = sys.argv[2]
 OUT = os.environ.get("OUT", SAL)
 PDF = sys.argv[3] if len(sys.argv) > 3 else os.path.join(OUT, f"Mapas_{M['nombre']}_{ANIO}.pdf")
 RASTER = os.environ.get("RASTER", "") == "1"
+RASTER_DPTO = os.environ.get("RASTER_DPTO", "") == "1"   # solo las paginas del departamento como imagen
 COD = sys.argv[4] if len(sys.argv) > 4 else ("COD_2010" if ANIO == 2010 else "cod_indec")
 
 R = pd.read_csv(os.environ.get("RADIOS", os.path.join(NAC, f"radios{ANIO}.csv")))
@@ -176,7 +177,7 @@ def pagina(pdf, tit, sec, uni, sub, urbano, escala):
         G.dissolve().boundary.plot(ax=ax, color="black", linewidth=1.0, zorder=10)
         ax.set_xlim(xa, xb); ax.set_ylim(ya, yb)
     ax.set_axis_off()
-    if RASTER:      # el mapa va como imagen (los textos siguen siendo texto): el PDF pesa la decima parte
+    if RASTER or (RASTER_DPTO and escala == "departamento"):   # el mapa va como imagen (los textos siguen siendo texto)
         ax.set_rasterization_zorder(11.5)
     fig.suptitle(textwrap.fill(tit, 62) + f"\n{M['nombre']} - {escala} - Censo {ANIO}", fontsize=14, fontweight="bold", y=0.97)
     hand = [Patch(facecolor=c, edgecolor="#4d4d4d", label=f"{fmt(br[i])} a {fmt(br[i + 1])}") for i, c in enumerate(col)]
@@ -188,7 +189,7 @@ def pagina(pdf, tit, sec, uni, sub, urbano, escala):
     fig.legend(handles=hand, title=uni, loc="lower center", ncol=min(4, len(hand)), fontsize=9, title_fontsize=10,
                frameon=False, bbox_to_anchor=(0.5, 0.025))
     fig.text(0.04, 0.008, FUENTE + f" Seccion: {sec}.", fontsize=6.5, color="#444444")
-    pdf.savefig(fig, dpi=int(os.environ.get("RASTER_DPI", 130)) if RASTER else "figure"); plt.close(fig)
+    pdf.savefig(fig, dpi=int(os.environ.get("RASTER_DPI", 120)) if (RASTER or (RASTER_DPTO and escala == "departamento")) else "figure"); plt.close(fig)
     return True
 
 

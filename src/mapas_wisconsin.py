@@ -26,7 +26,7 @@ from shapely.geometry import box
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from capas_osm import fondo
-from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
+from config import M, SAL, DATA, NAC   # municipio elegido (variable de entorno MUNICIPIO)
 
 ANIO, ARCH, SHP10, PDF = int(sys.argv[1]), sys.argv[2], sys.argv[3], sys.argv[4]
 SHP22 = sys.argv[5] if len(sys.argv) > 5 else None
@@ -36,6 +36,7 @@ g = gpd.read_file(SHP10)
 g = g[g.COD_2010.str.startswith(str(M["dpto"]))].to_crs(22185)
 g["radio"] = pd.to_numeric(g.COD_2010)
 G10 = g.dissolve("radio").reset_index()[["radio", "geometry"]]
+G10["geometry"] = G10.geometry.simplify(float(os.environ.get("SIMPLIFICAR", "3")))   # metros: no se nota y el PDF pesa menos
 G10["frac"] = G10.radio // 100
 
 # ---------------------------------------------------------------- datos por radio (en la geografia 2010)
@@ -67,8 +68,20 @@ FRA = G10.dissolve("frac").reset_index()[["frac", "geometry"]].merge(
     R.assign(frac=R.radio // 100).drop(columns="radio").groupby("frac").sum().reset_index(), on="frac", how="left")
 FRA["km2"] = FRA.area / 1e6
 
-CIUDAD_FR = M["fracciones_ciudad_2010"]
-x0, y0, x1, y1 = FRA[FRA.frac.isin(CIUDAD_FR)].total_bounds
+CIUDAD_FR = M.get("fracciones_ciudad_2010")
+if not CIUDAD_FR:   # resto de los departamentos: fracciones 2010 con radios mayormente en la cabecera
+    _m = pd.read_csv(os.path.join(NAC, "radios2010.csv"))
+    _m = _m[(_m.radio // 10000 == M["dpto"]) & (_m.hogares > 0)]
+    _urb = _m[_m.h_en_cab / _m.hogares >= 0.5].radio
+    CIUDAD_FR = sorted((_urb // 100).unique().tolist())
+    CIUDAD_RAD = set(_urb)
+# paginas del departamento (zona rural) como imagen comprimida; las de la ciudad quedan en vectores (nitidas)
+RASTER_DPTO = os.environ.get("RASTER_DPTO", "") == "1"
+RASTER_CIUDAD = int(os.environ.get("RASTER_CIUDAD", 0))   # dpi de la imagen de la ciudad (0: todo en vectores)
+# cuadro de la ciudad: los radios de la cabecera (en Goya, sus fracciones urbanas, como en el estudio)
+# (sin los radios grandes de borde, que tienen la mayoria de sus hogares en la ciudad pero se extienden por el campo)
+x0, y0, x1, y1 = (RAD[RAD.radio.isin(CIUDAD_RAD) & (RAD.km2 < 3)].total_bounds if "CIUDAD_RAD" in globals()
+                  else FRA[FRA.frac.isin(CIUDAD_FR)].total_bounds)
 pad = 0.06 * max(x1 - x0, y1 - y0)
 CAJA = (x0 - pad, y0 - pad, x1 + pad, y1 + pad)
 LIMITE = FRA.union_all().buffer(500)
@@ -170,6 +183,10 @@ def pagina(pdf, sec, tit, v, D, cortes, uni, ciudad, por_fraccion):
     fc = [col[c] if np.isfinite(x) else (0.75, 0.75, 0.75, 1) for c, x in zip(k, v)]
     fig = plt.figure(figsize=(8.3, 11.7))
     ax = fig.add_axes([0.04, 0.09, 0.92, 0.77])
+    if ciudad:          # solo los poligonos que se ven: los radios rurales grandes y detallados no entran al PDF
+        vis = D.intersects(box(*CAJA)).to_numpy()
+        D = D[vis].copy(); fc = [c for c, m in zip(fc, vis) if m]
+        D["geometry"] = D.geometry.intersection(box(*CAJA).buffer(300))   # sin las partes fuera del cuadro
     D.plot(ax=ax, color=fc, edgecolor="none", zorder=1)
     if ciudad:
         ax.set_xlim(CAJA[0], CAJA[2]); ax.set_ylim(CAJA[1], CAJA[3])
@@ -184,7 +201,11 @@ def pagina(pdf, sec, tit, v, D, cortes, uni, ciudad, por_fraccion):
     ax.set_xlim(xa, xb); ax.set_ylim(ya, yb)
     ax.set_axis_off()
     unidad = "fraccion" if (por_fraccion or not ciudad) else "radio"
-    fig.suptitle(f"{tit}\nGoya - {'radio urbano' if ciudad else 'departamento'} - Censo {ANIO}",
+    if RASTER_DPTO and not ciudad:
+        ax.set_rasterization_zorder(11.5)
+    elif RASTER_CIUDAD and ciudad:      # ciudad: colores, agua y calles como imagen de alta resolucion; bordes y textos en vectores
+        ax.set_rasterization_zorder(8.5)
+    fig.suptitle(f"{tit}\n{M['nombre']} - {'radio urbano' if ciudad else 'departamento'} - Censo {ANIO}",
                  fontsize=13, fontweight="bold", y=0.975)
     lab = [f"Menos de {fmt(cortes[0])}"] + [f"{fmt(cortes[i])} - {fmt(cortes[i + 1])}" for i in range(n - 2)] + \
           [f"Mas de {fmt(cortes[-1])}"]
@@ -194,7 +215,7 @@ def pagina(pdf, sec, tit, v, D, cortes, uni, ciudad, por_fraccion):
     fig.legend(handles=hand, title=f"Censo {ANIO} - {uni} (por {unidad})", loc="lower center", ncol=3,
                fontsize=9, title_fontsize=9.5, frameon=False, bbox_to_anchor=(0.5, 0.025))
     fig.text(0.04, 0.006, "\n".join(textwrap.wrap(FUENTE, 150)), fontsize=6.3, color="#444444")
-    pdf.savefig(fig); plt.close(fig)
+    pdf.savefig(fig, dpi=120 if (RASTER_DPTO and not ciudad) else (RASTER_CIUDAD if (RASTER_CIUDAD and ciudad) else "figure")); plt.close(fig)
     return True
 
 

@@ -26,7 +26,9 @@ pad = 0.03 * (xb[2] - xb[0])
 CAJA_D = (xb[0] - pad, xb[1] - pad, xb[2] + pad, xb[3] + pad)
 from shapely.geometry import Point as _P
 _c = gpd.GeoSeries([_P(*M["centro"])], crs=4326).to_crs(R.crs).iloc[0]            # centro de Goya
-u = R[R.urbano.astype(bool) & (R.centroid.distance(_c) < 5000)].total_bounds          # radios urbanos de la ciudad
+_U = R[R.urbano.astype(bool)]                                                      # radios urbanos de la ciudad:
+_c = _U.centroid.iloc[int(np.argmin(_U.centroid.distance(_c).to_numpy()))]          # los cercanos al urbano mas
+u = _U[_U.centroid.distance(_c) < 5000].total_bounds                                # proximo al centro
 pu = 0.06 * max(u[2] - u[0], u[3] - u[1])
 CAJA_C = (u[0] - pu, u[1] - pu, u[2] + pu, u[3] + pu)
 FUENTE = ("Fuente: INDEC, Censo 2022 (microdatos); Ministerio de Educacion, Padron Oficial de Establecimientos 2026 "
@@ -68,19 +70,19 @@ epct = ["menos de 5", "5 a 10", "10 a 20", "20 a 30", "30 o mas"]
 SEC = [(lambda d: d.secundario.astype(bool), "^", "#08306b", "Escuela secundaria")]
 PRI = [(lambda d: d.primario.astype(bool), "o", "#00441b", "Escuela primaria")]
 
-with PdfPages(f"{OUT}/Atlas_escolar_Goya_2022.pdf") as pdf:
-    pagina(pdf, "Distancia a la escuela secundaria mas cercana", "Departamento Goya - por radio censal 2022",
+with PdfPages(f"{OUT}/Atlas_escolar_{M['nombre'].replace(' ', '_')}_2022.pdf") as pdf:
+    pagina(pdf, "Distancia a la escuela secundaria mas cercana", f"Departamento {M['nombre']} - por radio censal 2022",
            "km_sec", km, ekm, "OrRd", "departamento", SEC, "km por calles y caminos")
-    pagina(pdf, "Jovenes de 13 a 17 anos que no asisten a la escuela", "Departamento Goya - porcentaje por radio censal 2022",
+    pagina(pdf, "Jovenes de 13 a 17 anos que no asisten a la escuela", f"Departamento {M['nombre']} - porcentaje por radio censal 2022",
            "no_sec", pct, epct, "Reds", "departamento", SEC, "% de los jovenes de 13 a 17")
-    pagina(pdf, "Distancia a la escuela primaria mas cercana", "Departamento Goya - por radio censal 2022",
+    pagina(pdf, "Distancia a la escuela primaria mas cercana", f"Departamento {M['nombre']} - por radio censal 2022",
            "km_prim", km, ekm, "YlGn", "departamento", PRI, "km por calles y caminos")
-    pagina(pdf, "Distancia a la escuela secundaria mas cercana", "Ciudad de Goya - por radio censal 2022",
+    pagina(pdf, "Distancia a la escuela secundaria mas cercana", f"Ciudad de {M.get('cabecera', M['nombre'])} - por radio censal 2022",
            "km_sec", [0.5, 1, 1.5, 2, 3], ["hasta 0,5", "0,5 a 1", "1 a 1,5", "1,5 a 2", "2 a 3", "mas de 3"], "OrRd", "ciudad", SEC,
            "km por calles")
-    pagina(pdf, "Jovenes de 13 a 17 anos que no asisten a la escuela", "Ciudad de Goya - porcentaje por radio censal 2022",
+    pagina(pdf, "Jovenes de 13 a 17 anos que no asisten a la escuela", f"Ciudad de {M.get('cabecera', M['nombre'])} - porcentaje por radio censal 2022",
            "no_sec", pct, epct, "Reds", "ciudad", SEC, "% de los jovenes de 13 a 17")
-    pagina(pdf, "Distancia a la escuela primaria mas cercana", "Ciudad de Goya - por radio censal 2022",
+    pagina(pdf, "Distancia a la escuela primaria mas cercana", f"Ciudad de {M.get('cabecera', M['nombre'])} - por radio censal 2022",
            "km_prim", [0.25, 0.5, 0.75, 1, 1.5], ["hasta 0,25", "0,25 a 0,5", "0,5 a 0,75", "0,75 a 1", "1 a 1,5", "mas de 1,5"], "YlGn",
            "ciudad", PRI, "km por calles")
     # casa por casa: distancia a la secundaria desde cada construccion
@@ -103,7 +105,7 @@ with PdfPages(f"{OUT}/Atlas_escolar_Goya_2022.pdf") as pdf:
             hand = [Patch(facecolor=c, label=e) for c, e in zip(colores, et)] + [
                 Line2D([], [], marker="^", ls="", markerfacecolor="#08306b", markeredgecolor="white", markersize=8, label="Escuela secundaria")]
             fig.text(0.5, 0.955, "Distancia a la escuela secundaria desde cada vivienda", ha="center", fontsize=14, fontweight="bold")
-            fig.text(0.5, 0.925, f"{'Departamento' if escala == 'departamento' else 'Ciudad de'} Goya - cada punto es una construccion de 20 a 600 m2",
+            fig.text(0.5, 0.925, f"{'Departamento ' + M['nombre'] if escala == 'departamento' else 'Ciudad de ' + M.get('cabecera', M['nombre'])} - cada punto es una construccion de 20 a 600 m2",
                      ha="center", fontsize=10, color="#444")
             fig.legend(handles=hand, loc="lower center", ncol=4, fontsize=8.5, frameon=False, bbox_to_anchor=(0.5, 0.045),
                        title="km por calles y caminos", title_fontsize=9)

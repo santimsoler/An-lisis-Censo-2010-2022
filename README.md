@@ -15,11 +15,15 @@ Cada departamento se trata como el municipio de Goya: su cabecera (la localidad 
 | Migración 2010 y 2022 de cada departamento | `migracion.py` (con `MUNICIPIO`) y `migracion_provincia.py` | `salidas/<departamento>/Migracion_*.xlsx`, `salidas/provincias/18/Migracion_departamentos_2010_2022.csv` |
 | Atlas provincial por departamento (2010, 2022 y cambio) | `atlas_provincial.py` | `atlas/provincias/18/Atlas_Corrientes_por_departamento.pdf` y `Indicadores_Corrientes_por_departamento.xlsx` |
 | Mapas por radio 2010 y 2022 lado a lado, cada departamento | `mapas_comparados.py` | `atlas/<departamento>/Mapas_<departamento>_comparados_2010_2022.pdf` |
-| Atlas 2022 por radio con calles, ríos y referencias, cada departamento | `osm_provincia.py` y `mapas_goya.py` | `atlas/<departamento>/Atlas_<departamento>_2022_metodo_nuevo.pdf` |
+| Las 4 versiones de Goya para cada departamento | `mapas_wisconsin.py` y `mapas_goya.py` (con `MUNICIPIO`) | `atlas/<departamento>/Atlas_<departamento>_2010_metodo_Wisconsin.pdf`, `_2010_metodo_mejorado.pdf`, `_2022_comparable_2010.pdf`, `_2022_metodo_nuevo.pdf` |
+| Atlas social (informalidad, ramas, jubilaciones, privación, zonas, crecimiento, tipología), cada departamento | `analisis_social.py` y `mapas_social.py` | `atlas/<departamento>/Atlas_social_<departamento>.pdf`, `salidas/<departamento>/Analisis_social_*.xlsx` |
+| Atlas escolar, cada departamento | `mapas_escolares.py` | `atlas/<departamento>/Atlas_escolar_<departamento>_2022.pdf` |
 | Acceso a la salud pública por departamento | `salud_provincia.py` | `salidas/provincias/18/Salud_acceso_departamentos.csv` |
 | Distancia a la escuela primaria y secundaria, cada departamento | `accesibilidad_escolar.py` (con `MUNICIPIO`) y `escuelas_provincia.py` | `salidas/<departamento>/accesibilidad_escolar_*.csv`, `salidas/provincias/18/Escuelas_*.csv` |
 
 El microdato 2010 es completo en las localidades de menos de 50.000 habitantes. En Corrientes solo Capital y Goya son muestra, y para esas dos el censo completo por radio sale del REDATAM (`colab/corrientes_1_redatam2010_colab.py`).
+
+**Nitidez y tamaño.** En los departamentos, las páginas de la ciudad van en vectores (nítidas al hacer zoom) y las del departamento entero, que son sobre todo zona rural, como imagen comprimida (`RASTER_DPTO=1` y `src/comprimir_pdf.py`), para que el repositorio no pase de 2 GB. Los atlas de Goya quedan como estaban. La tipología de radios y las zonas de evolución son relativas a cada departamento: "consolidado" en Berón de Astrada no es lo mismo que en Capital; en las ciudades chicas hay menos zonas (unos 3 radios por zona). En el atlas de cada departamento, la ciudad es su cabecera.
 
 **Salud pública.** Los establecimientos públicos del REFES se ubican en su localidad, porque el registro no trae coordenadas: la distancia mide bien el acceso desde el campo y los pueblos, pero no distingue barrios dentro de una ciudad (para eso está el análisis exacto de Goya). En la provincia, el 8,2% de la población vive a más de 10 km en línea recta de un hospital público y el 4,3%, a más de 20 km. Los departamentos más alejados son General Paz (23% a más de 20 km), Berón de Astrada (20%) y Esquina (17%).
 

@@ -16,6 +16,8 @@ from capas_osm import fondo
 from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
 OUT = SAL
+NOM, CAB = M["nombre"], M.get("cabecera", M["nombre"])
+RASTER_DPTO = os.environ.get("RASTER_DPTO", "") == "1"   # paginas del departamento como imagen
 G = gpd.read_file(f"{OUT}/analisis_social.gpkg", layer="radios2022")
 CR = gpd.read_file(f"{OUT}/analisis_social.gpkg", layer="crecimiento_radios2010")
 ZO = gpd.read_file(f"{OUT}/analisis_social.gpkg", layer="zonas")
@@ -23,7 +25,10 @@ LIM = G.union_all().buffer(500)
 b = G.total_bounds; p = 0.03 * (b[2] - b[0])
 CAJA_D = (b[0] - p, b[1] - p, b[2] + p, b[3] + p)
 c = gpd.GeoSeries([Point(*M["centro"])], crs=4326).to_crs(G.crs).iloc[0]
-u = G[(G.TIPO == "U") & (G.centroid.distance(c) < 5000)].total_bounds
+# radios urbanos de la ciudad: los que estan a menos de 5 km del radio urbano mas cercano al centro
+_U = G[G.TIPO == "U"]
+c = _U.centroid.iloc[int(np.argmin(_U.centroid.distance(c).to_numpy()))]
+u = _U[_U.centroid.distance(c) < 5000].total_bounds
 pu = 0.06 * max(u[2] - u[0], u[3] - u[1])
 CAJA_C = (u[0] - pu, u[1] - pu, u[2] + pu, u[3] + pu)
 FUENTE = "Fuente: INDEC, Censos 2010 y 2022 (microdatos); cartografia CONICET; calles y rutas OpenStreetMap."
@@ -68,7 +73,9 @@ def pagina(pdf, D, col, tit, sub, cmap, escala, cortes=None, unidad="%", categor
     fig.text(0.5, 0.925, sub, ha="center", fontsize=10, color="#444")
     fig.legend(handles=hand, loc="lower center", ncol=3, fontsize=8.5, frameon=False, bbox_to_anchor=(0.5, 0.04), title=unidad, title_fontsize=9)
     fig.text(0.5, 0.012, FUENTE, ha="center", fontsize=6.5, color="#555")
-    pdf.savefig(fig); plt.close(fig)
+    if RASTER_DPTO and escala != "ciudad":
+        ax.set_rasterization_zorder(11.5)
+    pdf.savefig(fig, dpi=120 if (RASTER_DPTO and escala != "ciudad") else "figure"); plt.close(fig)
 
 
 IND = [("% ocupados sin aportes", "Ocupados sin descuento ni aporte jubilatorio", "Reds"),
@@ -89,26 +96,26 @@ IND = [("% ocupados sin aportes", "Ocupados sin descuento ni aporte jubilatorio"
        ("chicos 0-5 / chicos 6-12", "Chicos de 0 a 5 por cada chico de 6 a 12 (demanda escolar futura)", "BuGn")]
 TIPOS = ["A - Consolidado", "B - Intermedio", "C - Vulnerable", "D - Muy vulnerable", "E - Critico"]
 
-with PdfPages(f"{OUT}/Atlas_social_Goya.pdf") as pdf:
+with PdfPages(f"{OUT}/Atlas_social_{NOM.replace(' ', '_')}.pdf") as pdf:
     # tipologia
     for esc in ["departamento", "ciudad"]:
-        pagina(pdf, G, "tipologia", "Tipologia de radios censales", f"{'Departamento' if esc == 'departamento' else 'Ciudad de'} Goya - censo 2022 (componentes principales y k-medias)",
+        pagina(pdf, G, "tipologia", "Tipologia de radios censales", f"{'Departamento ' + NOM if esc == 'departamento' else 'Ciudad de ' + CAB} - censo 2022 (componentes principales y k-medias)",
                "RdYlGn_r", esc, categorias=TIPOS, unidad="tipo de radio")
     # evolucion por zona
-    pagina(pdf, ZO, "Indice de bienestar (0-100) 2010", "Indice de bienestar por zona - 2010", "Ciudad de Goya (0 = peor, 100 = mejor entre zonas y anos)",
+    pagina(pdf, ZO, "Indice de bienestar (0-100) 2010", "Indice de bienestar por zona - 2010", f"Ciudad de {CAB} (0 = peor, 100 = mejor entre zonas y anos)",
            "RdYlGn", "ciudad", cortes=[30, 45, 60, 75], unidad="indice", etiquetas_zona=True)
-    pagina(pdf, ZO, "Indice de bienestar (0-100) 2022", "Indice de bienestar por zona - 2022", "Ciudad de Goya (misma escala que 2010)",
+    pagina(pdf, ZO, "Indice de bienestar (0-100) 2022", "Indice de bienestar por zona - 2022", f"Ciudad de {CAB} (misma escala que 2010)",
            "RdYlGn", "ciudad", cortes=[30, 45, 60, 75], unidad="indice", etiquetas_zona=True)
-    pagina(pdf, ZO, "Indice de bienestar (0-100) cambio", "Evolucion del indice de bienestar 2010-2022", "Ciudad de Goya - puntos de cambio por zona",
+    pagina(pdf, ZO, "Indice de bienestar (0-100) cambio", "Evolucion del indice de bienestar 2010-2022", f"Ciudad de {CAB} - puntos de cambio por zona",
            "RdYlGn", "ciudad", cortes=[-5, 0, 5, 10], unidad="puntos", etiquetas_zona=True)
-    pagina(pdf, ZO, "% hogares con NBI cambio", "Cambio en hogares con NBI 2010-2022", "Ciudad de Goya - puntos porcentuales por zona",
+    pagina(pdf, ZO, "% hogares con NBI cambio", "Cambio en hogares con NBI 2010-2022", f"Ciudad de {CAB} - puntos porcentuales por zona",
            "RdYlGn_r", "ciudad", cortes=[-8, -3, 0, 3], unidad="puntos porcentuales", etiquetas_zona=True)
-    pagina(pdf, CR, "crec_pob_%", "Crecimiento de la poblacion 2010-2022", "Ciudad de Goya - por radio censal 2010", "RdBu",
+    pagina(pdf, CR, "crec_pob_%", "Crecimiento de la poblacion 2010-2022", f"Ciudad de {CAB} - por radio censal 2010", "RdBu",
            "ciudad", cortes=[-10, 0, 10, 25, 50], unidad="% de variacion", borde_zonas=True)
-    pagina(pdf, CR, "crec_pob_%", "Crecimiento de la poblacion 2010-2022", "Departamento Goya - por radio censal 2010", "RdBu",
+    pagina(pdf, CR, "crec_pob_%", "Crecimiento de la poblacion 2010-2022", f"Departamento {NOM} - por radio censal 2010", "RdBu",
            "departamento", cortes=[-10, 0, 10, 25, 50], unidad="% de variacion")
     for col, tit, cm in IND:
         for esc in ["ciudad", "departamento"]:
-            pagina(pdf, G, col, tit, f"{'Departamento' if esc == 'departamento' else 'Ciudad de'} Goya - por radio censal 2022", cm, esc,
+            pagina(pdf, G, col, tit, f"{'Departamento ' + NOM if esc == 'departamento' else 'Ciudad de ' + CAB} - por radio censal 2022", cm, esc,
                    cortes=cortes_q(G[col]), unidad="cociente" if "/" in col else "%")
 print("ok")

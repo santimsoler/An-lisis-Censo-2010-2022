@@ -18,15 +18,22 @@ from sklearn.cluster import KMeans
 from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
 RAW, OUT = "data/censo_raw", SAL
-SHP10 = f"{DATA}/cartografia/radios2010/radios2010_goya.shp"
-SHP22 = f"{DATA}/cartografia/radios2022/radios2022_goya.shp"
-EDIF = f"{DATA}/construcciones/goya_edificios2.csv"
+# para los demas departamentos de la provincia se pasan las rutas provinciales por variables de entorno
+SHP10 = os.environ.get("SHP10", f"{DATA}/cartografia/radios2010/radios2010_goya.shp")
+SHP22 = os.environ.get("SHP22", f"{DATA}/cartografia/radios2022/radios2022_goya.shp")
+EDIF = os.environ.get("EDIF", f"{DATA}/construcciones/goya_edificios2.csv")
+RAD10 = os.environ.get("RAD10", f"{OUT}/radios2010_completo.csv")
+from config import NAC
+ES_GOYA = M["dpto"] == 18070
+NOMBRE = M["nombre"].replace(" ", "_")
 GOYA = M["dpto"]
 pct = lambda a, b: 100 * a / b.replace(0, np.nan) if isinstance(b, pd.Series) else (100 * a / b if b else np.nan)
 
 # ===================================================================== A) 2022 por radio
-H = pd.read_parquet(f"{OUT}/nbi_hogar2022.parquet")
+H = pd.read_parquet(f"{NAC}/nbi_hogar2022.parquet")
 H = H[H.radio // 10000 == GOYA]
+if not ES_GOYA:   # "ciudad" = cabecera del departamento
+    H["en_goya"] = H["en_cab"]
 Z = zipfile.ZipFile(f"{RAW}/ARG2022.zip")
 hc = ["hogar_ref_id", "totpobh", "inmat", "h10", "h23", "h24a", "h24c", "eduhog", "ipmh", "h18"]
 ho = pd.concat([c[c.hogar_ref_id.isin(set(H.hogar_ref_id))] for c in pd.read_csv(Z.open("hogar.csv"), usecols=hc, chunksize=3_000_000)])
@@ -34,7 +41,7 @@ ho = ho.merge(H[["hogar_ref_id", "radio", "nbi", "en_goya"]], on="hogar_ref_id")
 pc = ["hogar_ref_id", "edad", "p02", "p19", "p20", "p21", "descapor", "p30", "p33", "letra", "condact", "mni", "p35"]
 pe = pd.concat([c[c.hogar_ref_id.isin(set(H.hogar_ref_id))] for c in pd.read_csv(Z.open("persona.csv"), usecols=pc, chunksize=3_000_000)])
 pe = pe.merge(H[["hogar_ref_id", "radio", "en_goya"]], on="hogar_ref_id")
-print("2022 Goya: hogares", len(ho), "personas", len(pe))
+print(f"2022 {M['nombre']}: hogares", len(ho), "personas", len(pe))
 
 LETRA = {1: "A", 2: "B", 3: "C", 4: "D", 5: "E", 6: "F", 7: "G", 8: "H", 9: "I", 10: "J", 11: "K", 12: "L", 13: "M", 14: "N",
          15: "O", 16: "P", 17: "Q", 18: "R", 19: "S", 20: "T", 21: "U"}
@@ -131,8 +138,10 @@ FEC = mm.groupby("educ", observed=True).p35.agg(["mean", "size"]).round(2).renam
 
 # ===================================================================== B) 2010 (muestra) para comparar
 Z10 = zipfile.ZipFile(f"{RAW}/ARG2010.zip")
-H10 = pd.read_parquet(f"{OUT}/nbi_hogar2010.parquet")
+H10 = pd.read_parquet(f"{NAC}/nbi_hogar2010.parquet")
 H10 = H10[H10.radio // 10000 == GOYA]
+if not ES_GOYA:
+    H10["en_goya"] = H10["en_cab"]
 ex = pd.read_csv(Z10.open("hogar.csv"), sep=";", usecols=["hogar_ref_id", "exph"])
 H10 = H10.merge(ex, on="hogar_ref_id")
 c10 = ["hogar_ref_id", "p03", "p15", "p16", "p32", "p33", "p34", "p35", "actletra", "p2513", "p2614", "p2715"]
@@ -182,9 +191,11 @@ inter = gpd.overlay(G22.rename(columns={"radio": "r22"})[["r22", "geometry"]], G
 inter["a"] = inter.area
 asign = inter.sort_values("a").groupby("r22").tail(1).set_index("r22").r10
 
-A10 = pd.read_csv(f"{OUT}/radios2010_completo.csv")
-A10 = A10[A10.radio // 10000 == GOYA]
-A22 = pd.read_csv(f"{OUT}/radios2022.csv")
+A10 = pd.read_csv(RAD10)
+A10 = A10[A10.radio // 10000 == GOYA].copy()
+if not ES_GOYA:
+    A10["h_en_goya"] = A10["h_en_cab"]
+A22 = pd.read_csv(f"{NAC}/radios2022.csv")
 A22 = A22[A22.radio // 10000 == GOYA].copy()
 A22["h_nbi"] = A22.h_of_nbi_tot
 num = lambda d: [c for c in d.columns if c not in ("radio", "dpto", "prov", "r22", "r10", "w") and pd.api.types.is_numeric_dtype(d[c])]
@@ -201,7 +212,7 @@ urb = A10[(A10.h_en_goya / A10.hogares) >= 0.5].radio
 GU = G10[G10.radio.isin(urb)].copy()
 cen = GU.geometry.centroid
 xy = np.c_[cen.x, cen.y]
-NZ = 10
+NZ = min(10, max(2, len(GU) // 3))   # 10 zonas en Goya; menos en ciudades chicas (unos 3 radios por zona)
 km = KMeans(NZ, n_init=20, random_state=1).fit(xy, sample_weight=A10.set_index("radio").loc[GU.radio, "hogares"].to_numpy())
 GU["zona_n"] = km.labels_
 c0 = np.average(xy, axis=0, weights=A10.set_index("radio").loc[GU.radio, "hogares"])
@@ -284,7 +295,7 @@ esc = StandardScaler().fit(Xt[grande])
 Zs = esc.transform(Xt)
 pca = PCA().fit(Zs[grande])
 print("varianza explicada PCA:", pca.explained_variance_ratio_[:4].round(2))
-K = 5
+K = min(5, max(2, int(grande.sum()) // 4))   # 5 tipos; menos si hay pocos radios
 kmc = KMeans(K, n_init=50, random_state=1).fit(Zs[grande])
 X["tipo_n"] = kmc.predict(Zs)
 perfil = Xt.assign(tipo_n=X.tipo_n).groupby("tipo_n").mean()
@@ -292,7 +303,9 @@ perfil["radios"] = X.groupby("tipo_n").size()
 perfil["hogares"] = R.loc[X.index].groupby(X.tipo_n).hogares.sum()
 # nombre de cada tipo por su nivel de privacion (primer componente) y envejecimiento
 pc1 = pd.Series(pca.transform(Zs)[:, 0], index=X.index).groupby(X.tipo_n).mean()
-if pd.Series(pca.components_[0], index=vars_tip)["% hogares con NBI"] < 0:
+# el signo del componente se fija con todas las variables de privacion juntas (con una sola puede quedar al reves)
+_carga = pd.Series(pca.components_[0], index=vars_tip)
+if _carga[[v for v in vars_tip if "65+" not in v]].sum() < 0:
     pc1 = -pc1
 orden_t = pc1.sort_values().index.tolist()
 etq = ["A - Consolidado", "B - Intermedio", "C - Vulnerable", "D - Muy vulnerable", "E - Critico"][:K]
@@ -310,7 +323,7 @@ G22o.to_file(f"{OUT}/analisis_social.gpkg", layer="radios2022", driver="GPKG")
 CR.to_file(f"{OUT}/analisis_social.gpkg", layer="crecimiento_radios2010", driver="GPKG")
 GU.dissolve("zona").reset_index()[["zona", "geometry"]].merge(
     EVO.reset_index().rename(columns={"index": "zona"}), on="zona").to_file(f"{OUT}/analisis_social.gpkg", layer="zonas", driver="GPKG")
-with pd.ExcelWriter(f"{OUT}/Analisis_social_Goya_2010_2022.xlsx") as xw:
+with pd.ExcelWriter(f"{OUT}/Analisis_social_{NOMBRE}_2010_2022.xlsx") as xw:
     COMP.to_excel(xw, "2010 vs 2022")
     FEC.to_excel(xw, "Fecundidad por educacion")
     EVO.to_excel(xw, "Evolucion por zona")
