@@ -30,12 +30,18 @@ _U = R[R.urbano.astype(bool)]                                                   
 _c = _U.centroid.iloc[int(np.argmin(_U.centroid.distance(_c).to_numpy()))]          # los cercanos al urbano mas
 u = _U[_U.centroid.distance(_c) < 5000].total_bounds                                # proximo al centro
 pu = 0.06 * max(u[2] - u[0], u[3] - u[1])
+import areas
+if areas.AREA:                       # area urbana de un municipio
+    u = areas.limites(R, 2022)
+    pu = 0.06 * max(u[2] - u[0], u[3] - u[1])
 CAJA_C = (u[0] - pu, u[1] - pu, u[2] + pu, u[3] + pu)
 FUENTE = ("Fuente: INDEC, Censo 2022 (microdatos); Ministerio de Educacion, Padron Oficial de Establecimientos 2026 "
           "y API Georef; red vial y calles OpenStreetMap; construcciones Overture Maps. Distancia por calles y caminos desde cada construccion, promediada por radio.")
 
 
 def pagina(pdf, tit, sub, col, cortes, etiquetas, cmap, escala, puntos=None, unidad=""):
+    if (escala == "ciudad" and not areas.HACER_CIUDAD) or (escala != "ciudad" and not areas.HACER_DPTO):
+        return
     caja = CAJA_C if escala == "ciudad" else CAJA_D
     v = R[col]
     k = np.searchsorted(cortes, v.fillna(-1e9).to_numpy(), side="right")
@@ -77,12 +83,12 @@ with PdfPages(f"{OUT}/Atlas_escolar_{M['nombre'].replace(' ', '_')}_2022.pdf") a
            "no_sec", pct, epct, "Reds", "departamento", SEC, "% de los jovenes de 13 a 17")
     pagina(pdf, "Distancia a la escuela primaria mas cercana", f"Departamento {M['nombre']} - por radio censal 2022",
            "km_prim", km, ekm, "YlGn", "departamento", PRI, "km por calles y caminos")
-    pagina(pdf, "Distancia a la escuela secundaria mas cercana", f"Ciudad de {M.get('cabecera', M['nombre'])} - por radio censal 2022",
+    pagina(pdf, "Distancia a la escuela secundaria mas cercana", f"Ciudad de {areas.nombre() or M.get('cabecera', M['nombre'])} - por radio censal 2022",
            "km_sec", [0.5, 1, 1.5, 2, 3], ["hasta 0,5", "0,5 a 1", "1 a 1,5", "1,5 a 2", "2 a 3", "mas de 3"], "OrRd", "ciudad", SEC,
            "km por calles")
-    pagina(pdf, "Jovenes de 13 a 17 anos que no asisten a la escuela", f"Ciudad de {M.get('cabecera', M['nombre'])} - porcentaje por radio censal 2022",
+    pagina(pdf, "Jovenes de 13 a 17 anos que no asisten a la escuela", f"Ciudad de {areas.nombre() or M.get('cabecera', M['nombre'])} - porcentaje por radio censal 2022",
            "no_sec", pct, epct, "Reds", "ciudad", SEC, "% de los jovenes de 13 a 17")
-    pagina(pdf, "Distancia a la escuela primaria mas cercana", f"Ciudad de {M.get('cabecera', M['nombre'])} - por radio censal 2022",
+    pagina(pdf, "Distancia a la escuela primaria mas cercana", f"Ciudad de {areas.nombre() or M.get('cabecera', M['nombre'])} - por radio censal 2022",
            "km_prim", [0.25, 0.5, 0.75, 1, 1.5], ["hasta 0,25", "0,25 a 0,5", "0,5 a 0,75", "0,75 a 1", "1 a 1,5", "mas de 1,5"], "YlGn",
            "ciudad", PRI, "km por calles")
     # casa por casa: distancia a la secundaria desde cada construccion
@@ -90,6 +96,8 @@ with PdfPages(f"{OUT}/Atlas_escolar_{M['nombre'].replace(' ', '_')}_2022.pdf") a
         C = gpd.read_file(f"{OUT}/accesibilidad_escolar.gpkg", layer="casas")
         for escala, caja, cortes, et, s_ in [("departamento", CAJA_D, km, ekm, 1.2),
                                              ("ciudad", CAJA_C, [0.5, 1, 1.5, 2, 3], ["hasta 0,5", "0,5 a 1", "1 a 1,5", "1,5 a 2", "2 a 3", "mas de 3"], 1.5)]:
+            if (escala == "ciudad" and not areas.HACER_CIUDAD) or (escala != "ciudad" and not areas.HACER_DPTO):
+                continue
             v = C.d_secundario / 1000
             k = np.searchsorted(cortes, v.fillna(1e9).to_numpy(), side="right")
             cm = plt.get_cmap("OrRd"); n = len(cortes) + 1
@@ -105,7 +113,7 @@ with PdfPages(f"{OUT}/Atlas_escolar_{M['nombre'].replace(' ', '_')}_2022.pdf") a
             hand = [Patch(facecolor=c, label=e) for c, e in zip(colores, et)] + [
                 Line2D([], [], marker="^", ls="", markerfacecolor="#08306b", markeredgecolor="white", markersize=8, label="Escuela secundaria")]
             fig.text(0.5, 0.955, "Distancia a la escuela secundaria desde cada vivienda", ha="center", fontsize=14, fontweight="bold")
-            fig.text(0.5, 0.925, f"{'Departamento ' + M['nombre'] if escala == 'departamento' else 'Ciudad de ' + M.get('cabecera', M['nombre'])} - cada punto es una construccion de 20 a 600 m2",
+            fig.text(0.5, 0.925, f"{'Departamento ' + M['nombre'] if escala == 'departamento' else 'Ciudad de ' + (areas.nombre() or M.get('cabecera', M['nombre']))} - cada punto es una construccion de 20 a 600 m2",
                      ha="center", fontsize=10, color="#444")
             fig.legend(handles=hand, loc="lower center", ncol=4, fontsize=8.5, frameon=False, bbox_to_anchor=(0.5, 0.045),
                        title="km por calles y caminos", title_fontsize=9)
@@ -114,7 +122,9 @@ with PdfPages(f"{OUT}/Atlas_escolar_{M['nombre'].replace(' ', '_')}_2022.pdf") a
             pdf.savefig(fig, dpi=200); plt.close(fig)
     except Exception as e:
         print("sin capa de casas:", e)
-    # grafico: asistencia segun distancia
+    # grafico: asistencia segun distancia (va solo con las paginas del departamento)
+    if not areas.HACER_DPTO:
+        raise SystemExit(0)            # cierra el PDF con lo hecho
     res = pd.read_csv(f"{OUT}/accesibilidad_escolar_resumen.csv")
     fig, axs = plt.subplots(2, 1, figsize=(8.3, 11.7))
     for ax, niv, colr in [(axs[0], "secundario", "#cb181d"), (axs[1], "primario", "#238b45")]:

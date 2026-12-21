@@ -16,7 +16,8 @@ from capas_osm import fondo
 from config import M, SAL, DATA   # municipio elegido (variable de entorno MUNICIPIO)
 
 OUT = SAL
-NOM, CAB = M["nombre"], M.get("cabecera", M["nombre"])
+import areas
+NOM, CAB = M["nombre"], areas.nombre() or M.get("cabecera", M["nombre"])
 RASTER_DPTO = os.environ.get("RASTER_DPTO", "") == "1"   # paginas del departamento como imagen
 G = gpd.read_file(f"{OUT}/analisis_social.gpkg", layer="radios2022")
 CR = gpd.read_file(f"{OUT}/analisis_social.gpkg", layer="crecimiento_radios2010")
@@ -30,6 +31,9 @@ _U = G[G.TIPO == "U"]
 c = _U.centroid.iloc[int(np.argmin(_U.centroid.distance(c).to_numpy()))]
 u = _U[_U.centroid.distance(c) < 5000].total_bounds
 pu = 0.06 * max(u[2] - u[0], u[3] - u[1])
+if areas.AREA:                       # area urbana de un municipio
+    u = areas.limites(G, 2022)
+    pu = 0.06 * max(u[2] - u[0], u[3] - u[1])
 CAJA_C = (u[0] - pu, u[1] - pu, u[2] + pu, u[3] + pu)
 FUENTE = "Fuente: INDEC, Censos 2010 y 2022 (microdatos); cartografia CONICET; calles y rutas OpenStreetMap."
 fmt = lambda x: f"{x:,.1f}".rstrip("0").rstrip(".").replace(",", "X").replace(".", ",").replace("X", ".")
@@ -41,6 +45,8 @@ def cortes_q(v, n=5):
 
 
 def pagina(pdf, D, col, tit, sub, cmap, escala, cortes=None, unidad="%", categorias=None, borde_zonas=False, etiquetas_zona=False):
+    if (escala == "ciudad" and not areas.HACER_CIUDAD) or (escala != "ciudad" and not areas.HACER_DPTO):
+        return
     caja = CAJA_C if escala == "ciudad" else CAJA_D
     fig = plt.figure(figsize=(8.3, 11.7))
     ax = fig.add_axes([0.04, 0.10, 0.92, 0.76])
@@ -101,17 +107,18 @@ with PdfPages(f"{OUT}/Atlas_social_{NOM.replace(' ', '_')}.pdf") as pdf:
     for esc in ["departamento", "ciudad"]:
         pagina(pdf, G, "tipologia", "Tipologia de radios censales", f"{'Departamento ' + NOM if esc == 'departamento' else 'Ciudad de ' + CAB} - censo 2022 (componentes principales y k-medias)",
                "RdYlGn_r", esc, categorias=TIPOS, unidad="tipo de radio")
-    # evolucion por zona
-    pagina(pdf, ZO, "Indice de bienestar (0-100) 2010", "Indice de bienestar por zona - 2010", f"Ciudad de {CAB} (0 = peor, 100 = mejor entre zonas y anos)",
-           "RdYlGn", "ciudad", cortes=[30, 45, 60, 75], unidad="indice", etiquetas_zona=True)
-    pagina(pdf, ZO, "Indice de bienestar (0-100) 2022", "Indice de bienestar por zona - 2022", f"Ciudad de {CAB} (misma escala que 2010)",
-           "RdYlGn", "ciudad", cortes=[30, 45, 60, 75], unidad="indice", etiquetas_zona=True)
-    pagina(pdf, ZO, "Indice de bienestar (0-100) cambio", "Evolucion del indice de bienestar 2010-2022", f"Ciudad de {CAB} - puntos de cambio por zona",
-           "RdYlGn", "ciudad", cortes=[-5, 0, 5, 10], unidad="puntos", etiquetas_zona=True)
-    pagina(pdf, ZO, "% hogares con NBI cambio", "Cambio en hogares con NBI 2010-2022", f"Ciudad de {CAB} - puntos porcentuales por zona",
-           "RdYlGn_r", "ciudad", cortes=[-8, -3, 0, 3], unidad="puntos porcentuales", etiquetas_zona=True)
-    pagina(pdf, CR, "crec_pob_%", "Crecimiento de la poblacion 2010-2022", f"Ciudad de {CAB} - por radio censal 2010", "RdBu",
-           "ciudad", cortes=[-10, 0, 10, 25, 50], unidad="% de variacion", borde_zonas=True)
+    if not areas.AREA:   # zonas: en los municipios se arman por barrios (pendiente de la descarga de barrios)
+        # evolucion por zona
+        pagina(pdf, ZO, "Indice de bienestar (0-100) 2010", "Indice de bienestar por zona - 2010", f"Ciudad de {CAB} (0 = peor, 100 = mejor entre zonas y anos)",
+               "RdYlGn", "ciudad", cortes=[30, 45, 60, 75], unidad="indice", etiquetas_zona=True)
+        pagina(pdf, ZO, "Indice de bienestar (0-100) 2022", "Indice de bienestar por zona - 2022", f"Ciudad de {CAB} (misma escala que 2010)",
+               "RdYlGn", "ciudad", cortes=[30, 45, 60, 75], unidad="indice", etiquetas_zona=True)
+        pagina(pdf, ZO, "Indice de bienestar (0-100) cambio", "Evolucion del indice de bienestar 2010-2022", f"Ciudad de {CAB} - puntos de cambio por zona",
+               "RdYlGn", "ciudad", cortes=[-5, 0, 5, 10], unidad="puntos", etiquetas_zona=True)
+        pagina(pdf, ZO, "% hogares con NBI cambio", "Cambio en hogares con NBI 2010-2022", f"Ciudad de {CAB} - puntos porcentuales por zona",
+               "RdYlGn_r", "ciudad", cortes=[-8, -3, 0, 3], unidad="puntos porcentuales", etiquetas_zona=True)
+        pagina(pdf, CR, "crec_pob_%", "Crecimiento de la poblacion 2010-2022", f"Ciudad de {CAB} - por radio censal 2010", "RdBu",
+               "ciudad", cortes=[-10, 0, 10, 25, 50], unidad="% de variacion", borde_zonas=not areas.AREA)
     pagina(pdf, CR, "crec_pob_%", "Crecimiento de la poblacion 2010-2022", f"Departamento {NOM} - por radio censal 2010", "RdBu",
            "departamento", cortes=[-10, 0, 10, 25, 50], unidad="% de variacion")
     for col, tit, cm in IND:

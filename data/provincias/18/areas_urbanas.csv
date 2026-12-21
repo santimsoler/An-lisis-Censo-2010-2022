@@ -1,0 +1,97 @@
+dpto,codgl,municipio,codloc,localidad,pob,radios,mapa
+18007,180007,Bella Vista,18007010,Bella Vista,35546,34,True
+18007,180010,Tres de Abril,18007020,Tres de Abril,86,0,False
+18014,180014,San Antonio de Itatí,18014010,San Antonio de Itatí,1806,4,False
+18014,180014,San Antonio de Itatí,18014020,Yahapé,505,2,False
+18021,180021,Corrientes,18021020,Corrientes,426416,448,True
+18021,180028,Riachuelo,18021040,Riachuelo,4876,5,True
+18021,180028,Riachuelo,18021050,San Cayetano,1324,1,False
+18021,180021,Corrientes,18021015,Barrio Santa Lucía,123,1,False
+18021,180021,Corrientes,18021060,Santa Ana de los Guácaras,9,0,False
+18028,180035,Santa Rosa,18028020,Santa Rosa,10831,10,True
+18028,180042,Concepción del Yaguareté Corá,18028010,Concepción del Yaguareté Corá,5240,6,True
+18028,180049,Tabay,18028030,Tabay,2220,2,False
+18028,180056,Tatacuá,18028040,Tatacuá,1262,1,False
+18028,180056,Tatacuá,18028031,Tabay,88,0,False
+18035,180063,Curuzú Cuatiá,18035020,Curuzú Cuatiá,40925,53,True
+18035,180070,Perugorría,18035030,Perugorría,4461,5,True
+18035,180059,Cazadores Correntinos,18035010,Cazadores Correntinos,637,1,False
+18042,180077,Empedrado,18042020,Empedrado,11283,14,True
+18042,180073,El Sombrero,18042010,El Sombrero,839,1,False
+18042,180081,Manuel Derqui,18042030,Manuel Derqui,125,0,False
+18042,180073,El Sombrero,18042005,Barrio Santa Rosa,64,0,False
+18042,180081,Manuel Derqui,18042040,San Isidro,34,0,False
+18049,180084,Esquina,18049010,Esquina,28221,29,True
+18049,180091,Pueblo Libertador,18049020,Pueblo Libertador,2243,3,True
+18049,180084,Esquina,18049015,Los Flotadores,25,0,False
+18056,180098,Alvear,18056010,Alvear,7965,12,True
+18056,180105,Estación Torrent,18056020,Estación Torrent,152,1,False
+18063,180112,Caá Catí,18063030,Nuestra Señora del Rosario de Caá Catí,6054,7,True
+18063,180119,Itá Ibaté,18063010,Itá Ibaté,4827,8,True
+18063,180133,Palmar Grande,18063040,Palmar Grande,745,1,False
+18063,180126,Lomas de Vallejos,18063020,Lomas de Vallejos,630,2,False
+18070,180140,Goya,18070020,Goya,88949,97,True
+18070,180137,Carolina,18070010,Carolina,1200,2,False
+18070,180143,San Isidro,18070030,San Isidro,551,1,False
+18070,180140,Goya,18070011,Carolina,52,0,False
+18070,180140,Goya,18070005,Barrio Balneario,29,0,False
+18077,180147,Itatí,18077010,Itatí,8661,11,True
+18077,180154,Ramada Paso,18077020,Ramada Paso,1230,3,False
+18084,180168,Ituzaingó,18084020,Ituzaingó,25837,32,True
+18084,180161,Colonia Liebig,18084010,Colonia Liebig,3130,4,True
+18084,180182,San Carlos,18084040,San Carlos,3097,5,True
+18084,180186,Villa Olivari,18084050,Villa Olivari,1490,3,False
+18084,180175,San Antonio Isla Apipé Grande,18084030,San Antonio de Apipé Grande,1194,3,False
+18084,180168,Ituzaingó,18084025,Puerto Valle,77,1,False
+18084,180168,Ituzaingó,18084023,Puerto San Gará,27,1,False
+18084,180168,Ituzaingó,18084005,Bahía Carayá,3,0,False
+18091,180210,Santa Lucía,18091040,Santa Lucía,15644,15,True
+18091,180203,Lavalle,18091030,Lavalle,5672,6,True
+18091,180196,Gobernador Martínez,18091020,Gobernador Martínez,2651,3,True
+18091,180217,Yatay Ti Calle,18091060,Yatay Ti Calle,1633,2,False
+18091,180210,Santa Lucía,18091050,Villa Córdoba,1006,1,False
+18091,180189,Cruz de los Milagros,18091010,Cruz de los Milagros,554,1,False
+18091,180188,Cecilio Echavarría,18091007,Cecilio Echavarría,15,0,False
+18098,180224,Mburucuyá,18098010,Mburucuyá,9205,11,True
+18105,180245,Mercedes,18105030,Mercedes,42115,47,True
+18105,180238,Mariano I. Loza,18105020,Mariano Indalecio Loza (Estación Justino Solari),2423,4,True
+18105,180231,Felipe Yofre,18105010,Felipe Yofre,2017,2,False
+18112,180273,Monte Caseros,18112050,Monte Caseros,29332,37,True
+18112,180266,Mocoretá,18112040,Mocoretá,8482,7,True
+18112,180259,Juan Pujol,18112030,Juan Pujol,2443,3,True
+18112,180252,Colonia Libertad,18112010,Colonia Libertad,871,2,False
+18112,180273,Monte Caseros,18112070,Parada Labougle,503,1,False
+18112,180252,Colonia Libertad,18112020,Estación Libertad,185,1,False
+18112,180252,Colonia Libertad,18112060,Parada Acuña,113,1,False
+18119,180294,Paso de los Libres,18119030,Paso de los Libres,51442,62,True
+18119,180280,Bonpland,18119010,Bonpland,1180,1,False
+18119,180301,Tapebicuá,18119040,Tapebicuá,681,2,False
+18119,180287,Parada Pucheta,18119020,Parada Pucheta,511,2,False
+18126,180308,Saladas,18126010,Saladas,19804,19,True
+18126,180315,San Lorenzo,18126020,San Lorenzo,3858,5,True
+18126,180318,Pago de los Deseos,18126005,Pago de los Deseos,855,0,False
+18133,180322,Paso de la Patria,18133020,Paso de la Patria,7880,20,True
+18133,180329,San Cosme,18133030,San Cosme,3523,4,True
+18133,180336,Santa Ana de los Guácaras,18133040,Santa Ana de los Guácaras,3469,6,True
+18133,180336,Santa Ana de los Guácaras,18133010,Ingenio Primer Correntino,288,0,False
+18133,180322,Paso de la Patria,18133005,Barrio Paraíso del Paso,5,0,False
+18140,180350,San Luis del Palmar,18140010,San Luis del Palmar,16988,16,True
+18147,180371,La Cruz,18147030,La Cruz,8858,11,True
+18147,180378,Yapeyú,18147040,Yapeyú,2198,4,True
+18147,180357,Carlos Pellegrini,18147010,Colonia Carlos Pellegrini,1039,2,False
+18147,180364,Guaviraví,18147020,Guaviraví,906,2,False
+18154,180392,San Miguel,18154020,San Miguel,5509,6,True
+18154,180385,Loreto,18154010,Loreto,2575,3,True
+18154,180392,San Miguel,18154005,El Caimán,586,1,False
+18161,180420,San Roque,18161050,San Roque,9610,10,True
+18161,180413,Chavarría,18161010,Chavarría,3176,5,True
+18161,180399,9 de Julio,18161030,9 de Julio,2914,6,True
+18161,180406,Pedro R. Fernández,18161040,Pedro Ramón Fernández (Estación Mantilla),1916,2,False
+18161,180417,Colonia Pando,18161020,Colonia Pando,658,0,False
+18168,180434,Gobernador Ingeniero Valentín Virasoro,18168030,Gobernador Ingeniero Valentín Virasoro,35150,37,True
+18168,180448,Santo Tomé,18168040,Santo Tomé,28843,34,True
+18168,180441,Garaví,18168010,Garaví,992,1,False
+18168,180427,Garruchos,18168020,Garruchos,813,1,False
+18168,180448,Santo Tomé,18168005,Coronel Desiderio Sosa,182,1,False
+18168,180434,Gobernador Ingeniero Valentín Virasoro,18168035,San Alonso,49,0,False
+18175,180455,Sauce,18175010,Sauce,8550,10,True

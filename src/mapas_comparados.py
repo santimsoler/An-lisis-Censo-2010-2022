@@ -18,6 +18,8 @@ from matplotlib.patches import Patch
 from matplotlib.colors import to_rgba
 from shapely.geometry import box
 from config import M, SAL, DATA, NAC
+import areas
+CIUDAD = areas.nombre()
 COMPLETO = "completo" in os.environ.get("RADIOS2010", "")   # municipio elegido (variable de entorno MUNICIPIO)
 
 SHP10, SHP22 = sys.argv[1], sys.argv[2]
@@ -44,11 +46,13 @@ def cargar(anio, shp, cod):
     _mancha = G[G.urbano].union_all().convex_hull
     _sd = G.hogares.isna() | (G.hogares == 0)
     G.loc[_sd & G.geometry.representative_point().within(_mancha), "urbano"] = True
+    if areas.AREA:                       # area urbana de un municipio
+        G["urbano"] = areas.mascara(G, anio)
     return G
 
 
 G = {2010: cargar(2010, SHP10, "COD_2010"), 2022: cargar(2022, SHP22, "LINK")}
-CAJA = box(*G[2022][G[2022].urbano].total_bounds).buffer(150)
+CAJA = box(*(areas.limites(G[2022], 2022) if areas.AREA else G[2022][G[2022].urbano].total_bounds)).buffer(150)
 
 
 def ind(G, anio):
@@ -87,9 +91,10 @@ with PdfPages(PDF) as pdf:
         br[0], br[-1] = min(br[0], np.nanmin(pd.concat([v10, v22]))), max(br[-1], np.nanmax(pd.concat([v10, v22])))
         n = len(br) - 1
         col = [CMAP(0.15 + 0.8 * i / max(n - 1, 1)) for i in range(n)]
-        for escala in ["ciudad", "departamento"]:
+        for escala in [e for e in ["ciudad", "departamento"] if (e == "ciudad" and areas.HACER_CIUDAD) or (e == "departamento" and areas.HACER_DPTO)]:
             fig, axes = plt.subplots(1, 2, figsize=(11.7, 8.3))
-            fig.suptitle(f"{tit}\n{M['nombre']} - {escala} - Censo 2010 y Censo 2022 (misma escala)", fontsize=13, fontweight="bold")
+            lugar = f"{CIUDAD} - area urbana" if (escala == "ciudad" and CIUDAD) else f"{M['nombre']} - {escala}"
+            fig.suptitle(f"{tit}\n{lugar} - Censo 2010 y Censo 2022 (misma escala)", fontsize=13, fontweight="bold")
             for j, anio in enumerate([2010, 2022]):
                 Gd = G[anio].copy(); Gd["_v"] = (v10 if anio == 2010 else v22).to_numpy()
                 k = np.clip(np.searchsorted(br, Gd._v, side="right") - 1, 0, n - 1)
@@ -118,5 +123,9 @@ with PdfPages(PDF) as pdf:
                      "2022 (REDATAM, pachadotdev/redatam-microdata 2.0.2). Cartografia: CONICET. "
                      "NBI 2022: indicador de INDEC.", fontsize=6.5, color="#444444")
             fig.subplots_adjust(left=0.02, right=0.98, top=0.88, bottom=0.12, wspace=0.03)
-            pdf.savefig(fig); plt.close(fig)
+            rast = os.environ.get("RASTER_DPTO") == "1" and escala == "departamento"
+            if rast:                   # departamento (zona rural) como imagen; la ciudad en vectores
+                for a_ in axes:
+                    a_.set_rasterization_zorder(11.5)
+            pdf.savefig(fig, dpi=120 if rast else "figure"); plt.close(fig)
 print("mapas comparados:", len(I[2010]), "->", PDF)

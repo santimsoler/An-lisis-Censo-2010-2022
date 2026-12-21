@@ -30,10 +30,10 @@ RASTER_DPTO = os.environ.get("RASTER_DPTO", "") == "1"   # solo las paginas del 
 COD = sys.argv[4] if len(sys.argv) > 4 else ("COD_2010" if ANIO == 2010 else "cod_indec")
 
 R = pd.read_csv(os.environ.get("RADIOS", os.path.join(NAC, f"radios{ANIO}.csv")))
-R = R[R.dpto == M["dpto"]].copy()
+R = R[R.radio.astype(str).str.startswith(str(M["dpto"]))].copy()   # departamento (5 digitos) o provincia (2)
 g = gpd.read_file(SHP)
 g["radio"] = pd.to_numeric(g[COD], errors="coerce")
-g = g[g.radio // 10000 == M["dpto"]].to_crs(22185)          # POSGAR 2007 faja 5, en metros
+g = g[g.radio.astype("Int64").astype(str).str.startswith(str(M["dpto"]))].to_crs(22185)          # POSGAR 2007 faja 5, en metros
 g = g.dissolve("radio", aggfunc="first").reset_index()
 g["km2"] = g.geometry.area / 1e6
 g["geometry"] = g.geometry.simplify(float(os.environ.get("SIMPLIFICAR", "5")))   # metros: no se nota y el PDF pesa menos
@@ -55,7 +55,13 @@ _mancha = G[G.urbano].union_all().convex_hull
 _sd = G.hogares.isna() | (G.hogares == 0) | G.hogares.isna()
 G.loc[_sd & G.geometry.representative_point().within(_mancha), "urbano"] = True
 LIMITE = G.union_all().buffer(500)
-_b = G[G.urbano].total_bounds
+import areas
+if areas.AREA:                                # area urbana de un municipio (atlas por departamento de la provincia)
+    G["urbano"] = areas.mascara(G, ANIO)
+CIUDAD = areas.nombre() or M.get("cabecera", M["nombre"])
+if M.get("provincia_entera"):
+    DEPTOS = G.assign(_d=G.radio // 10000).dissolve("_d")[["geometry"]]
+_b = areas.limites(G, ANIO) if areas.AREA else G[G.urbano].total_bounds
 CAJA_URB = box(*_b).buffer(150)               # recuadro ajustado a la ciudad
 print("radios en el mapa:", len(G), "| sin datos:", G.pob.isna().sum(), "| urbanos:", G.urbano.sum())
 
@@ -154,6 +160,8 @@ def pagina(pdf, tit, sec, uni, sub, urbano, escala):
     if br is None:
         return False
     n = len(br) - 1
+    if n < 1:                     # un solo valor en el area: no hay nada que mostrar
+        return False
     col = [CMAP(0.12 + 0.83 * i / max(n - 1, 1)) for i in range(n)]
     clase = np.clip(np.searchsorted(br, sub["_v"], side="right") - 1, 0, n - 1)
     sd = ~np.isfinite(sub["_v"].to_numpy())
@@ -172,14 +180,16 @@ def pagina(pdf, tit, sec, uni, sub, urbano, escala):
     xa, xb = ax.get_xlim(); ya, yb = ax.get_ylim()
     fondo(ax, "ciudad" if urbano else "departamento", (xa, ya, xb, yb), None if urbano else LIMITE)
     # el limite de los radios vuelve a dibujarse encima, en amarillo como en el estudio original
-    sub.boundary.plot(ax=ax, color="#e6c200" if urbano else "#7a6a00", linewidth=0.6 if urbano else 0.3, zorder=9)
+    sub.boundary.plot(ax=ax, color="#e6c200" if urbano else "#7a6a00", linewidth=0.6 if urbano else (0.12 if M.get("provincia_entera") else 0.3), zorder=9)
+    if M.get("provincia_entera") and not urbano:       # limites de los departamentos
+        DEPTOS.boundary.plot(ax=ax, color="black", linewidth=0.7, zorder=12)
     if not urbano:
         G.dissolve().boundary.plot(ax=ax, color="black", linewidth=1.0, zorder=10)
         ax.set_xlim(xa, xb); ax.set_ylim(ya, yb)
     ax.set_axis_off()
     if RASTER or (RASTER_DPTO and escala == "departamento"):   # el mapa va como imagen (los textos siguen siendo texto)
         ax.set_rasterization_zorder(11.5)
-    fig.suptitle(textwrap.fill(tit, 62) + f"\n{M['nombre']} - {escala} - Censo {ANIO}", fontsize=14, fontweight="bold", y=0.97)
+    fig.suptitle(textwrap.fill(tit, 62) + (f"\n{CIUDAD} - area urbana - Censo {ANIO}" if (urbano and areas.AREA) else f"\n{M['nombre']} - {'por radio censal' if M.get('provincia_entera') else escala} - Censo {ANIO}"), fontsize=14, fontweight="bold", y=0.97)
     hand = [Patch(facecolor=c, edgecolor="#4d4d4d", label=f"{fmt(br[i])} a {fmt(br[i + 1])}") for i, c in enumerate(col)]
     if sd[~fuera].any():
         hand.append(Patch(facecolor=GRIS_SD, edgecolor="#4d4d4d", hatch="///" if urbano else None,
@@ -202,8 +212,8 @@ with PdfPages(PDF) as pdf:
             continue
         URB = gpd.clip(G, CAJA_URB)
         URB = URB[URB.geometry.area > 500]
-        a = pagina(pdf, tit, sec, uni, URB, True, "radio urbano")
-        b = pagina(pdf, tit, sec, uni, G, False, "departamento")
+        a = pagina(pdf, tit, sec, uni, URB, True, "radio urbano") if areas.HACER_CIUDAD else 0
+        b = pagina(pdf, tit, sec, uni, G, False, "departamento") if areas.HACER_DPTO else 0
         hechas += a + b
 print("paginas:", hechas, "->", PDF)
 G.drop(columns="geometry").to_csv(PDF.replace(".pdf", "_radios.csv"), index=False)

@@ -33,6 +33,9 @@ for _f in sorted(__import__("glob").glob(os.path.join(_raiz, "data", "provincias
                           "centro": (float(_r["lon_centro"]), float(_r["lat_centro"])),
                           "municipios_2010": [int(x) for x in _r.get("municipios", "").split(";") if x]}
 MUNICIPIOS["goya"].setdefault("cabecera", "Goya")
+# toda la provincia como un "departamento" (solo paginas de escala departamento): atlas provincial por radio
+MUNICIPIOS["provincia_corrientes"] = {"nombre": "Provincia de Corrientes", "provincia": "Corrientes", "prov": 18, "dpto": 18,
+                                      "centro": (-58.0, -28.7), "provincia_entera": True}
 MUNICIPIO = os.environ.get("MUNICIPIO", "goya")
 M = MUNICIPIOS[MUNICIPIO]
 DATA = os.path.join("data", MUNICIPIO)      # insumos propios del municipio

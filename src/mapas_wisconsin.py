@@ -41,7 +41,7 @@ G10["frac"] = G10.radio // 100
 
 # ---------------------------------------------------------------- datos por radio (en la geografia 2010)
 R = pd.read_csv(ARCH)
-R = R[R.radio // 10000 == M["dpto"]].copy()
+R = R[R.radio.astype(str).str.startswith(str(M["dpto"]))].copy()
 if ANIO == 2022:
     # NBI oficial del INDEC 2022
     for a, b in [("h_nbi", "h_of_nbi_tot"), ("h_viv_nbi", "h_of_nbi_viv"), ("h_san", "h_of_nbi_san"),
@@ -71,7 +71,7 @@ FRA["km2"] = FRA.area / 1e6
 CIUDAD_FR = M.get("fracciones_ciudad_2010")
 if not CIUDAD_FR:   # resto de los departamentos: fracciones 2010 con radios mayormente en la cabecera
     _m = pd.read_csv(os.path.join(NAC, "radios2010.csv"))
-    _m = _m[(_m.radio // 10000 == M["dpto"]) & (_m.hogares > 0)]
+    _m = _m[_m.radio.astype(str).str.startswith(str(M["dpto"])) & (_m.hogares > 0)]
     _urb = _m[_m.h_en_cab / _m.hogares >= 0.5].radio
     CIUDAD_FR = sorted((_urb // 100).unique().tolist())
     CIUDAD_RAD = set(_urb)
@@ -82,6 +82,10 @@ RASTER_CIUDAD = int(os.environ.get("RASTER_CIUDAD", 0))   # dpi de la imagen de 
 # (sin los radios grandes de borde, que tienen la mayoria de sus hogares en la ciudad pero se extienden por el campo)
 x0, y0, x1, y1 = (RAD[RAD.radio.isin(CIUDAD_RAD) & (RAD.km2 < 3)].total_bounds if "CIUDAD_RAD" in globals()
                   else FRA[FRA.frac.isin(CIUDAD_FR)].total_bounds)
+import areas
+CIUDAD = areas.nombre()
+if areas.AREA:                       # area urbana de un municipio: el cuadro son sus radios
+    x0, y0, x1, y1 = areas.limites(RAD, 2010)   # el atlas comparable usa la geometria 2010 en los dos censos
 pad = 0.06 * max(x1 - x0, y1 - y0)
 CAJA = (x0 - pad, y0 - pad, x1 + pad, y1 + pad)
 LIMITE = FRA.union_all().buffer(500)
@@ -185,8 +189,11 @@ def pagina(pdf, sec, tit, v, D, cortes, uni, ciudad, por_fraccion):
     ax = fig.add_axes([0.04, 0.09, 0.92, 0.77])
     if ciudad:          # solo los poligonos que se ven: los radios rurales grandes y detallados no entran al PDF
         vis = D.intersects(box(*CAJA)).to_numpy()
-        D = D[vis].copy(); fc = [c for c, m in zip(fc, vis) if m]
-        D["geometry"] = D.geometry.intersection(box(*CAJA).buffer(300))   # sin las partes fuera del cuadro
+        D = D[vis].copy(); D["_fc"] = [c for c, m in zip(fc, vis) if m]
+        D["geometry"] = D.geometry.make_valid()
+        D = gpd.clip(D, box(*CAJA).buffer(300))                            # sin las partes fuera del cuadro
+        D = D[D.geom_type.isin(["Polygon", "MultiPolygon"])]
+        fc = list(D._fc)
     D.plot(ax=ax, color=fc, edgecolor="none", zorder=1)
     if ciudad:
         ax.set_xlim(CAJA[0], CAJA[2]); ax.set_ylim(CAJA[1], CAJA[3])
@@ -195,6 +202,8 @@ def pagina(pdf, sec, tit, v, D, cortes, uni, ciudad, por_fraccion):
         ax.set_xlim(a - pd_, c_ + pd_); ax.set_ylim(b - pd_, e + pd_)
     xa, xb = ax.get_xlim(); ya, yb = ax.get_ylim()
     fondo(ax, "ciudad" if ciudad else "departamento", (xa, ya, xb, yb), None if ciudad else LIMITE)
+    if M.get("provincia_entera") and not ciudad:       # limites de los departamentos
+        FRA.assign(_d=FRA.frac // 100).dissolve("_d").boundary.plot(ax=ax, color="black", linewidth=0.7, zorder=12)
     D.boundary.plot(ax=ax, color="#e6c200" if ciudad else "#555555", linewidth=0.8 if ciudad else 0.4, zorder=9)
     if not ciudad:
         FRA.dissolve().boundary.plot(ax=ax, color="black", linewidth=1.1, zorder=10)
@@ -205,7 +214,7 @@ def pagina(pdf, sec, tit, v, D, cortes, uni, ciudad, por_fraccion):
         ax.set_rasterization_zorder(11.5)
     elif RASTER_CIUDAD and ciudad:      # ciudad: colores, agua y calles como imagen de alta resolucion; bordes y textos en vectores
         ax.set_rasterization_zorder(8.5)
-    fig.suptitle(f"{tit}\n{M['nombre']} - {'radio urbano' if ciudad else 'departamento'} - Censo {ANIO}",
+    fig.suptitle(f"{tit}\n" + (f"{CIUDAD} - area urbana" if (ciudad and CIUDAD) else f"{M['nombre']} - {'radio urbano' if ciudad else ('por fraccion censal' if M.get('provincia_entera') else 'departamento')}") + f" - Censo {ANIO}",
                  fontsize=13, fontweight="bold", y=0.975)
     lab = [f"Menos de {fmt(cortes[0])}"] + [f"{fmt(cortes[i])} - {fmt(cortes[i + 1])}" for i in range(n - 2)] + \
           [f"Mas de {fmt(cortes[-1])}"]
@@ -224,8 +233,9 @@ with PdfPages(PDF) as pdf:
     for sec, tit, f, uni, c_urb, c_dep, urb_frac in IND:
         Dc = FRA if urb_frac else RAD
         vc = ser(Dc, f)
-        hechas += pagina(pdf, sec, tit, vc, Dc, c_urb, uni, True, urb_frac)
-        if c_dep != "no":
+        if areas.HACER_CIUDAD:
+            hechas += pagina(pdf, sec, tit, vc, Dc, c_urb, uni, True, urb_frac)
+        if c_dep != "no" and areas.HACER_DPTO:
             vd = ser(FRA, f)
             hechas += pagina(pdf, sec, tit, vd, FRA, c_dep, uni, False, True)
 print("paginas:", hechas, "->", PDF)

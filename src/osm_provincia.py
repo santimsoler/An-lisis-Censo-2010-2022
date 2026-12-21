@@ -28,6 +28,8 @@ def guardar(carpeta, nombre, elementos):
 
 
 for k, m in MUNICIPIOS.items():
+    if m.get("provincia_entera"):
+        continue
     if m.get("prov") != PROV or k == "goya":          # Goya ya tiene sus capas
         continue
     d = m["dpto"]; r = dep.loc[d]

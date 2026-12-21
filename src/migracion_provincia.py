@@ -12,6 +12,8 @@ PROV = int(os.environ.get("PROV", 18))
 OUT = os.path.join("salidas", "provincias", str(PROV))
 filas = {}
 for k, m in MUNICIPIOS.items():
+    if m.get("provincia_entera"):
+        continue
     if m.get("prov") != PROV:
         continue
     f = glob.glob(os.path.join("salidas", k, f"Migracion_{m['nombre']}_2010_2022.xlsx"))

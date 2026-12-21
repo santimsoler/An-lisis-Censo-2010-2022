@@ -12,6 +12,8 @@ PROV = int(os.environ.get("PROV", 18))
 OUT = os.path.join("salidas", "provincias", str(PROV))
 filas, todos = {}, []
 for k, m in MUNICIPIOS.items():
+    if m.get("provincia_entera"):
+        continue
     f = os.path.join("salidas", k, "accesibilidad_escolar_resumen.csv")
     if m.get("prov") != PROV or not os.path.exists(f):
         continue
