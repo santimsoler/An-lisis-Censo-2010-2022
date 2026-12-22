@@ -1,7 +1,8 @@
 # ===== CELDA 8 - CORRIENTES: HISTORIAL DE INUNDACIONES (radar Sentinel-1, altura de los rios y lluvia) =====
 # Pegar en UNA celda de Colab y ejecutar. Por defecto hace Goya y Corrientes (capital): 20 a 40 minutos cada una.
 # Para otras ciudades, cambiar la lista CIUDADES (los nombres estan abajo, en CAJAS), o poner CIUDADES = "todas".
-# Si se corta, volver a ejecutar: saltea lo que ya bajo. Cada ciudad deja su zip y se baja al celular al terminar.
+# Si se corta, volver a ejecutar: saltea las pasadas que ya bajo y completa las que faltan. Cada ciudad deja su zip
+# y se baja al celular al terminar.
 # Baja, sin cuentas ni claves:
 #  1) Sentinel-1 (radar, ve a traves de las nubes), todas las pasadas desde 2015, de Microsoft Planetary Computer.
 #     No guarda la imagen: guarda por pasada una mascara de agua de 10 m con tres umbrales (-15, -18 y -21 dB).
@@ -87,8 +88,7 @@ def radar(nombre, caja, OUT):
     json.dump({"epsg": epsg, "transform": list(transf)[:6], "ancho": w, "alto": h, "caja": caja,
                "umbrales_db": {"bit1": -15, "bit2": -18, "bit4": -21}, "bit128": "sin dato"},
               open(f"{OUT}/grilla.json", "w"), indent=1)
-    cat = pystac_client.Client.open("https://planetarycomputer.microsoft.com/api/stac/v1",
-                                    modifier=planetary_computer.sign_inplace)
+    cat = pystac_client.Client.open("https://planetarycomputer.microsoft.com/api/stac/v1")   # se firma cada imagen al usarla
     items = list(cat.search(collections=["sentinel-1-rtc"], bbox=caja, datetime=f"{DESDE}/{HASTA}").items())
     log(f"  {len(items)} pasadas de Sentinel-1")
     os.makedirs(f"{OUT}/s1", exist_ok=True)
@@ -101,7 +101,7 @@ def radar(nombre, caja, OUT):
         if os.path.exists(f): continue
         for intento in range(3):
             try:
-                href = it.assets["vv"].href
+                href = planetary_computer.sign(it.assets["vv"].href)   # firma nueva: la anterior vence en una hora
                 with rasterio.open(href) as src, WarpedVRT(src, crs=f"EPSG:{epsg}", transform=transf, width=w, height=h,
                                                            resampling=Resampling.bilinear, nodata=0) as v:
                     a = v.read(1).astype("float32")
@@ -109,7 +109,6 @@ def radar(nombre, caja, OUT):
             except Exception as e:
                 a = None; time.sleep(5 * (intento + 1))
                 if intento == 2: log(f"    fallo {it.id}: {type(e).__name__}")
-                else: it = planetary_computer.sign(it)
         if a is None: continue
         sin = ~(a > 0)
         db = 10 * np.log10(np.where(sin, 1, a))
@@ -120,6 +119,8 @@ def radar(nombre, caja, OUT):
         meta[-1]["pct_valido"] = round(100 * (1 - sin.mean()), 1)
         if i % 25 == 0: log(f"    {i + 1}/{len(items)} {it.datetime:%Y-%m-%d}")
     pd.DataFrame(meta).to_csv(f"{OUT}/s1_pasadas.csv", index=False)
+    hechas = sum(os.path.exists(f"{OUT}/s1/{m['archivo']}") for m in meta)
+    log(f"  radar: {hechas} de {len(meta)} pasadas bajadas" + ("" if hechas == len(meta) else " (volver a ejecutar para completar)"))
 
 
 def lluvia(nombre, caja, OUT):
@@ -190,7 +191,6 @@ def rios(nombre, caja, OUT):
 lista = list(CAJAS) if CIUDADES == "todas" else CIUDADES
 for nombre in lista:
     caja = CAJAS[nombre]; OUT = f"inundaciones_{slug(nombre)}"; zf = OUT + ".zip"
-    if os.path.exists(zf): log(f"\n{nombre}: ya estaba ({zf})"); continue
     os.makedirs(OUT, exist_ok=True)
     log(f"\n===== {nombre} =====")
     lluvia(nombre, caja, OUT)
