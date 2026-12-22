@@ -94,7 +94,7 @@ def radar(nombre, caja, OUT):
     os.makedirs(f"{OUT}/s1", exist_ok=True)
     meta = []
     for i, it in enumerate(sorted(items, key=lambda x: x.datetime)):
-        f = f"{OUT}/s1/{it.datetime:%Y%m%d_%H%M}_{it.id[-6:]}.npz"
+        f = f"{OUT}/s1/{it.datetime:%Y%m%d_%H%M%S}_{it.id.split('_')[-2]}.npz"   # un archivo por cuadro (dos cuadros pueden tener el mismo minuto)
         p = it.properties
         meta.append({"archivo": os.path.basename(f), "fecha": it.datetime.isoformat(), "plataforma": p.get("platform"),
                      "orbita": p.get("sat:orbit_state"), "orbita_relativa": p.get("sat:relative_orbit")})
