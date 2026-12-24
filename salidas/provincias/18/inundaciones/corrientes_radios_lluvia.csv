@@ -1,0 +1,449 @@
+radio,veces_exceso_3pct,exceso_medio_pct,dist_plaza_km,zona
+180210301,4,1.64,10.43,periferia (más de 3 km)
+180212712,2,0.5,4.7,periferia (más de 3 km)
+180210210,2,0.34,6.27,periferia (más de 3 km)
+180211001,1,1.37,4.41,periferia (más de 3 km)
+180210906,1,1.23,3.77,periferia (más de 3 km)
+180210905,1,0.77,3.18,periferia (más de 3 km)
+180211101,1,0.57,5.1,periferia (más de 3 km)
+180210202,1,0.55,13.32,periferia (más de 3 km)
+180210903,1,0.53,2.8,"intermedia (1,5 a 3 km)"
+180212908,1,0.29,4.67,periferia (más de 3 km)
+180211910,1,0.22,2.54,"intermedia (1,5 a 3 km)"
+180210402,0,0.28,5.38,periferia (más de 3 km)
+180210805,0,0.2,2.47,"intermedia (1,5 a 3 km)"
+180210408,0,0.18,6.11,periferia (más de 3 km)
+180211102,0,0.11,5.63,periferia (más de 3 km)
+180210804,0,0.1,2.1,"intermedia (1,5 a 3 km)"
+180210412,0,0.09,9.98,periferia (más de 3 km)
+180212711,0,0.09,4.01,periferia (más de 3 km)
+180212203,0,0.08,6.53,periferia (más de 3 km)
+180210213,0,0.07,8.69,periferia (más de 3 km)
+180211912,0,0.06,3.05,periferia (más de 3 km)
+180212517,0,0.06,5.0,periferia (más de 3 km)
+180210604,0,0.04,1.14,"casco (menos de 1,5 km de la plaza)"
+180212603,0,0.04,2.19,"intermedia (1,5 a 3 km)"
+180212407,0,0.04,4.24,periferia (más de 3 km)
+180212610,0,0.04,2.71,"intermedia (1,5 a 3 km)"
+180210801,0,0.03,1.87,"intermedia (1,5 a 3 km)"
+180212207,0,0.03,7.33,periferia (más de 3 km)
+180210601,0,0.03,0.88,"casco (menos de 1,5 km de la plaza)"
+180212616,0,0.03,3.03,periferia (más de 3 km)
+180210701,0,0.02,1.15,"casco (menos de 1,5 km de la plaza)"
+180211911,0,0.02,2.77,"intermedia (1,5 a 3 km)"
+180210206,0,0.02,6.87,periferia (más de 3 km)
+180211110,0,0.02,6.08,periferia (más de 3 km)
+180210605,0,0.02,1.53,"intermedia (1,5 a 3 km)"
+180211313,0,0.02,1.43,"casco (menos de 1,5 km de la plaza)"
+180212311,0,0.02,5.82,periferia (más de 3 km)
+180213210,0,0.02,7.57,periferia (más de 3 km)
+180210411,0,0.02,9.99,periferia (más de 3 km)
+180210702,0,0.01,1.51,"intermedia (1,5 a 3 km)"
+180210803,0,0.01,1.94,"intermedia (1,5 a 3 km)"
+180211203,0,0.01,4.27,periferia (más de 3 km)
+180211306,0,0.01,2.96,"intermedia (1,5 a 3 km)"
+180213214,0,0.01,7.89,periferia (más de 3 km)
+180212008,0,0.01,1.84,"intermedia (1,5 a 3 km)"
+180212202,0,0.01,6.31,periferia (más de 3 km)
+180210211,0,0.01,7.88,periferia (más de 3 km)
+180212014,0,0.01,1.84,"intermedia (1,5 a 3 km)"
+180212701,0,0.01,3.43,periferia (más de 3 km)
+180212505,0,0.01,3.0,periferia (más de 3 km)
+180212702,0,0.01,3.08,periferia (más de 3 km)
+180212706,0,0.01,3.51,periferia (más de 3 km)
+180213005,0,0.01,6.93,periferia (más de 3 km)
+180213106,0,0.01,7.2,periferia (más de 3 km)
+180213010,0,0.01,5.98,periferia (más de 3 km)
+180213104,0,0.01,6.72,periferia (más de 3 km)
+180212919,0,0.01,5.62,periferia (más de 3 km)
+180211003,0,0.0,4.88,periferia (más de 3 km)
+180211115,0,0.0,6.58,periferia (más de 3 km)
+180211007,0,0.0,4.19,periferia (más de 3 km)
+180211006,0,0.0,4.72,periferia (más de 3 km)
+180210907,0,0.0,3.92,periferia (más de 3 km)
+180211112,0,0.0,5.69,periferia (más de 3 km)
+180211005,0,0.0,5.17,periferia (más de 3 km)
+180210802,0,0.0,1.59,"intermedia (1,5 a 3 km)"
+180210709,0,0.0,0.72,"casco (menos de 1,5 km de la plaza)"
+180211405,0,0.0,0.13,"casco (menos de 1,5 km de la plaza)"
+180211404,0,0.0,0.52,"casco (menos de 1,5 km de la plaza)"
+180210608,0,0.0,0.87,"casco (menos de 1,5 km de la plaza)"
+180211403,0,0.0,0.83,"casco (menos de 1,5 km de la plaza)"
+180210610,0,0.0,0.62,"casco (menos de 1,5 km de la plaza)"
+180211402,0,0.0,1.12,"casco (menos de 1,5 km de la plaza)"
+180210611,0,0.0,0.41,"casco (menos de 1,5 km de la plaza)"
+180211301,0,0.0,1.33,"casco (menos de 1,5 km de la plaza)"
+180210613,0,0.0,0.21,"casco (menos de 1,5 km de la plaza)"
+180211303,0,0.0,1.64,"intermedia (1,5 a 3 km)"
+180211406,0,0.0,0.43,"casco (menos de 1,5 km de la plaza)"
+180211305,0,0.0,2.31,"intermedia (1,5 a 3 km)"
+180211407,0,0.0,0.62,"casco (menos de 1,5 km de la plaza)"
+180211202,0,0.0,3.94,periferia (más de 3 km)
+180210607,0,0.0,1.0,"casco (menos de 1,5 km de la plaza)"
+180211408,0,0.0,0.82,"casco (menos de 1,5 km de la plaza)"
+180211304,0,0.0,2.06,"intermedia (1,5 a 3 km)"
+180210609,0,0.0,0.76,"casco (menos de 1,5 km de la plaza)"
+180211409,0,0.0,1.07,"casco (menos de 1,5 km de la plaza)"
+180210612,0,0.0,0.48,"casco (menos de 1,5 km de la plaza)"
+180211201,0,0.0,3.69,periferia (más de 3 km)
+180211414,0,0.0,0.17,"casco (menos de 1,5 km de la plaza)"
+180212018,0,0.0,2.35,"intermedia (1,5 a 3 km)"
+180212111,0,0.0,5.11,periferia (más de 3 km)
+180212017,0,0.0,2.63,"intermedia (1,5 a 3 km)"
+180211906,0,0.0,2.31,"intermedia (1,5 a 3 km)"
+180212602,0,0.0,2.04,"intermedia (1,5 a 3 km)"
+180211905,0,0.0,2.27,"intermedia (1,5 a 3 km)"
+180212119,0,0.0,4.17,periferia (más de 3 km)
+180211904,0,0.0,2.21,"intermedia (1,5 a 3 km)"
+180211903,0,0.0,2.22,"intermedia (1,5 a 3 km)"
+180210308,0,0.0,11.68,periferia (más de 3 km)
+180212601,0,0.0,2.1,"intermedia (1,5 a 3 km)"
+180212120,0,0.0,4.7,periferia (más de 3 km)
+180212019,0,0.0,2.51,"intermedia (1,5 a 3 km)"
+180212605,0,0.0,2.25,"intermedia (1,5 a 3 km)"
+180211913,0,0.0,2.8,"intermedia (1,5 a 3 km)"
+180212405,0,0.0,3.52,periferia (más de 3 km)
+180212404,0,0.0,3.55,periferia (más de 3 km)
+180212110,0,0.0,5.61,periferia (más de 3 km)
+180212406,0,0.0,3.88,periferia (más de 3 km)
+180212403,0,0.0,3.34,periferia (más de 3 km)
+180210413,0,0.0,10.08,periferia (más de 3 km)
+180210410,0,0.0,9.72,periferia (más de 3 km)
+180211104,0,0.0,5.73,periferia (más de 3 km)
+180211105,0,0.0,5.96,periferia (más de 3 km)
+180211106,0,0.0,5.53,periferia (más de 3 km)
+180211107,0,0.0,5.22,periferia (más de 3 km)
+180211002,0,0.0,4.92,periferia (más de 3 km)
+180211109,0,0.0,6.43,periferia (más de 3 km)
+180211111,0,0.0,5.64,periferia (más de 3 km)
+180211004,0,0.0,5.26,periferia (más de 3 km)
+180210708,0,0.0,0.82,"casco (menos de 1,5 km de la plaza)"
+180211113,0,0.0,5.76,periferia (más de 3 km)
+180211008,0,0.0,4.58,periferia (más de 3 km)
+180211010,0,0.0,5.04,periferia (más de 3 km)
+180210602,0,0.0,0.52,"casco (menos de 1,5 km de la plaza)"
+180211009,0,0.0,4.87,periferia (más de 3 km)
+180211011,0,0.0,5.29,periferia (más de 3 km)
+180210904,0,0.0,2.99,"intermedia (1,5 a 3 km)"
+180210908,0,0.0,3.57,periferia (más de 3 km)
+180210707,0,0.0,1.04,"casco (menos de 1,5 km de la plaza)"
+180210703,0,0.0,1.28,"casco (menos de 1,5 km de la plaza)"
+180210810,0,0.0,1.52,"intermedia (1,5 a 3 km)"
+180210809,0,0.0,1.76,"intermedia (1,5 a 3 km)"
+180211012,0,0.0,5.41,periferia (más de 3 km)
+180210901,0,0.0,2.67,"intermedia (1,5 a 3 km)"
+180210808,0,0.0,2.01,"intermedia (1,5 a 3 km)"
+180210807,0,0.0,2.16,"intermedia (1,5 a 3 km)"
+180210710,0,0.0,0.77,"casco (menos de 1,5 km de la plaza)"
+180211016,0,0.0,4.73,periferia (más de 3 km)
+180211017,0,0.0,4.42,periferia (más de 3 km)
+180210806,0,0.0,2.38,"intermedia (1,5 a 3 km)"
+180211014,0,0.0,5.13,periferia (más de 3 km)
+180211013,0,0.0,5.33,periferia (más de 3 km)
+180210706,0,0.0,1.04,"casco (menos de 1,5 km de la plaza)"
+180210705,0,0.0,1.12,"casco (menos de 1,5 km de la plaza)"
+180210910,0,0.0,3.53,periferia (más de 3 km)
+180211015,0,0.0,4.88,periferia (más de 3 km)
+180210715,0,0.0,0.37,"casco (menos de 1,5 km de la plaza)"
+180210714,0,0.0,0.47,"casco (menos de 1,5 km de la plaza)"
+180210902,0,0.0,2.59,"intermedia (1,5 a 3 km)"
+180210913,0,0.0,2.92,"intermedia (1,5 a 3 km)"
+180210811,0,0.0,1.38,"casco (menos de 1,5 km de la plaza)"
+180210713,0,0.0,0.66,"casco (menos de 1,5 km de la plaza)"
+180210712,0,0.0,0.78,"casco (menos de 1,5 km de la plaza)"
+180210603,0,0.0,0.74,"casco (menos de 1,5 km de la plaza)"
+180210711,0,0.0,0.86,"casco (menos de 1,5 km de la plaza)"
+180211401,0,0.0,1.0,"casco (menos de 1,5 km de la plaza)"
+180210704,0,0.0,1.23,"casco (menos de 1,5 km de la plaza)"
+180210812,0,0.0,1.41,"casco (menos de 1,5 km de la plaza)"
+180211018,0,0.0,4.66,periferia (más de 3 km)
+180210813,0,0.0,1.67,"intermedia (1,5 a 3 km)"
+180210909,0,0.0,3.76,periferia (más de 3 km)
+180210912,0,0.0,3.15,periferia (más de 3 km)
+180210814,0,0.0,1.92,"intermedia (1,5 a 3 km)"
+180210911,0,0.0,3.33,periferia (más de 3 km)
+180211204,0,0.0,4.59,periferia (más de 3 km)
+180211702,0,0.0,1.39,"casco (menos de 1,5 km de la plaza)"
+180210606,0,0.0,1.2,"casco (menos de 1,5 km de la plaza)"
+180211413,0,0.0,0.44,"casco (menos de 1,5 km de la plaza)"
+180211412,0,0.0,0.82,"casco (menos de 1,5 km de la plaza)"
+180211410,0,0.0,1.07,"casco (menos de 1,5 km de la plaza)"
+180211302,0,0.0,1.4,"casco (menos de 1,5 km de la plaza)"
+180211207,0,0.0,4.3,periferia (más de 3 km)
+180211701,0,0.0,1.75,"intermedia (1,5 a 3 km)"
+180211311,0,0.0,1.97,"intermedia (1,5 a 3 km)"
+180211704,0,0.0,0.99,"casco (menos de 1,5 km de la plaza)"
+180211703,0,0.0,1.25,"casco (menos de 1,5 km de la plaza)"
+180211206,0,0.0,4.61,periferia (más de 3 km)
+180211705,0,0.0,0.71,"casco (menos de 1,5 km de la plaza)"
+180211706,0,0.0,0.44,"casco (menos de 1,5 km de la plaza)"
+180211411,0,0.0,1.08,"casco (menos de 1,5 km de la plaza)"
+180211312,0,0.0,1.51,"intermedia (1,5 a 3 km)"
+180211601,0,0.0,0.38,"casco (menos de 1,5 km de la plaza)"
+180211602,0,0.0,0.57,"casco (menos de 1,5 km de la plaza)"
+180211501,0,0.0,0.72,"casco (menos de 1,5 km de la plaza)"
+180211502,0,0.0,0.87,"casco (menos de 1,5 km de la plaza)"
+180211503,0,0.0,1.11,"casco (menos de 1,5 km de la plaza)"
+180211315,0,0.0,2.14,"intermedia (1,5 a 3 km)"
+180211209,0,0.0,4.29,periferia (más de 3 km)
+180211310,0,0.0,2.5,"intermedia (1,5 a 3 km)"
+180211208,0,0.0,3.75,periferia (más de 3 km)
+180211314,0,0.0,1.78,"intermedia (1,5 a 3 km)"
+180211711,0,0.0,1.26,"casco (menos de 1,5 km de la plaza)"
+180211710,0,0.0,1.1,"casco (menos de 1,5 km de la plaza)"
+180211709,0,0.0,0.96,"casco (menos de 1,5 km de la plaza)"
+180211504,0,0.0,1.1,"casco (menos de 1,5 km de la plaza)"
+180211708,0,0.0,0.81,"casco (menos de 1,5 km de la plaza)"
+180211309,0,0.0,2.83,"intermedia (1,5 a 3 km)"
+180211707,0,0.0,0.71,"casco (menos de 1,5 km de la plaza)"
+180211605,0,0.0,0.62,"casco (menos de 1,5 km de la plaza)"
+180211210,0,0.0,4.54,periferia (más de 3 km)
+180211604,0,0.0,0.69,"casco (menos de 1,5 km de la plaza)"
+180211712,0,0.0,1.49,"casco (menos de 1,5 km de la plaza)"
+180211308,0,0.0,3.12,periferia (más de 3 km)
+180211603,0,0.0,0.85,"casco (menos de 1,5 km de la plaza)"
+180211509,0,0.0,0.93,"casco (menos de 1,5 km de la plaza)"
+180211508,0,0.0,1.15,"casco (menos de 1,5 km de la plaza)"
+180211505,0,0.0,1.45,"casco (menos de 1,5 km de la plaza)"
+180211307,0,0.0,3.42,periferia (más de 3 km)
+180211211,0,0.0,4.82,periferia (más de 3 km)
+180211606,0,0.0,0.82,"casco (menos de 1,5 km de la plaza)"
+180211607,0,0.0,0.88,"casco (menos de 1,5 km de la plaza)"
+180211506,0,0.0,2.02,"intermedia (1,5 a 3 km)"
+180211510,0,0.0,1.15,"casco (menos de 1,5 km de la plaza)"
+180211316,0,0.0,2.4,"intermedia (1,5 a 3 km)"
+180211215,0,0.0,3.7,periferia (más de 3 km)
+180211507,0,0.0,1.5,"intermedia (1,5 a 3 km)"
+180211802,0,0.0,1.73,"intermedia (1,5 a 3 km)"
+180211803,0,0.0,1.59,"intermedia (1,5 a 3 km)"
+180211214,0,0.0,4.12,periferia (más de 3 km)
+180211317,0,0.0,2.79,"intermedia (1,5 a 3 km)"
+180211804,0,0.0,1.47,"casco (menos de 1,5 km de la plaza)"
+180211805,0,0.0,1.34,"casco (menos de 1,5 km de la plaza)"
+180211806,0,0.0,1.24,"casco (menos de 1,5 km de la plaza)"
+180211511,0,0.0,1.36,"casco (menos de 1,5 km de la plaza)"
+180211808,0,0.0,1.13,"casco (menos de 1,5 km de la plaza)"
+180211512,0,0.0,1.63,"intermedia (1,5 a 3 km)"
+180211213,0,0.0,4.59,periferia (más de 3 km)
+180211610,0,0.0,1.06,"casco (menos de 1,5 km de la plaza)"
+180211318,0,0.0,3.21,periferia (más de 3 km)
+180211321,0,0.0,2.44,"intermedia (1,5 a 3 km)"
+180211608,0,0.0,1.13,"casco (menos de 1,5 km de la plaza)"
+180211212,0,0.0,4.93,periferia (más de 3 km)
+180211319,0,0.0,3.46,periferia (más de 3 km)
+180211320,0,0.0,2.76,"intermedia (1,5 a 3 km)"
+180212001,0,0.0,1.36,"casco (menos de 1,5 km de la plaza)"
+180211216,0,0.0,3.75,periferia (más de 3 km)
+180211807,0,0.0,1.22,"casco (menos de 1,5 km de la plaza)"
+180211609,0,0.0,1.15,"casco (menos de 1,5 km de la plaza)"
+180212002,0,0.0,1.72,"intermedia (1,5 a 3 km)"
+180212009,0,0.0,1.56,"intermedia (1,5 a 3 km)"
+180212010,0,0.0,1.52,"intermedia (1,5 a 3 km)"
+180211217,0,0.0,4.18,periferia (más de 3 km)
+180211815,0,0.0,2.08,"intermedia (1,5 a 3 km)"
+180212101,0,0.0,2.52,"intermedia (1,5 a 3 km)"
+180211611,0,0.0,1.32,"casco (menos de 1,5 km de la plaza)"
+180212003,0,0.0,2.05,"intermedia (1,5 a 3 km)"
+180212102,0,0.0,2.73,"intermedia (1,5 a 3 km)"
+180211811,0,0.0,1.65,"intermedia (1,5 a 3 km)"
+180211612,0,0.0,1.3,"casco (menos de 1,5 km de la plaza)"
+180212004,0,0.0,2.27,"intermedia (1,5 a 3 km)"
+180212103,0,0.0,2.97,"intermedia (1,5 a 3 km)"
+180211810,0,0.0,1.52,"intermedia (1,5 a 3 km)"
+180211809,0,0.0,1.45,"casco (menos de 1,5 km de la plaza)"
+180212106,0,0.0,3.34,periferia (más de 3 km)
+180211814,0,0.0,1.95,"intermedia (1,5 a 3 km)"
+180211813,0,0.0,1.95,"intermedia (1,5 a 3 km)"
+180211613,0,0.0,1.5,"intermedia (1,5 a 3 km)"
+180212007,0,0.0,2.08,"intermedia (1,5 a 3 km)"
+180212006,0,0.0,2.31,"intermedia (1,5 a 3 km)"
+180212107,0,0.0,3.94,periferia (más de 3 km)
+180212005,0,0.0,2.37,"intermedia (1,5 a 3 km)"
+180212204,0,0.0,6.9,periferia (más de 3 km)
+180212104,0,0.0,3.04,periferia (más de 3 km)
+180212013,0,0.0,1.71,"intermedia (1,5 a 3 km)"
+180212012,0,0.0,1.72,"intermedia (1,5 a 3 km)"
+180212206,0,0.0,7.37,periferia (más de 3 km)
+180212105,0,0.0,3.42,periferia (más de 3 km)
+180211812,0,0.0,1.89,"intermedia (1,5 a 3 km)"
+180211909,0,0.0,2.32,"intermedia (1,5 a 3 km)"
+180211901,0,0.0,1.82,"intermedia (1,5 a 3 km)"
+180211902,0,0.0,1.78,"intermedia (1,5 a 3 km)"
+180212118,0,0.0,2.73,"intermedia (1,5 a 3 km)"
+180212015,0,0.0,2.08,"intermedia (1,5 a 3 km)"
+180212117,0,0.0,2.94,"intermedia (1,5 a 3 km)"
+180212016,0,0.0,2.26,"intermedia (1,5 a 3 km)"
+180212011,0,0.0,1.81,"intermedia (1,5 a 3 km)"
+180212108,0,0.0,4.82,periferia (más de 3 km)
+180212116,0,0.0,3.1,periferia (más de 3 km)
+180212205,0,0.0,6.93,periferia (más de 3 km)
+180212115,0,0.0,3.22,periferia (más de 3 km)
+180212112,0,0.0,4.37,periferia (más de 3 km)
+180212114,0,0.0,3.53,periferia (más de 3 km)
+180211908,0,0.0,2.4,"intermedia (1,5 a 3 km)"
+180212113,0,0.0,3.86,periferia (más de 3 km)
+180212501,0,0.0,2.35,"intermedia (1,5 a 3 km)"
+180211907,0,0.0,2.3,"intermedia (1,5 a 3 km)"
+180212401,0,0.0,3.26,periferia (más de 3 km)
+180212502,0,0.0,2.57,"intermedia (1,5 a 3 km)"
+180212020,0,0.0,2.86,"intermedia (1,5 a 3 km)"
+180212606,0,0.0,2.37,"intermedia (1,5 a 3 km)"
+180212408,0,0.0,4.54,periferia (más de 3 km)
+180212411,0,0.0,3.76,periferia (más de 3 km)
+180212301,0,0.0,4.92,periferia (más de 3 km)
+180211914,0,0.0,2.61,"intermedia (1,5 a 3 km)"
+180212121,0,0.0,5.64,periferia (más de 3 km)
+180210216,0,-0.0,8.14,periferia (más de 3 km)
+180211915,0,0.0,2.54,"intermedia (1,5 a 3 km)"
+180212402,0,0.0,3.15,periferia (más de 3 km)
+180212302,0,0.0,5.24,periferia (más de 3 km)
+180212607,0,0.0,2.49,"intermedia (1,5 a 3 km)"
+180212604,0,0.0,2.5,"intermedia (1,5 a 3 km)"
+180211916,0,0.0,2.61,"intermedia (1,5 a 3 km)"
+180212303,0,0.0,5.4,periferia (más de 3 km)
+180212412,0,0.0,3.75,periferia (más de 3 km)
+180212410,0,0.0,4.16,periferia (más de 3 km)
+180212504,0,0.0,2.99,"intermedia (1,5 a 3 km)"
+180212609,0,0.0,2.65,"intermedia (1,5 a 3 km)"
+180212414,0,0.0,3.9,periferia (más de 3 km)
+180212413,0,0.0,3.53,periferia (más de 3 km)
+180212409,0,0.0,4.61,periferia (más de 3 km)
+180211917,0,0.0,2.72,"intermedia (1,5 a 3 km)"
+180211918,0,0.0,2.85,"intermedia (1,5 a 3 km)"
+180212415,0,0.0,4.23,periferia (más de 3 km)
+180212901,0,0.0,3.39,periferia (más de 3 km)
+180212608,0,0.0,2.67,"intermedia (1,5 a 3 km)"
+180212902,0,0.0,3.6,periferia (más de 3 km)
+180212903,0,0.0,3.55,periferia (más de 3 km)
+180212510,0,0.0,3.35,periferia (más de 3 km)
+180212420,0,0.0,4.25,periferia (más de 3 km)
+180212611,0,0.0,3.0,periferia (más de 3 km)
+180212309,0,0.0,5.02,periferia (más de 3 km)
+180212209,0,0.0,6.68,periferia (más de 3 km)
+180212612,0,0.0,2.92,"intermedia (1,5 a 3 km)"
+180212308,0,0.0,5.24,periferia (más de 3 km)
+180212416,0,0.0,4.51,periferia (más de 3 km)
+180212417,0,0.0,4.72,periferia (más de 3 km)
+180212617,0,0.0,3.01,periferia (más de 3 km)
+180212904,0,0.0,3.81,periferia (más de 3 km)
+180212307,0,0.0,5.56,periferia (más de 3 km)
+180212906,0,0.0,4.08,periferia (más de 3 km)
+180212907,0,0.0,4.29,periferia (más de 3 km)
+180210310,0,0.0,12.06,periferia (más de 3 km)
+180212306,0,0.0,5.89,periferia (más de 3 km)
+180212703,0,0.0,3.03,periferia (más de 3 km)
+180212905,0,0.0,3.89,periferia (más de 3 km)
+180212615,0,0.0,3.01,periferia (más de 3 km)
+180212508,0,0.0,3.28,periferia (más de 3 km)
+180212614,0,0.0,3.05,periferia (más de 3 km)
+180212509,0,0.0,3.34,periferia (más de 3 km)
+180212419,0,0.0,4.72,periferia (más de 3 km)
+180212506,0,0.0,3.14,periferia (más de 3 km)
+180212913,0,0.0,4.22,periferia (más de 3 km)
+180212613,0,0.0,3.17,periferia (más de 3 km)
+180212418,0,0.0,5.0,periferia (más de 3 km)
+180212305,0,0.0,6.37,periferia (más de 3 km)
+180212705,0,0.0,3.45,periferia (más de 3 km)
+180212910,0,0.0,4.6,periferia (más de 3 km)
+180212211,0,-0.0,7.19,periferia (más de 3 km)
+180213001,0,0.0,5.38,periferia (más de 3 km)
+180212909,0,0.0,5.08,periferia (más de 3 km)
+180212507,0,0.0,3.32,periferia (más de 3 km)
+180212310,0,0.0,5.98,periferia (más de 3 km)
+180212511,0,0.0,3.66,periferia (más de 3 km)
+180212912,0,0.0,4.04,periferia (más de 3 km)
+180212801,0,0.0,3.29,periferia (más de 3 km)
+180212704,0,0.0,3.28,periferia (más de 3 km)
+180212911,0,0.0,4.27,periferia (más de 3 km)
+180212802,0,0.0,3.4,periferia (más de 3 km)
+180212512,0,0.0,3.91,periferia (más de 3 km)
+180212803,0,0.0,3.51,periferia (más de 3 km)
+180212707,0,0.0,3.53,periferia (más de 3 km)
+180212708,0,0.0,3.48,periferia (más de 3 km)
+180212806,0,0.0,3.62,periferia (más de 3 km)
+180212914,0,0.0,4.56,periferia (más de 3 km)
+180212805,0,0.0,3.77,periferia (más de 3 km)
+180212709,0,0.0,3.59,periferia (más de 3 km)
+180213002,0,0.0,5.5,periferia (más de 3 km)
+180212804,0,0.0,4.08,periferia (más de 3 km)
+180213004,0,0.0,6.39,periferia (más de 3 km)
+180212915,0,0.0,4.81,periferia (más de 3 km)
+180213003,0,0.0,5.98,periferia (más de 3 km)
+180212710,0,0.0,3.88,periferia (más de 3 km)
+180212807,0,0.0,3.87,periferia (más de 3 km)
+180212808,0,0.0,3.97,periferia (más de 3 km)
+180212916,0,0.0,5.01,periferia (más de 3 km)
+180212917,0,0.0,5.29,periferia (más de 3 km)
+180213009,0,0.0,5.64,periferia (más de 3 km)
+180212809,0,0.0,4.08,periferia (más de 3 km)
+180213007,0,0.0,6.59,periferia (más de 3 km)
+180213008,0,0.0,6.14,periferia (más de 3 km)
+180213006,0,0.0,6.98,periferia (más de 3 km)
+180212514,0,0.0,4.74,periferia (más de 3 km)
+180212918,0,0.0,5.2,periferia (más de 3 km)
+180212516,0,0.0,4.54,periferia (más de 3 km)
+180212515,0,0.0,4.67,periferia (más de 3 km)
+180212713,0,0.0,4.3,periferia (más de 3 km)
+180213105,0,0.0,7.02,periferia (más de 3 km)
+180213102,0,0.0,6.23,periferia (más de 3 km)
+180213202,0,0.0,5.24,periferia (más de 3 km)
+180212810,0,0.0,4.45,periferia (más de 3 km)
+180213103,0,0.0,6.49,periferia (más de 3 km)
+180213101,0,0.0,6.33,periferia (más de 3 km)
+180213203,0,0.0,5.66,periferia (más de 3 km)
+180212811,0,0.0,4.57,periferia (más de 3 km)
+180212518,0,0.0,5.14,periferia (más de 3 km)
+180213204,0,0.0,5.63,periferia (más de 3 km)
+180213108,0,0.0,6.7,periferia (más de 3 km)
+180213205,0,0.0,5.91,periferia (más de 3 km)
+180212519,0,0.0,5.45,periferia (más de 3 km)
+180212520,0,0.0,5.33,periferia (más de 3 km)
+180213109,0,0.0,7.2,periferia (más de 3 km)
+180213111,0,0.0,7.98,periferia (más de 3 km)
+180213208,0,0.0,7.34,periferia (más de 3 km)
+180213209,0,0.0,7.22,periferia (más de 3 km)
+180213211,0,0.0,7.59,periferia (más de 3 km)
+180210409,0,-0.01,8.73,periferia (más de 3 km)
+180211103,0,-0.01,6.09,periferia (más de 3 km)
+180211108,0,-0.01,6.07,periferia (más de 3 km)
+180210204,0,-0.01,8.97,periferia (más de 3 km)
+180211713,0,-0.01,1.86,"intermedia (1,5 a 3 km)"
+180210214,0,-0.01,9.46,periferia (más de 3 km)
+180210215,0,-0.01,8.9,periferia (más de 3 km)
+180212210,0,-0.02,7.47,periferia (más de 3 km)
+180213110,0,-0.02,7.79,periferia (más de 3 km)
+180211218,0,-0.03,4.95,periferia (más de 3 km)
+180212503,0,-0.03,2.76,"intermedia (1,5 a 3 km)"
+180212513,0,-0.03,4.22,periferia (más de 3 km)
+180210403,0,-0.04,5.76,periferia (más de 3 km)
+180213207,0,-0.04,7.04,periferia (más de 3 km)
+180210205,0,-0.05,13.04,periferia (más de 3 km)
+180210212,0,-0.05,8.71,periferia (más de 3 km)
+180212812,0,-0.05,4.96,periferia (más de 3 km)
+180210407,0,-0.05,6.21,periferia (más de 3 km)
+180210309,0,-0.06,12.16,periferia (más de 3 km)
+180213201,0,-0.06,5.24,periferia (más de 3 km)
+180211114,0,-0.07,6.09,periferia (más de 3 km)
+180210311,0,-0.07,11.81,periferia (más de 3 km)
+180210209,0,-0.07,9.91,periferia (más de 3 km)
+180212201,0,-0.07,5.75,periferia (más de 3 km)
+180212208,0,-0.07,6.34,periferia (más de 3 km)
+180212109,0,-0.08,5.46,periferia (más de 3 km)
+180213212,0,-0.08,7.68,periferia (más de 3 km)
+180211816,0,-0.09,2.25,"intermedia (1,5 a 3 km)"
+180213206,0,-0.09,6.64,periferia (más de 3 km)
+180211801,0,-0.12,2.07,"intermedia (1,5 a 3 km)"
+180210208,0,-0.13,7.72,periferia (más de 3 km)
+180213215,0,-0.13,8.44,periferia (más de 3 km)
+180210307,0,-0.14,11.53,periferia (más de 3 km)
+180213107,0,-0.14,7.34,periferia (más de 3 km)
+180213113,0,-0.16,9.83,periferia (más de 3 km)
+180210203,0,-0.19,8.31,periferia (más de 3 km)
+180212304,0,-0.22,5.89,periferia (más de 3 km)
+180213112,0,-0.25,8.5,periferia (más de 3 km)
+180210404,0,-0.26,7.14,periferia (más de 3 km)
+180210207,0,-0.33,9.48,periferia (más de 3 km)
+180211205,0,-0.34,5.1,periferia (más de 3 km)
+180210405,0,-0.42,6.69,periferia (más de 3 km)
+180213213,0,-0.49,8.15,periferia (más de 3 km)
+180210406,0,-0.6,6.57,periferia (más de 3 km)

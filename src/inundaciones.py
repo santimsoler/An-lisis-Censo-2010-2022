@@ -87,24 +87,33 @@ perm = frec > 0.40
 # Para no confundir eso con inundación, se calcula la frecuencia de agua de cada píxel por grupo de satélite
 # y solo se cuenta como inundado un píxel que ese satélite ve con agua menos del 10% de las veces.
 M["grupo_sat"] = M.plataforma.str[-2:].replace({"1D": "1C", "1A": "1B"})   # 1A y 1B son gemelos; 1C y 1D tambien
-FG = {}
+FG, FS = {}, {}
 for gs, q in M.groupby("grupo_sat"):
-    c = np.zeros((H, W), dtype="uint16")
+    c = np.zeros((H, W), dtype="uint16"); c1 = np.zeros((H, W), dtype="uint16")
     for arch in q.archivos:
-        c += (mosaico(arch) & UMBRAL_BIT) > 0
-    FG[gs] = c / len(q)
+        m = mosaico(arch)
+        c += (m & UMBRAL_BIT) > 0
+        c1 += (m & 1) > 0
+    FG[gs] = c / len(q); FS[gs] = c1 / len(q)
 print("pasadas por grupo de satélite:", M.grupo_sat.value_counts().to_dict())
 print("agua permanente:", round(perm.sum() * 100 / 1e6, 1), "km2; dentro de radios urbanos:", round((perm & urb).sum() * 100 / 1e6, 2), "km2")
 util = urb & ~perm
 idx_util = R[util]
 area_util = np.bincount(idx_util, minlength=len(G) + 1)
 
-pct_ciudad, por_radio = [], np.zeros((len(M), len(G) + 1), dtype="float32")
+# deteccion sensible: el pixel baja de -15 dB cuando ese satelite casi nunca lo ve asi (menos del 5% de las veces).
+# Capta agua poco profunda o mezclada con veredas y pasto (anegamientos por lluvia), con mas falsas alarmas.
+pct_ciudad, pct_sens = [], []
+por_radio = np.zeros((len(M), len(G) + 1), dtype="float32"); por_radio_s = np.zeros_like(por_radio)
 for i, (arch, gs) in enumerate(zip(M.archivos, M.grupo_sat)):
-    a = (((mosaico(arch) & UMBRAL_BIT) > 0) & (FG[gs] < 0.10))[util]
-    pct_ciudad.append(100 * a.mean())
+    m = mosaico(arch)
+    a = (((m & UMBRAL_BIT) > 0) & (FG[gs] < 0.10))[util]
+    a1 = (((m & 1) > 0) & (FS[gs] < 0.05))[util]
+    pct_ciudad.append(100 * a.mean()); pct_sens.append(100 * a1.mean())
     por_radio[i] = 100 * np.bincount(idx_util, weights=a, minlength=len(G) + 1) / np.maximum(area_util, 1)
+    por_radio_s[i] = 100 * np.bincount(idx_util, weights=a1, minlength=len(G) + 1) / np.maximum(area_util, 1)
 M["pct_urbano_inundado"] = np.round(pct_ciudad, 3)
+M["pct_urbano_sensible"] = np.round(pct_sens, 3)
 M = M.drop(columns="archivos")
 
 # ---------------------------------------------------------------- río y lluvia
@@ -133,6 +142,11 @@ acum = lambda n: ll.rolling(n).sum()
 M["rio_m"] = M.dia.map(rio)
 for n in (1, 2, 3, 7, 30):
     M[f"lluvia_{n}d"] = M.dia.map(acum(n)).round(1)
+# la pasada es a las 6:20: se usa la lluvia de los dias anteriores (sin el dia de la foto)
+previo = lambda n: ll.shift(1).rolling(n).sum()
+for n in (1, 2, 3, 7):
+    M[f"previa_{n}d"] = M.dia.map(previo(n)).round(1)
+M["carga_30d"] = M.dia.map(ll.shift(4).rolling(30).sum()).round(1)     # humedad del suelo: los 30 dias anteriores a esa lluvia
 M["periodo"] = np.where(M.dia < "2021-01-01", "2015-2020", "2021-2026")
 M.to_csv(f"{SAL}/{CIUDAD}_pasadas.csv", index=False)
 
@@ -180,6 +194,7 @@ sin_crec = (r_m < np.nanmedian(r_m)) & (M.lluvia_2d.values >= 40)
 RR["pct_pasadas_lluvia_fuerte"] = (100 * moj[sin_crec].mean(0)).round(1) if sin_crec.sum() else np.nan
 RR.to_csv(f"{SAL}/{CIUDAD}_radios.csv", index=False)
 pd.DataFrame(por_radio[:, 1:].round(2), index=M.dia, columns=G.radio.values).to_csv(f"{SAL}/{CIUDAD}_radios_por_fecha.csv")
+pd.DataFrame(por_radio_s[:, 1:].round(2), index=M.dia, columns=G.radio.values).to_csv(f"{SAL}/{CIUDAD}_radios_por_fecha_sensible.csv")
 G[["radio", "geometry"]].merge(RR, on="radio").to_file(f"{SAL}/{CIUDAD}_radios.gpkg", driver="GPKG")
 np.save(f"{SAL}/{CIUDAD}_frecuencia_agua.npy", (frec * 255).astype("uint8"))
 print("pasadas con lluvia fuerte y río bajo:", int(sin_crec.sum()))

@@ -1,0 +1,45 @@
+{
+ "ciudad": "goya",
+ "rio_alto_m": 4.0,
+ "pasadas_con_lluvia": 17,
+ "exceso_medio_rio_bajo": -0.134,
+ "exceso_medio_rio_alto": 0.184,
+ "n_rio_bajo": 11,
+ "n_rio_alto": 6,
+ "interaccion_lluvia_x_rio_alto": {
+  "coef_por_mm": 0.0237,
+  "p": 0.02
+ },
+ "radios_con_exceso_lluvia_por_zona": {
+  "periferia (más de 3 km)": 1
+ },
+ "chequeo_colectivo_pares": {
+  "con lluvia (20 mm o más)": {
+   "pares": 5,
+   "fechas_ahora": 5,
+   "fechas_antes": 5,
+   "mojado_antes_medio": 0.066,
+   "mojado_ahora_medio": 0.008,
+   "diferencia_media": -0.058,
+   "ic90": [
+    -0.114,
+    -0.016
+   ]
+  },
+  "sin lluvia fuerte": {
+   "pares": 546,
+   "fechas_ahora": 68,
+   "fechas_antes": 105,
+   "mojado_antes_medio": 0.252,
+   "mojado_ahora_medio": 0.168,
+   "diferencia_media": -0.083,
+   "ic90": [
+    -0.137,
+    -0.014
+   ]
+  }
+ },
+ "radios_antes_ahora": {
+  "sin señal clara": 97
+ }
+}

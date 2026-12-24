@@ -1,0 +1,43 @@
+{
+ "ciudad": "corrientes",
+ "rio_alto_m": null,
+ "pasadas_con_lluvia": 20,
+ "exceso_medio_rio_bajo": 0.032,
+ "exceso_medio_rio_alto": 0.816,
+ "n_rio_bajo": 14,
+ "n_rio_alto": 6,
+ "radios_con_exceso_lluvia_por_zona": {
+  "periferia (más de 3 km)": 9,
+  "intermedia (1,5 a 3 km)": 2
+ },
+ "chequeo_colectivo_pares": {
+  "con lluvia (20 mm o más)": {
+   "pares": 22,
+   "fechas_ahora": 9,
+   "fechas_antes": 11,
+   "mojado_antes_medio": 0.514,
+   "mojado_ahora_medio": 0.089,
+   "diferencia_media": -0.425,
+   "ic90": [
+    -0.64,
+    -0.159
+   ]
+  },
+  "sin lluvia fuerte": {
+   "pares": 2459,
+   "fechas_ahora": 74,
+   "fechas_antes": 123,
+   "mojado_antes_medio": 0.312,
+   "mojado_ahora_medio": 0.174,
+   "diferencia_media": -0.138,
+   "ic90": [
+    -0.193,
+    -0.077
+   ]
+  }
+ },
+ "radios_antes_ahora": {
+  "sin señal clara": 443,
+  "antes se mojaba y ahora no": 5
+ }
+}
