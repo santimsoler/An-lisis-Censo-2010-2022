@@ -1,22 +1,25 @@
 {
  "ciudad": "goya",
- "orbita": 141,
- "pasadas": 214,
- "con_altura_rio": 214,
- "rio": "Goya (serie 23)",
- "cambio_pct_2021_2026_vs_2015_2020": -41.6,
- "ic95": [
-  -52.7,
-  -28.0
+ "orbitas": [
+  105,
+  141
  ],
- "p_valor": 0.0,
+ "pasadas": 215,
+ "con_altura_rio": 215,
+ "rio": "Goya (serie 23)",
+ "cambio_pct_2021_2026_vs_2015_2020": -25.8,
+ "ic95": [
+  -40.4,
+  -7.7
+ ],
+ "p_valor": 0.007,
  "rio_por_periodo": [
   {
    "periodo": "2015-2020",
    "min": 1.17,
    "max": 5.97,
-   "median": 3.5,
-   "count": 133
+   "median": 3.53,
+   "count": 134
   },
   {
    "periodo": "2021-2026",
@@ -26,5 +29,5 @@
    "count": 81
   }
  ],
- "r2": 0.55
+ "r2": 0.57
 }

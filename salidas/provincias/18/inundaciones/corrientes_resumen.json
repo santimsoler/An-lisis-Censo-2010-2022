@@ -1,0 +1,33 @@
+{
+ "ciudad": "corrientes",
+ "orbitas": [
+  32,
+  141
+ ],
+ "pasadas": 216,
+ "con_altura_rio": 216,
+ "rio": "Corrientes (serie 19)",
+ "cambio_pct_2021_2026_vs_2015_2020": -44.5,
+ "ic95": [
+  -52.2,
+  -35.4
+ ],
+ "p_valor": 0.0,
+ "rio_por_periodo": [
+  {
+   "periodo": "2015-2020",
+   "min": 0.85,
+   "max": 6.6,
+   "median": 3.33,
+   "count": 135
+  },
+  {
+   "periodo": "2021-2026",
+   "min": 0.19,
+   "max": 7.36,
+   "median": 2.21,
+   "count": 81
+  }
+ ],
+ "r2": 0.396
+}
