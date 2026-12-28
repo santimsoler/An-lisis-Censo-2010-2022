@@ -50,6 +50,25 @@ for nom, corto in OBJ.items():
     geo = c.intersection(p.buffer(600 if TODOS else 500))
     if corto != "Puerto Boca": geo = geo.intersection(urb)
     celdas.append({"barrio": corto, "geometry": geo})
+# Los Chacales: asentamiento lindero a las ex vías del FC Urquiza, al este de la ruta 12 (dato de vecinos; no está en OSM).
+from shapely.geometry import LineString
+VIAS = json.load(open("data/provincias/18/osm_vias/vias_goya.json"))["elements"]
+via = gpd.GeoSeries([LineString([(q["lon"], q["lat"]) for q in e["geometry"]]) for e in VIAS], crs=4326).to_crs(22185)
+via = unary_union(list(via))
+ruta = gpd.GeoSeries([LineString([(q["lon"], q["lat"]) for q in e["geometry"]]) for e in
+                      json.load(open("data/goya/osm/osm_rutas_dpto.json"))["elements"]
+                      if "geometry" in e and "RN12" in str(e.get("tags", {}).get("ref", ""))], crs=4326).to_crs(22185)
+cruce = via.intersection(unary_union(list(ruta)))
+pc = cruce if cruce.geom_type == "Point" else (list(cruce.geoms)[0] if hasattr(cruce, "geoms") and len(cruce.geoms) else None)
+if pc is not None:
+    este = via.intersection(pc.buffer(1500))
+    chac = este.buffer(120).difference(gpd.GeoSeries([pc], crs=22185).buffer(150).iloc[0])
+    # solo el lado este de la ruta
+    chac = gpd.GeoSeries([chac], crs=22185).explode(index_parts=False)
+    chac = chac[chac.centroid.x > pc.x].union_all() if len(chac) else None
+    if chac is not None and not chac.is_empty:
+        celdas.append({"barrio": "Los Chacales", "geometry": chac})
+        print(f"Los Chacales: franja de 120 m a cada lado de las ex vías, hasta 1,5 km al este de la ruta 12")
 Z = gpd.GeoDataFrame(celdas, crs=22185); Z["km2"] = (Z.area / 1e6).round(2)
 Z.to_file(f"{S}/goya_barrios_vecinos{SUF}.gpkg", driver="GPKG")
 print(Z[["barrio", "km2"]].to_string(index=False))

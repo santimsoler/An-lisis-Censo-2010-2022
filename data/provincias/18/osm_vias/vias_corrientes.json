@@ -1,0 +1,605 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T18:02:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 97172430,
+  "bounds": {
+    "minlat": -27.5068575,
+    "minlon": -58.8155577,
+    "maxlat": -27.4969650,
+    "maxlon": -58.8038090
+  },
+  "geometry": [
+    { "lat": -27.4969650, "lon": -58.8155577 },
+    { "lat": -27.4978695, "lon": -58.8144118 },
+    { "lat": -27.4984662, "lon": -58.8136760 },
+    { "lat": -27.4987895, "lon": -58.8130470 },
+    { "lat": -27.4992029, "lon": -58.8121832 },
+    { "lat": -27.4996598, "lon": -58.8114368 },
+    { "lat": -27.5000887, "lon": -58.8110584 },
+    { "lat": -27.5003098, "lon": -58.8108895 },
+    { "lat": -27.5010944, "lon": -58.8102804 },
+    { "lat": -27.5017224, "lon": -58.8097607 },
+    { "lat": -27.5022893, "lon": -58.8093109 },
+    { "lat": -27.5024303, "lon": -58.8091843 },
+    { "lat": -27.5025221, "lon": -58.8091052 },
+    { "lat": -27.5032445, "lon": -58.8085669 },
+    { "lat": -27.5044080, "lon": -58.8072160 },
+    { "lat": -27.5046994, "lon": -58.8068993 },
+    { "lat": -27.5047925, "lon": -58.8068012 },
+    { "lat": -27.5052920, "lon": -58.8061023 },
+    { "lat": -27.5060604, "lon": -58.8050212 },
+    { "lat": -27.5068575, "lon": -58.8038090 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 97172745,
+  "bounds": {
+    "minlat": -27.4996598,
+    "minlon": -58.8145492,
+    "maxlat": -27.4960001,
+    "maxlon": -58.8114368
+  },
+  "geometry": [
+    { "lat": -27.4996598, "lon": -58.8114368 },
+    { "lat": -27.4988714, "lon": -58.8121211 },
+    { "lat": -27.4969183, "lon": -58.8138336 },
+    { "lat": -27.4961815, "lon": -58.8144079 },
+    { "lat": -27.4960001, "lon": -58.8145492 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "railway": "disused",
+    "ref": "U-34",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 97172748,
+  "bounds": {
+    "minlat": -27.4984662,
+    "minlon": -58.8154420,
+    "maxlat": -27.4963029,
+    "maxlon": -58.8136760
+  },
+  "geometry": [
+    { "lat": -27.4984662, "lon": -58.8136760 },
+    { "lat": -27.4970302, "lon": -58.8148218 },
+    { "lat": -27.4963029, "lon": -58.8154420 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "railway": "disused",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 141570262,
+  "bounds": {
+    "minlat": -27.5552549,
+    "minlon": -58.7519602,
+    "maxlat": -27.5538828,
+    "maxlon": -58.7517935
+  },
+  "geometry": [
+    { "lat": -27.5538828, "lon": -58.7519602 },
+    { "lat": -27.5552549, "lon": -58.7517935 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 141570263,
+  "bounds": {
+    "minlat": -27.6452488,
+    "minlon": -58.7573876,
+    "maxlat": -27.5562558,
+    "maxlon": -58.7493186
+  },
+  "geometry": [
+    { "lat": -27.5562558, "lon": -58.7516652 },
+    { "lat": -27.5594264, "lon": -58.7512691 },
+    { "lat": -27.5595282, "lon": -58.7512588 },
+    { "lat": -27.5669302, "lon": -58.7503381 },
+    { "lat": -27.5678066, "lon": -58.7502520 },
+    { "lat": -27.5713000, "lon": -58.7498001 },
+    { "lat": -27.5724813, "lon": -58.7496296 },
+    { "lat": -27.5735862, "lon": -58.7494961 },
+    { "lat": -27.5742025, "lon": -58.7494413 },
+    { "lat": -27.5747046, "lon": -58.7493985 },
+    { "lat": -27.5751957, "lon": -58.7493680 },
+    { "lat": -27.5757492, "lon": -58.7493378 },
+    { "lat": -27.5762590, "lon": -58.7493199 },
+    { "lat": -27.5774945, "lon": -58.7493186 },
+    { "lat": -27.5801798, "lon": -58.7494962 },
+    { "lat": -27.5814624, "lon": -58.7496560 },
+    { "lat": -27.5850071, "lon": -58.7501172 },
+    { "lat": -27.5873614, "lon": -58.7504109 },
+    { "lat": -27.5921540, "lon": -58.7509951 },
+    { "lat": -27.6008476, "lon": -58.7520320 },
+    { "lat": -27.6029988, "lon": -58.7522886 },
+    { "lat": -27.6142428, "lon": -58.7536437 },
+    { "lat": -27.6257767, "lon": -58.7550604 },
+    { "lat": -27.6343912, "lon": -58.7560714 },
+    { "lat": -27.6362878, "lon": -58.7562645 },
+    { "lat": -27.6371456, "lon": -58.7563745 },
+    { "lat": -27.6452488, "lon": -58.7573876 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 223857706,
+  "bounds": {
+    "minlat": -27.4962007,
+    "minlon": -58.8146024,
+    "maxlat": -27.4959809,
+    "maxlon": -58.8143547
+  },
+  "geometry": [
+    { "lat": -27.4959870, "lon": -58.8145204 },
+    { "lat": -27.4959809, "lon": -58.8144886 },
+    { "lat": -27.4959824, "lon": -58.8144562 },
+    { "lat": -27.4959912, "lon": -58.8144253 },
+    { "lat": -27.4960068, "lon": -58.8143981 },
+    { "lat": -27.4960281, "lon": -58.8143763 },
+    { "lat": -27.4960537, "lon": -58.8143615 },
+    { "lat": -27.4960819, "lon": -58.8143547 },
+    { "lat": -27.4961106, "lon": -58.8143563 },
+    { "lat": -27.4961380, "lon": -58.8143662 },
+    { "lat": -27.4961622, "lon": -58.8143838 },
+    { "lat": -27.4961815, "lon": -58.8144079 },
+    { "lat": -27.4961947, "lon": -58.8144367 },
+    { "lat": -27.4962007, "lon": -58.8144684 },
+    { "lat": -27.4961993, "lon": -58.8145009 },
+    { "lat": -27.4961905, "lon": -58.8145317 },
+    { "lat": -27.4961749, "lon": -58.8145590 },
+    { "lat": -27.4961535, "lon": -58.8145808 },
+    { "lat": -27.4961279, "lon": -58.8145956 },
+    { "lat": -27.4960998, "lon": -58.8146024 },
+    { "lat": -27.4960710, "lon": -58.8146008 },
+    { "lat": -27.4960436, "lon": -58.8145909 },
+    { "lat": -27.4960195, "lon": -58.8145733 },
+    { "lat": -27.4960001, "lon": -58.8145492 },
+    { "lat": -27.4959870, "lon": -58.8145204 }
+  ],
+  "tags": {
+    "railway": "turntable"
+  }
+},
+{
+  "type": "way",
+  "id": 359952519,
+  "bounds": {
+    "minlat": -27.4725127,
+    "minlon": -58.8196806,
+    "maxlat": -27.4721200,
+    "maxlon": -58.8194734
+  },
+  "geometry": [
+    { "lat": -27.4721200, "lon": -58.8195336 },
+    { "lat": -27.4721853, "lon": -58.8194950 },
+    { "lat": -27.4722569, "lon": -58.8194746 },
+    { "lat": -27.4723307, "lon": -58.8194734 },
+    { "lat": -27.4723968, "lon": -58.8194893 },
+    { "lat": -27.4724584, "lon": -58.8195206 },
+    { "lat": -27.4725127, "lon": -58.8195660 },
+    { "lat": -27.4724160, "lon": -58.8196806 },
+    { "lat": -27.4723875, "lon": -58.8196567 },
+    { "lat": -27.4723532, "lon": -58.8196393 },
+    { "lat": -27.4723170, "lon": -58.8196306 },
+    { "lat": -27.4722752, "lon": -58.8196313 },
+    { "lat": -27.4722354, "lon": -58.8196426 },
+    { "lat": -27.4722002, "lon": -58.8196634 },
+    { "lat": -27.4721200, "lon": -58.8195336 }
+  ],
+  "tags": {
+    "building": "yes",
+    "description": "depósito del antiguo Ferrocarril Económico Correntino",
+    "disused:railway": "roundhouse"
+  }
+},
+{
+  "type": "way",
+  "id": 374479238,
+  "bounds": {
+    "minlat": -27.5351364,
+    "minlon": -58.7889590,
+    "maxlat": -27.5170101,
+    "maxlon": -58.7680446
+  },
+  "geometry": [
+    { "lat": -27.5170101, "lon": -58.7889590 },
+    { "lat": -27.5171491, "lon": -58.7888090 },
+    { "lat": -27.5229699, "lon": -58.7820757 },
+    { "lat": -27.5271901, "lon": -58.7771940 },
+    { "lat": -27.5312504, "lon": -58.7726153 },
+    { "lat": -27.5320514, "lon": -58.7716611 },
+    { "lat": -27.5320881, "lon": -58.7716175 },
+    { "lat": -27.5341999, "lon": -58.7691043 },
+    { "lat": -27.5350157, "lon": -58.7681678 },
+    { "lat": -27.5351364, "lon": -58.7680446 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 374479240,
+  "bounds": {
+    "minlat": -27.5170101,
+    "minlon": -58.7891210,
+    "maxlat": -27.5168692,
+    "maxlon": -58.7889590
+  },
+  "geometry": [
+    { "lat": -27.5168692, "lon": -58.7891210 },
+    { "lat": -27.5170101, "lon": -58.7889590 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 487237012,
+  "bounds": {
+    "minlat": -27.4936253,
+    "minlon": -58.6884436,
+    "maxlat": -27.3759511,
+    "maxlon": -58.5099636
+  },
+  "geometry": [
+    { "lat": -27.4936253, "lon": -58.6884436 },
+    { "lat": -27.3759511, "lon": -58.5099636 }
+  ],
+  "tags": {
+    "abandoned:railway": "narrow_gauge",
+    "fixme": "Agregar recorrido exacto",
+    "gauge": "600",
+    "name": "Ferrocarril Económico Correntino",
+    "network": "Urquiza",
+    "railway": "abandoned",
+    "ref": "U-18"
+  }
+},
+{
+  "type": "way",
+  "id": 487237014,
+  "bounds": {
+    "minlat": -27.4936253,
+    "minlon": -58.8228118,
+    "maxlat": -27.4713924,
+    "maxlon": -58.6884436
+  },
+  "geometry": [
+    { "lat": -27.4936253, "lon": -58.6884436 },
+    { "lat": -27.4932021, "lon": -58.6918732 },
+    { "lat": -27.4905186, "lon": -58.7136230 },
+    { "lat": -27.4834785, "lon": -58.7541729 },
+    { "lat": -27.4791637, "lon": -58.7790238 },
+    { "lat": -27.4735286, "lon": -58.8034694 },
+    { "lat": -27.4726341, "lon": -58.8070886 },
+    { "lat": -27.4723212, "lon": -58.8119639 },
+    { "lat": -27.4719937, "lon": -58.8153354 },
+    { "lat": -27.4718129, "lon": -58.8174675 },
+    { "lat": -27.4715842, "lon": -58.8202262 },
+    { "lat": -27.4714639, "lon": -58.8221040 },
+    { "lat": -27.4713924, "lon": -58.8228118 }
+  ],
+  "tags": {
+    "abandoned:railway": "narrow_gauge",
+    "embankment": "yes",
+    "gauge": "600",
+    "name": "Ferrocarril Económico Correntino",
+    "network": "Urquiza",
+    "railway": "abandoned",
+    "ref": "U-18",
+    "service": "spur",
+    "usage": "test"
+  }
+},
+{
+  "type": "way",
+  "id": 487237015,
+  "bounds": {
+    "minlat": -27.5669525,
+    "minlon": -58.6884436,
+    "maxlat": -27.4936253,
+    "maxlon": -57.9472589
+  },
+  "geometry": [
+    { "lat": -27.5667595, "lon": -57.9472589 },
+    { "lat": -27.5665705, "lon": -57.9497856 },
+    { "lat": -27.5669525, "lon": -58.2595607 },
+    { "lat": -27.5157769, "lon": -58.5630378 },
+    { "lat": -27.4936253, "lon": -58.6884436 }
+  ],
+  "tags": {
+    "abandoned:railway": "narrow_gauge",
+    "fixme": "Agregar recorrido exacto",
+    "gauge": "600",
+    "name": "Ferrocarril Económico Correntino",
+    "network": "Urquiza",
+    "railway": "abandoned",
+    "ref": "U-18"
+  }
+},
+{
+  "type": "way",
+  "id": 834684203,
+  "bounds": {
+    "minlat": -27.5095981,
+    "minlon": -58.8038090,
+    "maxlat": -27.5068575,
+    "maxlon": -58.7980782
+  },
+  "geometry": [
+    { "lat": -27.5068575, "lon": -58.8038090 },
+    { "lat": -27.5069414, "lon": -58.8036803 },
+    { "lat": -27.5084711, "lon": -58.8006005 },
+    { "lat": -27.5084798, "lon": -58.8005809 },
+    { "lat": -27.5094552, "lon": -58.7983862 },
+    { "lat": -27.5095981, "lon": -58.7980782 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 1055961755,
+  "bounds": {
+    "minlat": -27.5168329,
+    "minlon": -58.7891925,
+    "maxlat": -27.5168070,
+    "maxlon": -58.7891627
+  },
+  "geometry": [
+    { "lat": -27.5168070, "lon": -58.7891925 },
+    { "lat": -27.5168329, "lon": -58.7891627 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 1055961756,
+  "bounds": {
+    "minlat": -27.5168070,
+    "minlon": -58.7953443,
+    "maxlat": -27.5114030,
+    "maxlon": -58.7891925
+  },
+  "geometry": [
+    { "lat": -27.5114030, "lon": -58.7953443 },
+    { "lat": -27.5168070, "lon": -58.7891925 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 1067177508,
+  "bounds": {
+    "minlat": -27.5562558,
+    "minlon": -58.7517935,
+    "maxlat": -27.5552549,
+    "maxlon": -58.7516652
+  },
+  "geometry": [
+    { "lat": -27.5552549, "lon": -58.7517935 },
+    { "lat": -27.5562558, "lon": -58.7516652 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 1067177510,
+  "bounds": {
+    "minlat": -27.5114030,
+    "minlon": -58.7980782,
+    "maxlat": -27.5095981,
+    "maxlon": -58.7953443
+  },
+  "geometry": [
+    { "lat": -27.5095981, "lon": -58.7980782 },
+    { "lat": -27.5103650, "lon": -58.7968842 },
+    { "lat": -27.5114030, "lon": -58.7953443 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 1067875722,
+  "bounds": {
+    "minlat": -27.5168692,
+    "minlon": -58.7891627,
+    "maxlat": -27.5168329,
+    "maxlon": -58.7891210
+  },
+  "geometry": [
+    { "lat": -27.5168329, "lon": -58.7891627 },
+    { "lat": -27.5168692, "lon": -58.7891210 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 1240732140,
+  "bounds": {
+    "minlat": -27.5460334,
+    "minlon": -58.7680446,
+    "maxlat": -27.5351364,
+    "maxlon": -58.7556682
+  },
+  "geometry": [
+    { "lat": -27.5351364, "lon": -58.7680446 },
+    { "lat": -27.5352467, "lon": -58.7679198 },
+    { "lat": -27.5395524, "lon": -58.7630474 },
+    { "lat": -27.5454873, "lon": -58.7562924 },
+    { "lat": -27.5460334, "lon": -58.7556682 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+},
+{
+  "type": "way",
+  "id": 1240732142,
+  "bounds": {
+    "minlat": -27.5538828,
+    "minlon": -58.7556682,
+    "maxlat": -27.5460334,
+    "maxlon": -58.7519602
+  },
+  "geometry": [
+    { "lat": -27.5460334, "lon": -58.7556682 },
+    { "lat": -27.5466888, "lon": -58.7549578 },
+    { "lat": -27.5481816, "lon": -58.7537258 },
+    { "lat": -27.5499655, "lon": -58.7528019 },
+    { "lat": -27.5533878, "lon": -58.7520217 },
+    { "lat": -27.5538828, "lon": -58.7519602 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "no",
+    "gauge": "1435",
+    "name": "FC Urquiza",
+    "network": "Urquiza",
+    "passenger_lines": "1",
+    "railway": "disused",
+    "ref": "U-34"
+  }
+}
+
+  ]
+}

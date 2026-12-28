@@ -103,14 +103,17 @@ log("1) transiciones del agua")
 os.makedirs("gsw", exist_ok=True)
 for t in ["60W_20S", "60W_30S"]:
     f = f"gsw/transitions_{t}.tif"
-    if not os.path.exists(f):
-        r = bajar(f"https://storage.googleapis.com/global-surface-water/downloads2021/transitions/transitions_{t}v1_4_2021.tif")
-        if r is not None: open(f, "wb").write(r.content); log(f"  {t} {len(r.content)/1e6:.0f} MB")
+    if os.path.exists(f):
+        log(f"  {t} ya estaba ({os.path.getsize(f)/1e6:.0f} MB)"); continue
+    r = bajar(f"https://storage.googleapis.com/global-surface-water/downloads2021/transitions/transitions_{t}v1_4_2021.tif")
+    if r is not None: open(f, "wb").write(r.content); log(f"  {t} {len(r.content)/1e6:.0f} MB")
+    else: log(f"  {t}: no se pudo bajar")
 for cod, b in AREAS.items():
     f = f"{OUT}/agua_transiciones/transiciones_{cod}.tif"
     if not os.path.exists(f):
         fu = [f"gsw/transitions_{t}.tif" for t in ["60W_20S", "60W_30S"] if os.path.exists(f"gsw/transitions_{t}.tif")]
         if fu and recorte(fu, b, f, nodata=0): log(f"  transiciones {cod}")
+log(f"  transiciones recortadas: {len(os.listdir(f'{OUT}/agua_transiciones'))} de {len(AREAS)}")
 
 # ---------- 2) Superficie construida cada 5 anos (GHSL R2023A, 100 m, Mollweide). 2010 y 2020 ya estan de la celda 6.
 log("2) superficie construida 1975-2020")
@@ -129,9 +132,16 @@ for anio in [1975, 1980, 1985, 1990, 1995, 2000, 2005, 2015]:
         if os.path.exists(f): continue
         u = (f"https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/"
              f"GHS_BUILT_S_E{anio}_GLOBE_R2023A_54009_100/V1-0/tiles/{n}.zip")
-        r = bajar(u)
-        if r is None: continue
-        z = zipfile.ZipFile(io.BytesIO(r.content))
+        z = None
+        for intento in range(4):
+            r = bajar(u)
+            if r is None: break
+            if zipfile.is_zipfile(io.BytesIO(r.content)):
+                z = zipfile.ZipFile(io.BytesIO(r.content)); break
+            log(f"  {anio}: la respuesta no es un zip ({len(r.content)} bytes, empieza con {r.content[:80]!r}); reintento")
+            time.sleep(30 * (intento + 1))
+        if z is None:
+            log(f"  {anio}: no se pudo bajar {n}"); continue
         tif = [x for x in z.namelist() if x.endswith(".tif")][0]
         open(f, "wb").write(z.read(tif)); log(f"  {n}")
     for cod, b in AREAS.items():
