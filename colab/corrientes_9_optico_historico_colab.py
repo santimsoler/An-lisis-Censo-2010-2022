@@ -1,6 +1,8 @@
 # ===== CELDA 9 - CORRIENTES: FOTOS OPTICAS DESDE 1984 (Landsat 4, 5, 7, 8, 9 y Sentinel-2) + RIO Y LLUVIA LARGOS =====
 # Pegar en UNA celda de Colab y ejecutar. Por defecto hace Goya; para Capital poner CIUDADES = ["Corrientes"].
-# Tarda 1 a 3 horas por ciudad (unas 1.500 a 2.500 fotos). Si se corta, volver a ejecutar: saltea lo que ya bajo.
+# Baja solo las fotos de dias con lluvia (20 mm o mas en los tres dias hasta la foto) o, en Goya, con el rio alto
+# (4 m o mas), y ademas unas pocas fotos de dias secos por ano (una por trimestre) como linea de base.
+# En Corrientes capital solo cuenta la lluvia. Tarda unos 30 a 60 minutos por ciudad. Si se corta, volver a ejecutar.
 # Al terminar cada ciudad se baja optico_<ciudad>.zip al celular. Sin cuentas ni claves (Microsoft Planetary Computer).
 # Por foto guarda una mascara de 10 m: bit 1 = agua (MNDWI > 0), bit 2 = agua clara (MNDWI > 0,2),
 # bit 4 = agua segun la clasificacion propia del satelite, 128 = nube, sombra o sin dato.
@@ -24,6 +26,9 @@ CAJAS = {   # oeste, sur, este, norte (area urbana con 1,5 km de margen)
     "Goya": (-59.3730, -29.2522, -59.1802, -29.0885),
 }
 SERIES_RIO = {"Goya": [23, 26265, 6844], "Corrientes": [19, 26261, 6764]}   # hidrometros del INA (Parana)
+RIO_ALTO = {"Goya": 4.0}        # en Corrientes capital solo importa la lluvia
+LLUVIA_MIN = 20                 # mm en los tres dias hasta el dia de la foto
+SECAS_POR_ANO = 4               # una por trimestre, con menos de 5 mm en la semana y el rio bajo
 def log(m): print(m, flush=True)
 def slug(n): return "".join(c for c in n.lower().replace(" ", "_") if c.isalnum() or c == "_")[:30]
 
@@ -62,6 +67,47 @@ def mascara_s2(it, g):
     return ver, swir, malo, agua_qa
 
 
+def series_diarias(OUT):
+    ll = pd.read_csv(f"{OUT}/lluvia_diaria_1980.csv").set_index("time").precipitation_sum.fillna(0)
+    ll.index = ll.index.astype(str)
+    rio_d = None
+    for f in sorted(os.listdir(OUT)):
+        if not (f.startswith("rio_") and f.endswith(".csv")): continue
+        x = pd.read_csv(f"{OUT}/{f}", header=None)
+        x["dia"] = pd.to_datetime(x[0], utc=True, errors="coerce").dt.tz_convert("America/Argentina/Buenos_Aires").dt.date.astype(str)
+        d = pd.to_numeric(x[x.columns[-2]], errors="coerce").groupby(x.dia).mean()
+        d = d[(d > -5) & (d < 20)]
+        rio_d = d if rio_d is None else rio_d.combine_first(d)
+    return ll, rio_d
+
+
+def elegir(nombre, items, OUT):
+    ll, rio_d = series_diarias(OUT)
+    l3 = ll.rolling(3).sum()                    # hasta el dia de la foto (Landsat y Sentinel-2 pasan a las 10-11)
+    l7 = ll.rolling(7).sum()
+    umbral_rio = RIO_ALTO.get(nombre)
+    filas = []
+    for col, it in items:
+        d = it.datetime.astimezone(dt.timezone(dt.timedelta(hours=-3))).date().isoformat()
+        r = rio_d.get(d, np.nan) if rio_d is not None else np.nan
+        filas.append({"col": col, "it": it, "dia": d, "lluvia_3d": l3.get(d, np.nan), "lluvia_7d": l7.get(d, np.nan), "rio": r,
+                      "nubes": it.properties.get("eo:cloud_cover", 100)})
+    T = pd.DataFrame(filas)
+    llueve = T.lluvia_3d >= LLUVIA_MIN
+    alto = (T.rio >= umbral_rio) if umbral_rio else pd.Series(False, index=T.index)
+    T["motivo"] = np.select([llueve & alto, llueve, alto], ["lluvia y rio alto", "lluvia", "rio alto"], "")
+    seco = (T.motivo == "") & (T.lluvia_7d < 5) & ((T.rio < umbral_rio) | T.rio.isna() if umbral_rio else True)
+    T["trim"] = T.dia.str[:4] + "-" + ((T.dia.str[5:7].astype(int) - 1) // 3).astype(str)
+    base = T[seco].sort_values("nubes").groupby("trim").head(1).index
+    T.loc[base, "motivo"] = "base seca"
+    sel = T[T.motivo != ""]
+    log(f"  fotos elegidas: {len(sel)} de {len(T)} -> " + ", ".join(f"{k}: {v}" for k, v in sel.motivo.value_counts().items()))
+    if rio_d is not None:
+        log(f"  rio con datos desde {rio_d.index.min()}; fotos sin dato de rio: {int(T.rio.isna().sum())}")
+    sel[["dia", "col", "motivo", "lluvia_3d", "rio", "nubes"]].to_csv(f"{OUT}/fotos_elegidas.csv", index=False)
+    return [(r.col, r.it) for r in sel.itertuples()]
+
+
 def optico(nombre, caja, OUT):
     g = grilla(caja)
     epsg, transf, w, h = g
@@ -77,6 +123,7 @@ def optico(nombre, caja, OUT):
         r = list(cat.search(collections=[col], bbox=caja, datetime=f"{desde}/{dt.date.today()}", query=q).items())
         log(f"  {col}: {len(r)} escenas con menos de {NUBES_MAX_ESCENA}% de nubes")
         items += [(col, it) for it in r]
+    items = elegir(nombre, items, OUT)
     os.makedirs(f"{OUT}/img", exist_ok=True)
     meta_f = f"{OUT}/fotos.csv"
     meta = pd.read_csv(meta_f).to_dict("records") if os.path.exists(meta_f) else []
