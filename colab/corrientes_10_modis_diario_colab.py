@@ -87,7 +87,8 @@ def dias_elegidos(nombre, ll, rio_d):
         alto = [d for d in dias if rio_d.get(d, 0) >= u]
         for d in alto[::3]: motivo.setdefault(d, "rio alto")
     secos = pd.Series({d: l7.get(d, 99) for d in dias})
-    secos = secos[(secos < 3) & ([(rio_d.get(d, 0) if rio_d is not None else 0) < (u or 99) for d in secos.index])]
+    rio_ok = np.array([(rio_d.get(d, 0) if rio_d is not None else 0) < (u or 99) for d in secos.index])
+    secos = secos[(secos.values < 3) & rio_ok]
     for mes, q in secos.groupby(secos.index.str[:7]):
         motivo.setdefault(q.index[len(q) // 2], "base seca")
     return motivo
