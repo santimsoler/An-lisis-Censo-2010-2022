@@ -1,0 +1,23 @@
+{
+ "ciudad": "goya",
+ "fotos": 491,
+ "fotos_con_lluvia": 123,
+ "pares": {
+  "n": 610,
+  "fechas_ahora": 74,
+  "fechas_antes": 47,
+  "anegado_antes_medio": 1.671,
+  "anegado_ahora_medio": 0.382,
+  "diferencia_media": -1.289,
+  "ic90": [
+   -1.569,
+   -0.965
+  ]
+ },
+ "radios_antes_ahora": {
+  "antes se anegaba y ahora no": 50,
+  "sin señal clara": 39,
+  "antes no y ahora sí": 6,
+  "se anega en las dos épocas": 2
+ }
+}

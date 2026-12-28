@@ -1,0 +1,134 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:44:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1601763235,
+  "lat": -27.3846927,
+  "lon": -57.7613251,
+  "tags": {
+    "name": "Tuyutí",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 4864391145,
+  "lat": -27.3251408,
+  "lon": -58.0466039,
+  "tags": {
+    "name": "La Palmira",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4869852167,
+  "lat": -27.3409063,
+  "lon": -57.9324366,
+  "tags": {
+    "name": "Scorza Cué",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4870007036,
+  "lat": -27.3391119,
+  "lon": -58.1693207,
+  "tags": {
+    "name": "Yacareí",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5289045205,
+  "lat": -27.2990400,
+  "lon": -58.1814369,
+  "tags": {
+    "name": "Paraje Guayú",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 7455020515,
+  "lat": -27.2730199,
+  "lon": -58.2341627,
+  "tags": {
+    "name": "Barrio Abá Rapé",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9821350695,
+  "lat": -27.2733247,
+  "lon": -58.2556656,
+  "tags": {
+    "name": "Barrio Ibiray",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11517790319,
+  "lat": -27.3148739,
+  "lon": -57.8933631,
+  "tags": {
+    "name": "Puerto Abrá",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13377979888,
+  "lat": -27.3398035,
+  "lon": -58.1428200,
+  "tags": {
+    "name": "Paraje Yacarey",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "way",
+  "id": 503468041,
+  "bounds": {
+    "minlat": -27.2809670,
+    "minlon": -57.8006033,
+    "maxlat": -27.2773486,
+    "maxlon": -57.7959435
+  },
+  "geometry": [
+    { "lat": -27.2774114, "lon": -57.7998440 },
+    { "lat": -27.2774961, "lon": -57.8006033 },
+    { "lat": -27.2788120, "lon": -57.8004584 },
+    { "lat": -27.2800113, "lon": -57.8003089 },
+    { "lat": -27.2809670, "lon": -57.7997697 },
+    { "lat": -27.2809347, "lon": -57.7992545 },
+    { "lat": -27.2808846, "lon": -57.7986374 },
+    { "lat": -27.2805764, "lon": -57.7972632 },
+    { "lat": -27.2804048, "lon": -57.7960504 },
+    { "lat": -27.2798720, "lon": -57.7959435 },
+    { "lat": -27.2795821, "lon": -57.7965598 },
+    { "lat": -27.2783597, "lon": -57.7965846 },
+    { "lat": -27.2785173, "lon": -57.7984864 },
+    { "lat": -27.2773486, "lon": -57.7992461 },
+    { "lat": -27.2773867, "lon": -57.7995117 },
+    { "lat": -27.2774114, "lon": -57.7998440 }
+  ],
+  "tags": {
+    "name": "Kurusu Ava",
+    "place": "hamlet"
+  }
+}
+
+  ]
+}

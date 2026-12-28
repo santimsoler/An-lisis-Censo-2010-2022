@@ -1,0 +1,384 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:42:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198409109,
+  "lat": -29.0142839,
+  "lon": -56.5867984,
+  "tags": {
+    "name": "Pancho Cué",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409701,
+  "lat": -29.0333330,
+  "lon": -56.6000000,
+  "tags": {
+    "name": "Paso Itú",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198430196,
+  "lat": -28.8282734,
+  "lon": -56.4684983,
+  "tags": {
+    "name": "Torrent",
+    "place": "hamlet",
+    "population": "116",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q8779162",
+    "wikipedia": "es:Estación Torrent"
+  }
+},
+{
+  "type": "node",
+  "id": 198437934,
+  "lat": -29.0833330,
+  "lon": -56.6000000,
+  "tags": {
+    "name": "Aguapey",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439481,
+  "lat": -28.9121177,
+  "lon": -56.3457513,
+  "tags": {
+    "name": "Arrocera",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198446692,
+  "lat": -28.7096286,
+  "lon": -56.4093285,
+  "tags": {
+    "name": "Cuay Chico",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198453161,
+  "lat": -29.0941876,
+  "lon": -56.6502304,
+  "tags": {
+    "name": "Isoquí",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198458537,
+  "lat": -29.0000188,
+  "lon": -56.5163451,
+  "tags": {
+    "name": "Las Palmitas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 416766344,
+  "lat": -29.0736140,
+  "lon": -56.3638410,
+  "tags": {
+    "name": "Granja Destino",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 6191369112,
+  "lat": -29.1077012,
+  "lon": -56.4390851,
+  "tags": {
+    "name": "Pintado",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 7159481801,
+  "lat": -29.0510115,
+  "lon": -56.6879670,
+  "tags": {
+    "alt_name": "Paraje San Carlos",
+    "name": "San Carlos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9600826412,
+  "lat": -29.0900184,
+  "lon": -56.5453067,
+  "tags": {
+    "name": "Centenario",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13977891310,
+  "lat": -29.0524197,
+  "lon": -56.5598337,
+  "tags": {
+    "name": "Paso Itú",
+    "place": "isolated_dwelling",
+    "wikidata": "Q140293683"
+  }
+},
+{
+  "type": "relation",
+  "id": 242294,
+  "bounds": {
+    "minlat": -29.0824990,
+    "minlon": -56.3249856,
+    "maxlat": -28.3384988,
+    "maxlon": -55.2909708
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002",
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "São Borja",
+    "place": "municipality",
+    "population": "59676",
+    "population:date": "2023-08-31",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "type": "boundary",
+    "wikidata": "Q385327",
+    "wikipedia": "pt:São Borja"
+  }
+},
+{
+  "type": "relation",
+  "id": 242425,
+  "bounds": {
+    "minlat": -29.4271253,
+    "minlon": -56.7794000,
+    "maxlat": -28.8480780,
+    "maxlon": -55.4773146
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603",
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Itaqui",
+    "place": "municipality",
+    "population": "35768",
+    "population:date": "2023-08-31",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "type": "boundary",
+    "wikidata": "Q1750103",
+    "wikipedia": "pt:Itaqui"
+  }
+},
+{
+  "type": "relation",
+  "id": 7390963,
+  "bounds": {
+    "minlat": -29.0824990,
+    "minlon": -56.3249856,
+    "maxlat": -28.5336208,
+    "maxlon": -55.2909708
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431800225",
+    "admin_level": "9",
+    "alt_name": "Nhu-Porã",
+    "boundary": "administrative",
+    "name": "Nhu-Porã",
+    "place": "district",
+    "population": "4869",
+    "population:date": "2022",
+    "postal_code": "97682-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7391010,
+  "bounds": {
+    "minlat": -29.1685325,
+    "minlon": -56.5475124,
+    "maxlat": -28.8480780,
+    "maxlon": -56.0823077
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431060340",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Pintado",
+    "place": "district",
+    "population": "542",
+    "population:date": "2022",
+    "postal_code": "97667-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7391011,
+  "bounds": {
+    "minlat": -29.4271253,
+    "minlon": -56.7794000,
+    "maxlat": -29.1160412,
+    "maxlon": -56.3099779
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431060312",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Ibicuí",
+    "place": "district",
+    "population": "1371",
+    "population:date": "2022",
+    "postal_code": "97663-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7391012,
+  "bounds": {
+    "minlat": -29.1605633,
+    "minlon": -56.5765396,
+    "maxlat": -29.1145444,
+    "maxlon": -56.5290785
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431060305",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "description": "Distrito-sede",
+    "district:type": "municipal_seat",
+    "name": "Itaqui",
+    "place": "district",
+    "population": "31899",
+    "population:date": "2022",
+    "postal_code": "97650-000",
+    "source:description": "IBGE",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7391013,
+  "bounds": {
+    "minlat": -29.4270391,
+    "minlon": -56.4404361,
+    "maxlat": -29.0956237,
+    "maxlon": -55.9301065
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431060345",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Tuparaí",
+    "place": "district",
+    "population": "964",
+    "population:date": "2022",
+    "postal_code": "97665-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300916,
+  "bounds": {
+    "minlat": -29.1258053,
+    "minlon": -56.5533032,
+    "maxlat": -29.1161051,
+    "maxlon": -56.5439487
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603002",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Ponte Sêca",
+    "population": "794",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300917,
+  "bounds": {
+    "minlat": -29.1310516,
+    "minlon": -56.5603462,
+    "maxlat": -29.1155193,
+    "maxlon": -56.5516658
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603001",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Centro",
+    "population": "2286",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300918,
+  "bounds": {
+    "minlat": -29.1234236,
+    "minlon": -56.5765396,
+    "maxlat": -29.1145444,
+    "maxlon": -56.5573507
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603016",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Cerrinho Dois Umbús",
+    "population": "1400",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

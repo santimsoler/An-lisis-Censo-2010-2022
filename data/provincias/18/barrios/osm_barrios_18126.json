@@ -1,0 +1,265 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:48:25Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198405292,
+  "lat": -28.4123640,
+  "lon": -58.8002789,
+  "tags": {
+    "name": "Muchas Islas",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198406116,
+  "lat": -28.4824827,
+  "lon": -58.5682176,
+  "tags": {
+    "name": "Naranjito",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439168,
+  "lat": -28.3354200,
+  "lon": -58.5984980,
+  "tags": {
+    "name": "Anguá",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198445422,
+  "lat": -28.1408425,
+  "lon": -58.5112382,
+  "tags": {
+    "name": "Colonia Sargento Juan Bautista Cabral",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198458383,
+  "lat": -28.4863506,
+  "lon": -58.9936327,
+  "tags": {
+    "name": "Las Lomas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5109956292,
+  "lat": -28.1303960,
+  "lon": -58.7676171,
+  "tags": {
+    "name": "Santa Rita",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5110173009,
+  "lat": -28.2626462,
+  "lon": -58.6556553,
+  "tags": {
+    "name": "Barrio Estación",
+    "name:etymology:wikidata": "Q5844649",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5657433750,
+  "lat": -28.2502154,
+  "lon": -58.6187702,
+  "tags": {
+    "name": "Centenario",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5657433764,
+  "lat": -28.2590122,
+  "lon": -58.6182279,
+  "tags": {
+    "name": "Don Bosco",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7168003483,
+  "lat": -28.4553520,
+  "lon": -58.9473820,
+  "tags": {
+    "alt_name": "Paraje Las Garzas",
+    "name": "Las Garzas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9525804335,
+  "lat": -28.2423911,
+  "lon": -58.8412251,
+  "tags": {
+    "name": "Rincón De Ambrosio",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/f3c08d0b-5171-4f92-90a7-2676ea7e631c"
+  }
+},
+{
+  "type": "node",
+  "id": 9675573392,
+  "lat": -28.3208251,
+  "lon": -58.5461471,
+  "tags": {
+    "name": "Angua",
+    "place": "isolated_dwelling",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/00e733d9-c1a5-4bd5-bd84-16d336d2e9f7"
+  }
+},
+{
+  "type": "node",
+  "id": 9680522250,
+  "lat": -28.3897255,
+  "lon": -58.5868142,
+  "tags": {
+    "name": "Angua Costa Santa Lucia",
+    "place": "isolated_dwelling",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/9b9eb390-da57-4fba-90e7-6854763f63ac"
+  }
+},
+{
+  "type": "node",
+  "id": 9709958780,
+  "lat": -28.4897732,
+  "lon": -59.0334569,
+  "tags": {
+    "name": "Carrizal Norte",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/5c996223-27d0-4008-af9f-416fe46d241d"
+  }
+},
+{
+  "type": "node",
+  "id": 9735133412,
+  "lat": -28.4888339,
+  "lon": -59.0331429,
+  "tags": {
+    "name": "Barrio 50 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9735145399,
+  "lat": -28.4899107,
+  "lon": -59.0330220,
+  "tags": {
+    "name": "Barrio Vistas al Parana",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "relation",
+  "id": 8348024,
+  "bounds": {
+    "minlat": -28.1430527,
+    "minlon": -58.7803155,
+    "maxlat": -28.1170410,
+    "maxlon": -58.7609817
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "San Lorenzo",
+    "type": "boundary",
+    "wikipedia": "es:San Lorenzo (Corrientes)"
+  }
+},
+{
+  "type": "relation",
+  "id": 14132169,
+  "bounds": {
+    "minlat": -28.5092507,
+    "minlon": -59.0391836,
+    "maxlat": -28.5007732,
+    "maxlon": -59.0305843
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Norte",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14132195,
+  "bounds": {
+    "minlat": -28.5139008,
+    "minlon": -59.0356430,
+    "maxlat": -28.5062515,
+    "maxlon": -59.0267381
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio San Jose Obrero",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14132373,
+  "bounds": {
+    "minlat": -28.4921891,
+    "minlon": -59.0341111,
+    "maxlat": -28.4884558,
+    "maxlon": -59.0317274
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Vistas al Parana",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14132377,
+  "bounds": {
+    "minlat": -28.4896870,
+    "minlon": -59.0337311,
+    "maxlat": -28.4880440,
+    "maxlon": -59.0323939
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 50 Viviendas",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

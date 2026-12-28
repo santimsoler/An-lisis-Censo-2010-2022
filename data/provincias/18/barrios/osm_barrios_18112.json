@@ -1,0 +1,1114 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:46:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  ,
+    "note": "Served by backend: Overpass8"},
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198418134,
+  "lat": -30.4948846,
+  "lon": -57.9110744,
+  "tags": {
+    "name": "Sáenz Valiente",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 1364992655,
+  "lat": -30.3309083,
+  "lon": -57.6182201,
+  "tags": {
+    "name": "Calnu",
+    "place": "hamlet",
+    "population": "14",
+    "ref:UY:INE:codlocalidadcensal": "02963",
+    "source:population": "INE Censo 2023"
+  }
+},
+{
+  "type": "node",
+  "id": 2427422333,
+  "lat": -30.0119470,
+  "lon": -57.8600040,
+  "tags": {
+    "name": "Estación Libertad",
+    "place": "hamlet",
+    "population": "212",
+    "wikidata": "Q3141867",
+    "wikipedia": "es:Estación Libertad (Corrientes)"
+  }
+},
+{
+  "type": "node",
+  "id": 2640141407,
+  "lat": -30.6656507,
+  "lon": -57.7895154,
+  "tags": {
+    "name": "Paredón",
+    "place": "locality",
+    "source": "INE 2011"
+  }
+},
+{
+  "type": "node",
+  "id": 2640141409,
+  "lat": -30.4304778,
+  "lon": -57.6373919,
+  "tags": {
+    "name": "Paso Real",
+    "place": "locality",
+    "source": "INE 2011"
+  }
+},
+{
+  "type": "node",
+  "id": 2640141411,
+  "lat": -30.4730802,
+  "lon": -57.6506584,
+  "tags": {
+    "name": "Paso Ñaquiñá",
+    "place": "locality",
+    "source": "INE 2011"
+  }
+},
+{
+  "type": "node",
+  "id": 3540327963,
+  "lat": -30.2055084,
+  "lon": -57.6986568,
+  "tags": {
+    "name": "Kilometro 161",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 3540380316,
+  "lat": -30.1042928,
+  "lon": -57.6666356,
+  "tags": {
+    "name": "Kilómetro 173",
+    "place": "hamlet",
+    "wikidata": "Q140326980"
+  }
+},
+{
+  "type": "node",
+  "id": 5110369818,
+  "lat": -30.2586020,
+  "lon": -57.6367623,
+  "tags": {
+    "name": "Aviación",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7227519199,
+  "lat": -30.2600048,
+  "lon": -57.5865575,
+  "tags": {
+    "name": "Barrio El Farolito",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9211024247,
+  "lat": -30.6715795,
+  "lon": -58.0164060,
+  "tags": {
+    "name": "Colonia Oficial 16",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/7c2e67f0-1e3c-41e3-a582-b9133636686e"
+  }
+},
+{
+  "type": "node",
+  "id": 9603606916,
+  "lat": -30.2453663,
+  "lon": -57.6429704,
+  "tags": {
+    "name": "Barrio Belgranos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9630496299,
+  "lat": -30.2651322,
+  "lon": -57.7554959,
+  "tags": {
+    "name": "Paso Vallejos",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/9efa5cd3-0157-44c2-9d1d-8c56b98eb7d5"
+  }
+},
+{
+  "type": "node",
+  "id": 9693430945,
+  "lat": -30.2546923,
+  "lon": -57.6457019,
+  "tags": {
+    "name": "San Martín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757110355,
+  "lat": -30.2438183,
+  "lon": -57.6499540,
+  "tags": {
+    "name": "Barrio Malvinas Argentinas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757148090,
+  "lat": -30.2418662,
+  "lon": -57.6443596,
+  "tags": {
+    "name": "Barrio 2 de abril",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757149534,
+  "lat": -30.2404459,
+  "lon": -57.6447105,
+  "tags": {
+    "name": "Barrio 308 viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757195889,
+  "lat": -30.2527171,
+  "lon": -57.6249720,
+  "tags": {
+    "name": "Barrio El Puerto",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757218271,
+  "lat": -30.2586162,
+  "lon": -57.6293742,
+  "tags": {
+    "name": "Barrio Juan E. Martinez",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757276432,
+  "lat": -30.2621672,
+  "lon": -57.6349286,
+  "tags": {
+    "name": "Barrio Aviacion",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757286621,
+  "lat": -30.2575172,
+  "lon": -57.6394192,
+  "tags": {
+    "name": "Barrio Centenario",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757288176,
+  "lat": -30.2464697,
+  "lon": -57.6350450,
+  "tags": {
+    "name": "Barrio El Tiro",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757295350,
+  "lat": -30.2494196,
+  "lon": -57.6557367,
+  "tags": {
+    "name": "Villa Schmidt",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757302796,
+  "lat": -30.2446060,
+  "lon": -57.6539681,
+  "tags": {
+    "name": "Villa Arteaga",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757326607,
+  "lat": -30.2476639,
+  "lon": -57.6568828,
+  "tags": {
+    "name": "Villa Bella",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757328384,
+  "lat": -30.2451876,
+  "lon": -57.6579958,
+  "tags": {
+    "name": "Villa Alustiza",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757377141,
+  "lat": -30.2471767,
+  "lon": -57.6531375,
+  "tags": {
+    "name": "Villa Florida",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757416024,
+  "lat": -30.2496895,
+  "lon": -57.6525441,
+  "tags": {
+    "name": "Villa Bravard",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757433042,
+  "lat": -30.2519728,
+  "lon": -57.6521729,
+  "tags": {
+    "name": "Villa Paulita",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757436900,
+  "lat": -30.2562222,
+  "lon": -57.6493615,
+  "tags": {
+    "name": "Barrio San Martin",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9757482459,
+  "lat": -30.2522871,
+  "lon": -57.6568611,
+  "tags": {
+    "name": "Villa Fedullo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9809966013,
+  "lat": -30.4728571,
+  "lon": -57.9842367,
+  "tags": {
+    "name": "Arroyo Mota",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9920910850,
+  "lat": -29.8527740,
+  "lon": -57.6030564,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9948074445,
+  "lat": -30.7073237,
+  "lon": -58.0572081,
+  "tags": {
+    "fixme": "revisar nombre. Lo tomé del colegio cercano",
+    "name": "Colonia Oficial 1 La Florida",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 12060096208,
+  "lat": -30.7182130,
+  "lon": -58.0113190,
+  "tags": {
+    "name": "Barrio Club de Campo",
+    "official_name": "Barrio Privado Club de Campo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12871577973,
+  "lat": -30.4707027,
+  "lon": -57.6196432,
+  "tags": {
+    "name": "Colonia Viñar",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 13009123434,
+  "lat": -30.5308224,
+  "lon": -57.8099084,
+  "tags": {
+    "alt_name": "Colonia San Gregorio",
+    "name": "San Gregorio",
+    "place": "hamlet",
+    "population": "12",
+    "ref:UY:INE:codlocalidadcensal": "02964",
+    "source:population": "INE Censo 2023"
+  }
+},
+{
+  "type": "way",
+  "id": 666545730,
+  "bounds": {
+    "minlat": -30.2459563,
+    "minlon": -57.6527617,
+    "maxlat": -30.2413904,
+    "maxlon": -57.6470555
+  },
+  "geometry": [
+    { "lat": -30.2423596, "lon": -57.6521223 },
+    { "lat": -30.2423802, "lon": -57.6527617 },
+    { "lat": -30.2438101, "lon": -57.6524801 },
+    { "lat": -30.2446231, "lon": -57.6523729 },
+    { "lat": -30.2457961, "lon": -57.6510763 },
+    { "lat": -30.2459563, "lon": -57.6470555 },
+    { "lat": -30.2443534, "lon": -57.6472713 },
+    { "lat": -30.2438151, "lon": -57.6473438 },
+    { "lat": -30.2434786, "lon": -57.6473891 },
+    { "lat": -30.2432966, "lon": -57.6474136 },
+    { "lat": -30.2423459, "lon": -57.6475418 },
+    { "lat": -30.2418650, "lon": -57.6476067 },
+    { "lat": -30.2413904, "lon": -57.6476651 },
+    { "lat": -30.2416270, "lon": -57.6511904 },
+    { "lat": -30.2421725, "lon": -57.6511813 },
+    { "lat": -30.2423596, "lon": -57.6521223 }
+  ],
+  "tags": {
+    "description": "Barrio",
+    "name": "Barrio Malvinas Argentinas",
+    "place": "neighbourhood",
+    "ref": "Memorial Malvinas"
+  }
+},
+{
+  "type": "relation",
+  "id": 242748,
+  "bounds": {
+    "minlat": -30.3047374,
+    "minlon": -57.6489299,
+    "maxlat": -29.9494403,
+    "maxlon": -57.1044552
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4301875",
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Barra do Quaraí",
+    "place": "municipality",
+    "population": "4241",
+    "population:date": "2023-08-31",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "type": "boundary",
+    "wikidata": "Q654843",
+    "wikipedia": "pt:Barra do Quaraí"
+  }
+},
+{
+  "type": "relation",
+  "id": 3456707,
+  "bounds": {
+    "minlat": -30.2779957,
+    "minlon": -57.6159592,
+    "maxlat": -30.2419465,
+    "maxlon": -57.5829477
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Bella Unión",
+    "postal_code": "55100",
+    "sccn": "UY-AR-BUN",
+    "source:sccn": "http://www.ejercito.mil.uy/cal/sgm/poblados.html",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 3456708,
+  "bounds": {
+    "minlat": -30.3089196,
+    "minlon": -57.6264185,
+    "maxlat": -30.2713512,
+    "maxlon": -57.5782210
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "farmland",
+    "name": "Coronado",
+    "postal_code": "55100",
+    "sccn": "UY-AR-COB",
+    "source:sccn": "http://www.ejercito.mil.uy/cal/sgm/poblados.html",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 3456709,
+  "bounds": {
+    "minlat": -30.2520706,
+    "minlon": -57.5886757,
+    "maxlat": -30.2402960,
+    "maxlon": -57.5783334
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Las Piedras",
+    "postal_code": "55100",
+    "sccn": "UY-AR-LPS",
+    "source:sccn": "http://www.ejercito.mil.uy/cal/sgm/poblados.html",
+    "type": "boundary",
+    "wikidata": "Q984757"
+  }
+},
+{
+  "type": "relation",
+  "id": 3456710,
+  "bounds": {
+    "minlat": -30.2997881,
+    "minlon": -57.5903282,
+    "maxlat": -30.2475962,
+    "maxlon": -57.5494055
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:country": "Uruguay",
+    "is_in:country_code": "UY",
+    "is_in:state": "Artigas",
+    "is_in:state_code": "AR",
+    "landuse": "farmland",
+    "name": "Portones de Hierro y Campodónico",
+    "postal_code": "55100",
+    "sccn": "UY-AR-PYC",
+    "source:sccn": "http://www.ejercito.mil.uy/cal/sgm/poblados.html",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 3456751,
+  "bounds": {
+    "minlat": -30.2503330,
+    "minlon": -57.5814111,
+    "maxlat": -30.2130824,
+    "maxlon": -57.5580651
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:country": "Uruguay",
+    "is_in:country_code": "UY",
+    "is_in:state": "Artigas",
+    "is_in:state_code": "AR",
+    "landuse": "farmland",
+    "name": "Cuareim",
+    "postal_code": "55100",
+    "sccn": "UY-AR-CUA",
+    "source:sccn": "http://www.ejercito.mil.uy/cal/sgm/poblados.html",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 3456752,
+  "bounds": {
+    "minlat": -30.2472289,
+    "minlon": -57.6451349,
+    "maxlat": -30.1877032,
+    "maxlon": -57.5610329
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:country": "Uruguay",
+    "is_in:country_code": "UY",
+    "is_in:state": "Artigas",
+    "is_in:state_code": "AR",
+    "landuse": "farmland",
+    "name": "Franquia",
+    "postal_code": "55100",
+    "sccn": "UY-AR-FRI",
+    "source:sccn": "http://www.ejercito.mil.uy/cal/sgm/poblados.html",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 3459050,
+  "bounds": {
+    "minlat": -30.3916636,
+    "minlon": -57.6186327,
+    "maxlat": -30.3822506,
+    "maxlon": -57.6096782
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Cainsa",
+    "postal_code": "55100",
+    "sccn": "UY-AR-CSA",
+    "source:sccn": "http://www.ejercito.mil.uy/cal/sgm/poblados.html",
+    "type": "boundary",
+    "wikidata": "Q984850",
+    "wikipedia": "es:Cainsa"
+  }
+},
+{
+  "type": "relation",
+  "id": 3459084,
+  "bounds": {
+    "minlat": -30.3327670,
+    "minlon": -57.6248955,
+    "maxlat": -30.3272286,
+    "maxlon": -57.6158272
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:country": "Uruguay",
+    "is_in:country_code": "UY",
+    "is_in:state": "Artigas",
+    "is_in:state_code": "AR",
+    "landuse": "residential",
+    "name": "Calnu",
+    "postal_code": "55100",
+    "sccn": "UY-AR-CNU",
+    "source:sccn": "http://www.ejercito.mil.uy/cal/sgm/poblados.html",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 3460825,
+  "bounds": {
+    "minlat": -30.5860260,
+    "minlon": -57.6825181,
+    "maxlat": -30.5800004,
+    "maxlon": -57.6746016
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Colonia Palma",
+    "postal_code": "55100",
+    "sccn": "UY-AR-CPA",
+    "source:sccn": "http://www.ejercito.mil.uy/cal/sgm/poblados.html",
+    "type": "boundary",
+    "wikidata": "Q1110764",
+    "wikipedia": "es:Colonia Palma (Artigas)"
+  }
+},
+{
+  "type": "relation",
+  "id": 3462335,
+  "bounds": {
+    "minlat": -30.3773701,
+    "minlon": -57.6668498,
+    "maxlat": -30.3719572,
+    "maxlon": -57.6602276
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Mones Quintela",
+    "postal_code": "55100",
+    "sccn": "UY-AR-MQA",
+    "source:sccn": "http://www.ejercito.mil.uy/cal/sgm/poblados.html",
+    "type": "boundary",
+    "wikidata": "Q1004955",
+    "wikipedia": "es:Mones Quintela"
+  }
+},
+{
+  "type": "relation",
+  "id": 5186694,
+  "bounds": {
+    "minlat": -30.0491850,
+    "minlon": -57.8283037,
+    "maxlat": -30.0364199,
+    "maxlon": -57.8130570
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Libertad",
+    "official_name": "Colonia Libertad",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7832621,
+  "bounds": {
+    "minlat": -30.2891936,
+    "minlon": -57.6489299,
+    "maxlat": -30.0822452,
+    "maxlon": -57.3660484
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "430187505",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "description": "Distrito-sede",
+    "district:type": "municipal_seat",
+    "name": "Barra do Quaraí",
+    "place": "district",
+    "population": "3441",
+    "population:date": "2022",
+    "postal_code": "97538-000",
+    "source:description": "IBGE",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 11905205,
+  "bounds": {
+    "minlat": -30.7370241,
+    "minlon": -58.1050461,
+    "maxlat": -30.5861530,
+    "maxlon": -57.9798364
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Junta de Gobierno de La Florida",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 11912143,
+  "bounds": {
+    "minlat": -30.7943669,
+    "minlon": -58.2159473,
+    "maxlat": -30.6666028,
+    "maxlon": -58.0334730
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Junta de Gobierno de San Pedro",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14162992,
+  "bounds": {
+    "minlat": -30.2459563,
+    "minlon": -57.6527617,
+    "maxlat": -30.2413904,
+    "maxlon": -57.6470555
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Malvinas Argentinas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163028,
+  "bounds": {
+    "minlat": -30.2481555,
+    "minlon": -57.6463091,
+    "maxlat": -30.2415653,
+    "maxlon": -57.6392672
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Belgrano",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163069,
+  "bounds": {
+    "minlat": -30.2417104,
+    "minlon": -57.6466316,
+    "maxlat": -30.2391741,
+    "maxlon": -57.6427762
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 308 vivivendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163075,
+  "bounds": {
+    "minlat": -30.2426891,
+    "minlon": -57.6450165,
+    "maxlat": -30.2414386,
+    "maxlon": -57.6436633
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 2 de abril",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163131,
+  "bounds": {
+    "minlat": -30.2568054,
+    "minlon": -57.6279200,
+    "maxlat": -30.2464162,
+    "maxlon": -57.6216300
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio El Puerto",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163152,
+  "bounds": {
+    "minlat": -30.2613546,
+    "minlon": -57.6332231,
+    "maxlat": -30.2566542,
+    "maxlon": -57.6248458
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Juan E. Martinez",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163253,
+  "bounds": {
+    "minlat": -30.2660801,
+    "minlon": -57.6418729,
+    "maxlat": -30.2586808,
+    "maxlon": -57.6321961
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Aviacion",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163257,
+  "bounds": {
+    "minlat": -30.2471609,
+    "minlon": -57.6361403,
+    "maxlat": -30.2455374,
+    "maxlon": -57.6332896
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio El Tiro",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163270,
+  "bounds": {
+    "minlat": -30.2586175,
+    "minlon": -57.6403173,
+    "maxlat": -30.2556782,
+    "maxlon": -57.6386642
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Centenario",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163278,
+  "bounds": {
+    "minlat": -30.2468174,
+    "minlon": -57.6557813,
+    "maxlat": -30.2419779,
+    "maxlon": -57.6505992
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Villa Arteaga",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163322,
+  "bounds": {
+    "minlat": -30.2472800,
+    "minlon": -57.6603401,
+    "maxlat": -30.2437069,
+    "maxlon": -57.6551396
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Villa Alustiza",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163361,
+  "bounds": {
+    "minlat": -30.2509046,
+    "minlon": -57.6591562,
+    "maxlat": -30.2468174,
+    "maxlon": -57.6548605
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Villa Bella",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163375,
+  "bounds": {
+    "minlat": -30.2505157,
+    "minlon": -57.6571871,
+    "maxlat": -30.2488778,
+    "maxlon": -57.6546745
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Villa Schmit",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163427,
+  "bounds": {
+    "minlat": -30.2488778,
+    "minlon": -57.6551396,
+    "maxlat": -30.2464583,
+    "maxlon": -57.6503024
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Villa Florida",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163508,
+  "bounds": {
+    "minlat": -30.2509213,
+    "minlon": -57.6548605,
+    "maxlat": -30.2483987,
+    "maxlon": -57.6500048
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Villa Bravard",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163527,
+  "bounds": {
+    "minlat": -30.2549205,
+    "minlon": -57.6545843,
+    "maxlat": -30.2504302,
+    "maxlon": -57.6494711
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Villa paulita",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163556,
+  "bounds": {
+    "minlat": -30.2590537,
+    "minlon": -57.6540597,
+    "maxlat": -30.2507930,
+    "maxlon": -57.6440328
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio San Martin",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14163598,
+  "bounds": {
+    "minlat": -30.2552892,
+    "minlon": -57.6592582,
+    "maxlat": -30.2502613,
+    "maxlon": -57.6540597
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Villa Fedullo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 15448510,
+  "bounds": {
+    "minlat": -30.6604006,
+    "minlon": -57.9753895,
+    "maxlat": -30.6466576,
+    "maxlon": -57.9613073
+  },
+  "tags": {
+    "admin_level": "10",
+    "alt_name": "Reserva Natural Mocoretá",
+    "boundary": "administrative",
+    "leisure": "nature_reserve",
+    "name": "Reserva Natural Biprovincial Mocoretá - Municipio de Chajarí",
+    "official_name": "Reserva Natural Biprovincial Mocoretá",
+    "operator": "Municipalidad de Chajarí",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 15448511,
+  "bounds": {
+    "minlat": -30.6526539,
+    "minlon": -57.9846364,
+    "maxlat": -30.6271574,
+    "maxlon": -57.9601608
+  },
+  "tags": {
+    "admin_level": "10",
+    "alt_name": "Reserva Natural Mocoretá",
+    "boundary": "administrative",
+    "name": "Reserva Natural Biprovincial Mocoretá - Municipio de Mocoretá",
+    "official_name": "Reserva Natural Biprovincial Mocoretá",
+    "operator": "Municipalidad de Mocoretá",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 17987706,
+  "bounds": {
+    "minlat": -30.6337851,
+    "minlon": -57.9887017,
+    "maxlat": -30.5902214,
+    "maxlon": -57.9550368
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Mocoretá",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 19365762,
+  "bounds": {
+    "minlat": -30.5323680,
+    "minlon": -57.8120488,
+    "maxlat": -30.5283410,
+    "maxlon": -57.8077090
+  },
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "Colonia San Gregorio",
+    "boundary": "administrative",
+    "name": "San Gregorio",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-21T20:09:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  ,
+    "note": "Served by backend: Overpass1"},
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198409636,
+  "lat": -27.7440655,
+  "lon": -57.7759528,
+  "tags": {
+    "name": "Paso Florentín",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198428506,
+  "lat": -27.8833330,
+  "lon": -57.7333330,
+  "tags": {
+    "name": "Talati",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439398,
+  "lat": -27.5785792,
+  "lon": -57.4500220,
+  "tags": {
+    "name": "Arerunguá",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198442015,
+  "lat": -27.7666670,
+  "lon": -57.6500000,
+  "tags": {
+    "name": "Capillitas",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198445084,
+  "lat": -28.0596990,
+  "lon": -57.6395557,
+  "tags": {
+    "name": "Colonia Madariaga",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198445298,
+  "lat": -27.6730523,
+  "lon": -57.5487662,
+  "tags": {
+    "name": "Colonia Romero",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198445343,
+  "lat": -27.7348904,
+  "lon": -57.5860045,
+  "tags": {
+    "name": "Colonia San Martín",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198451623,
+  "lat": -27.4685828,
+  "lon": -56.9860186,
+  "tags": {
+    "name": "General Uriburu",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198452453,
+  "lat": -27.5070584,
+  "lon": -57.3886751,
+  "tags": {
+    "name": "Ibahay",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5113942447,
+  "lat": -27.7493234,
+  "lon": -57.6193194,
+  "tags": {
+    "name": "Sol Naciente",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985797,
+  "lat": -27.6727352,
+  "lon": -57.7420602,
+  "tags": {
+    "name": "Ayala Cue",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985798,
+  "lat": -27.5266445,
+  "lon": -57.7305425,
+  "tags": {
+    "ele": "67.01300000000001",
+    "name": "Timbo Cora",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985809,
+  "lat": -27.8375770,
+  "lon": -57.7555818,
+  "tags": {
+    "ele": "70",
+    "name": "Los Cubanos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985810,
+  "lat": -27.6844610,
+  "lon": -57.5689461,
+  "tags": {
+    "name": "Florencia",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985811,
+  "lat": -27.5773204,
+  "lon": -57.4003718,
+  "tags": {
+    "ele": "67",
+    "name": "Carandaity",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985812,
+  "lat": -27.4887328,
+  "lon": -57.3649566,
+  "tags": {
+    "name": "Tilita",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080828,
+  "lat": -27.7365363,
+  "lon": -57.2524309,
+  "tags": {
+    "name": "San Antonio",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080829,
+  "lat": -27.6480071,
+  "lon": -57.1932507,
+  "tags": {
+    "ele": "60",
+    "name": "San Juan Loma",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080830,
+  "lat": -27.5820191,
+  "lon": -57.3176408,
+  "tags": {
+    "ele": "64",
+    "name": "Bella Vista",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080831,
+  "lat": -27.6135225,
+  "lon": -57.2172670,
+  "tags": {
+    "ele": "60",
+    "name": "Villalba Cue",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080832,
+  "lat": -27.5614773,
+  "lon": -56.9867675,
+  "tags": {
+    "name": "De Molino",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080833,
+  "lat": -27.5407317,
+  "lon": -56.9568622,
+  "tags": {
+    "name": "Santa Ana",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080834,
+  "lat": -27.5497998,
+  "lon": -57.0841231,
+  "tags": {
+    "name": "Ivira Tingay",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5653980261,
+  "lat": -27.9986542,
+  "lon": -57.5928544,
+  "tags": {
+    "name": "Rincon Florido",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5653980263,
+  "lat": -27.9971783,
+  "lon": -57.5875419,
+  "tags": {
+    "name": "Centro",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5654258799,
+  "lat": -27.9867971,
+  "lon": -57.5424302,
+  "tags": {
+    "name": "Paraje Mboy Cuá",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 5718399796,
+  "lat": -28.1848257,
+  "lon": -57.4426096,
+  "tags": {
+    "name": "Puerto Carambola",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 6419585781,
+  "lat": -28.0600288,
+  "lon": -57.5776318,
+  "tags": {
+    "alt_name": "Colonia Montaña",
+    "name": "Paraje Montaña",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 6419586032,
+  "lat": -28.0559637,
+  "lon": -57.6239334,
+  "tags": {
+    "name": "Paraje Silvero Cue",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 6426473033,
+  "lat": -27.7462577,
+  "lon": -57.2557562,
+  "tags": {
+    "alt_name": "Itá Paso",
+    "name": "Paraje Itá Paso",
+    "place": "locality",
+    "website": "http://descubrircorrientes.com.ar/2012/index.php/toponimia/1082-d-e-f-g-h-i/ita-paso/649-ita-paso"
+  }
+},
+{
+  "type": "node",
+  "id": 6426478409,
+  "lat": -27.6777257,
+  "lon": -57.2027578,
+  "tags": {
+    "alt_name": "San Juan Lomas",
+    "name": "Paraje San Juan Lomas",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 6652186677,
+  "lat": -27.8397829,
+  "lon": -56.9936049,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6652186678,
+  "lat": -27.8416945,
+  "lon": -56.9903916,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6652186679,
+  "lat": -27.8661631,
+  "lon": -56.9973975,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6652186680,
+  "lat": -27.9355076,
+  "lon": -57.0124662,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 6652277125,
+  "lat": -27.9831463,
+  "lon": -57.0185924,
+  "tags": {
+    "name": "Estancia Rancho Once",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 8994323142,
+  "lat": -27.8133897,
+  "lon": -57.0721308,
+  "tags": {
+    "alt_name": "Paso Moreno",
+    "name": "Paraje Paso Moreno",
+    "place": "isolated_dwelling",
+    "source": "http://www.bahra.gob.ar/#geoservicios"
+  }
+},
+{
+  "type": "node",
+  "id": 9655117155,
+  "lat": -28.0082032,
+  "lon": -57.6015474,
+  "tags": {
+    "name": "Mbocaya",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/245db7e4-6c0d-44e8-972b-0f6a8b259166"
+  }
+},
+{
+  "type": "node",
+  "id": 9727837946,
+  "lat": -27.5546412,
+  "lon": -57.5317852,
+  "tags": {
+    "name": "Barrio Santa Rosa",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10657867950,
+  "lat": -27.4885263,
+  "lon": -56.9634463,
+  "tags": {
+    "name": "Puerto Arazá",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 14069725336,
+  "lat": -27.5168700,
+  "lon": -57.4010000,
+  "tags": {
+    "name": "Ibahay",
+    "place": "isolated_dwelling",
+    "wikidata": "Q140293693"
+  }
+},
+{
+  "type": "relation",
+  "id": 9513414,
+  "bounds": {
+    "minlat": -27.7831617,
+    "minlon": -57.2896868,
+    "maxlat": -27.7507372,
+    "maxlon": -57.2654838
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Loreto",
+    "type": "boundary",
+    "wikidata": "Q5979155",
+    "wikipedia": "es:Loreto (Corrientes)"
+  }
+}
+
+  ]
+}

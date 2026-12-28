@@ -1,0 +1,1030 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:51:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  ,
+    "note": "Served by backend: Overpass8"},
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198409109,
+  "lat": -29.0142839,
+  "lon": -56.5867984,
+  "tags": {
+    "name": "Pancho Cué",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409701,
+  "lat": -29.0333330,
+  "lon": -56.6000000,
+  "tags": {
+    "name": "Paso Itú",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198420347,
+  "lat": -28.9672114,
+  "lon": -57.1958104,
+  "tags": {
+    "name": "San Gabriel",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198423234,
+  "lat": -29.2930831,
+  "lon": -57.5043716,
+  "tags": {
+    "name": "San Salvador",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198431885,
+  "lat": -28.6482252,
+  "lon": -57.4811550,
+  "tags": {
+    "name": "Uguay",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198434232,
+  "lat": -29.3501309,
+  "lon": -56.8384507,
+  "tags": {
+    "name": "Villa Escobar",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198437232,
+  "lat": -28.7000000,
+  "lon": -56.8166670,
+  "tags": {
+    "name": "Yurucuá",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198437934,
+  "lat": -29.0833330,
+  "lon": -56.6000000,
+  "tags": {
+    "name": "Aguapey",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198438361,
+  "lat": -29.1500000,
+  "lon": -57.4666670,
+  "tags": {
+    "name": "Alem Cué",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198442030,
+  "lat": -28.9038942,
+  "lon": -57.2447429,
+  "tags": {
+    "name": "Capitanía Balsa",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198453161,
+  "lat": -29.0941876,
+  "lon": -56.6502304,
+  "tags": {
+    "name": "Isoquí",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198458537,
+  "lat": -29.0000188,
+  "lon": -56.5163451,
+  "tags": {
+    "name": "Las Palmitas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 416766335,
+  "lat": -29.4289120,
+  "lon": -56.5820060,
+  "tags": {
+    "name": "Santa Virgem",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416766336,
+  "lat": -29.3026740,
+  "lon": -56.6468660,
+  "tags": {
+    "name": "Santa Maria",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110581,
+  "lat": -29.1473246,
+  "lon": -56.5443197,
+  "tags": {
+    "name": "Cafifas",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110582,
+  "lat": -29.1351324,
+  "lon": -56.5519092,
+  "tags": {
+    "name": "Capelinha",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110583,
+  "lat": -29.1231558,
+  "lon": -56.5565858,
+  "tags": {
+    "name": "Centro",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110584,
+  "lat": -29.1201262,
+  "lon": -56.5606714,
+  "tags": {
+    "name": "Cerrinho Dois Umbús",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110585,
+  "lat": -29.1461249,
+  "lon": -56.5520806,
+  "tags": {
+    "name": "Chácara",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110586,
+  "lat": -29.1284197,
+  "lon": -56.5506653,
+  "tags": {
+    "name": "Cidade Alta",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110587,
+  "lat": -29.1295969,
+  "lon": -56.5440176,
+  "tags": {
+    "name": "Cohab",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110588,
+  "lat": -29.1367293,
+  "lon": -56.5424942,
+  "tags": {
+    "name": "Doutor Ayub",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110589,
+  "lat": -29.1329779,
+  "lon": -56.5630732,
+  "tags": {
+    "name": "Enio Sayago",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110590,
+  "lat": -29.1340551,
+  "lon": -56.5586174,
+  "tags": {
+    "name": "Estação",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110591,
+  "lat": -29.1378719,
+  "lon": -56.5349117,
+  "tags": {
+    "name": "José da Luz",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110592,
+  "lat": -29.1227576,
+  "lon": -56.5503363,
+  "tags": {
+    "name": "Ponte Sêca",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110593,
+  "lat": -29.1574935,
+  "lon": -56.5423762,
+  "tags": {
+    "name": "Pró-Morar",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110594,
+  "lat": -29.1489275,
+  "lon": -56.5588614,
+  "tags": {
+    "name": "União",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110595,
+  "lat": -29.1488180,
+  "lon": -56.5606617,
+  "tags": {
+    "name": "Vila Nova",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110596,
+  "lat": -29.1277273,
+  "lon": -56.5611907,
+  "tags": {
+    "name": "Várzea",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3040110597,
+  "lat": -29.1411061,
+  "lon": -56.5591560,
+  "tags": {
+    "alt_name": "Vinte e Quatro de Maio",
+    "name": "24 de Maio",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5753949208,
+  "lat": -29.0887456,
+  "lon": -56.8412876,
+  "tags": {
+    "name": "La Horqueta",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7159366537,
+  "lat": -28.3157412,
+  "lon": -56.5301994,
+  "tags": {
+    "name": "Gomez Cué",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7159481502,
+  "lat": -28.7191632,
+  "lon": -56.8380318,
+  "tags": {
+    "alt_name": "Paraje Yuru Cuá",
+    "name": "Yuru Cuá",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7159481587,
+  "lat": -28.8863893,
+  "lon": -56.7208298,
+  "tags": {
+    "alt_name": "Paraje El Orejano",
+    "name": "El Orejano",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7159481685,
+  "lat": -28.9532292,
+  "lon": -56.7361080,
+  "tags": {
+    "alt_name": "Paraje Yacaré",
+    "name": "Yacaré",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7159481801,
+  "lat": -29.0510115,
+  "lon": -56.6879670,
+  "tags": {
+    "alt_name": "Paraje San Carlos",
+    "name": "San Carlos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7821164360,
+  "lat": -29.3067653,
+  "lon": -56.8743139,
+  "tags": {
+    "name": "Estancia Santa Elisa",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9600826412,
+  "lat": -29.0900184,
+  "lon": -56.5453067,
+  "tags": {
+    "name": "Centenario",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9607532128,
+  "lat": -29.1077335,
+  "lon": -56.9227858,
+  "tags": {
+    "name": "Tres Cerros",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/22079c37-70f6-4b2c-958f-e3885de6753d"
+  }
+},
+{
+  "type": "node",
+  "id": 10853550151,
+  "lat": -29.4396443,
+  "lon": -56.7695010,
+  "tags": {
+    "name": "Passo do Aferidor",
+    "place": "locality",
+    "source": "Mapa Uruguaiana Rural - PMU"
+  }
+},
+{
+  "type": "node",
+  "id": 13977891310,
+  "lat": -29.0524197,
+  "lon": -56.5598337,
+  "tags": {
+    "name": "Paso Itú",
+    "place": "isolated_dwelling",
+    "wikidata": "Q140293683"
+  }
+},
+{
+  "type": "relation",
+  "id": 242346,
+  "bounds": {
+    "minlat": -30.2325212,
+    "minlon": -56.6646665,
+    "maxlat": -29.2953530,
+    "maxlon": -55.1118690
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4300406",
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Alegrete",
+    "place": "municipality",
+    "population": "72409",
+    "population:date": "2023-08-31",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "type": "boundary",
+    "wikidata": "Q851276",
+    "wikipedia": "pt:Alegrete (Rio Grande do Sul)"
+  }
+},
+{
+  "type": "relation",
+  "id": 242425,
+  "bounds": {
+    "minlat": -29.4271253,
+    "minlon": -56.7794000,
+    "maxlat": -28.8480780,
+    "maxlon": -55.4773146
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603",
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Itaqui",
+    "place": "municipality",
+    "population": "35768",
+    "population:date": "2023-08-31",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "type": "boundary",
+    "wikidata": "Q1750103",
+    "wikipedia": "pt:Itaqui"
+  }
+},
+{
+  "type": "relation",
+  "id": 242685,
+  "bounds": {
+    "minlat": -30.2050473,
+    "minlon": -57.3290000,
+    "maxlat": -29.4001025,
+    "maxlon": -56.1502443
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400",
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Uruguaiana",
+    "name:ru": "Уругваяна",
+    "place": "municipality",
+    "population": "117210",
+    "population:date": "2023-08-31",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "type": "boundary",
+    "wikidata": "Q622823",
+    "wikipedia": "pt:Uruguaiana"
+  }
+},
+{
+  "type": "relation",
+  "id": 7337916,
+  "bounds": {
+    "minlat": -29.6548383,
+    "minlon": -56.9723511,
+    "maxlat": -29.4726540,
+    "maxlon": -56.7256976
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "432240030",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "São Marcos",
+    "place": "district",
+    "population": "2043",
+    "population:date": "2022",
+    "postal_code": "97535-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7337917,
+  "bounds": {
+    "minlat": -29.7006114,
+    "minlon": -56.8317138,
+    "maxlat": -29.4001025,
+    "maxlon": -56.4752790
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "432240020",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "João Arregui",
+    "place": "district",
+    "population": "695",
+    "population:date": "2022",
+    "postal_code": "97530-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7348253,
+  "bounds": {
+    "minlat": -30.2325212,
+    "minlon": -56.6646665,
+    "maxlat": -29.2953530,
+    "maxlon": -55.2690347
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "430040605",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "description": "Distrito-sede",
+    "district:type": "municipal_seat",
+    "name": "Alegrete",
+    "place": "district",
+    "population": "71251",
+    "population:date": "2022",
+    "source:description": "IBGE",
+    "source:population": "IBGE 2025-04-17",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7391010,
+  "bounds": {
+    "minlat": -29.1685325,
+    "minlon": -56.5475124,
+    "maxlat": -28.8480780,
+    "maxlon": -56.0823077
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431060340",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Pintado",
+    "place": "district",
+    "population": "542",
+    "population:date": "2022",
+    "postal_code": "97667-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7391011,
+  "bounds": {
+    "minlat": -29.4271253,
+    "minlon": -56.7794000,
+    "maxlat": -29.1160412,
+    "maxlon": -56.3099779
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431060312",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Ibicuí",
+    "place": "district",
+    "population": "1371",
+    "population:date": "2022",
+    "postal_code": "97663-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7391012,
+  "bounds": {
+    "minlat": -29.1605633,
+    "minlon": -56.5765396,
+    "maxlat": -29.1145444,
+    "maxlon": -56.5290785
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431060305",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "description": "Distrito-sede",
+    "district:type": "municipal_seat",
+    "name": "Itaqui",
+    "place": "district",
+    "population": "31899",
+    "population:date": "2022",
+    "postal_code": "97650-000",
+    "source:description": "IBGE",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300902,
+  "bounds": {
+    "minlat": -29.1415324,
+    "minlon": -56.5470296,
+    "maxlat": -29.1325332,
+    "maxlon": -56.5392513
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603005",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Doutor Ayub",
+    "population": "2282",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300903,
+  "bounds": {
+    "minlat": -29.1405586,
+    "minlon": -56.5563679,
+    "maxlat": -29.1310516,
+    "maxlon": -56.5456217
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603012",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Capelinha",
+    "population": "2944",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300904,
+  "bounds": {
+    "minlat": -29.1390744,
+    "minlon": -56.5620549,
+    "maxlat": -29.1301463,
+    "maxlon": -56.5547460
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603013",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Estação",
+    "population": "1191",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300905,
+  "bounds": {
+    "minlat": -29.1301463,
+    "minlon": -56.5734102,
+    "maxlat": -29.1205470,
+    "maxlon": -56.5589278
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603015",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Várzea",
+    "population": "1450",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300906,
+  "bounds": {
+    "minlat": -29.1381232,
+    "minlon": -56.5714030,
+    "maxlat": -29.1285466,
+    "maxlon": -56.5603462
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603014",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Enio Sayago",
+    "population": "1163",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300907,
+  "bounds": {
+    "minlat": -29.1472668,
+    "minlon": -56.5638532,
+    "maxlat": -29.1377839,
+    "maxlon": -56.5548666
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603011",
+    "admin_level": "10",
+    "alt_name": "24 de Maio",
+    "boundary": "administrative",
+    "name": "Vinte e Quatro de Maio",
+    "population": "1740",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300908,
+  "bounds": {
+    "minlat": -29.1510731,
+    "minlon": -56.5627402,
+    "maxlat": -29.1463425,
+    "maxlon": -56.5588217
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603010",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Vila Nova",
+    "population": "1700",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300909,
+  "bounds": {
+    "minlat": -29.1513770,
+    "minlon": -56.5595705,
+    "maxlat": -29.1469093,
+    "maxlon": -56.5564812
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603009",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "União",
+    "population": "427",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300910,
+  "bounds": {
+    "minlat": -29.1544560,
+    "minlon": -56.5595664,
+    "maxlat": -29.1393072,
+    "maxlon": -56.5470296
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603008",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Chácara",
+    "population": "3616",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300911,
+  "bounds": {
+    "minlat": -29.1605633,
+    "minlon": -56.5495569,
+    "maxlat": -29.1526366,
+    "maxlon": -56.5397698
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603007",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Pró-Morar",
+    "population": "3340",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300912,
+  "bounds": {
+    "minlat": -29.1537201,
+    "minlon": -56.5494621,
+    "maxlat": -29.1405586,
+    "maxlon": -56.5326931
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603006",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Cafifas",
+    "population": "2622",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300913,
+  "bounds": {
+    "minlat": -29.1428762,
+    "minlon": -56.5409038,
+    "maxlat": -29.1321904,
+    "maxlon": -56.5290785
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603017",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "José da Luz",
+    "population": "1801",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300914,
+  "bounds": {
+    "minlat": -29.1335752,
+    "minlon": -56.5456217,
+    "maxlat": -29.1259599,
+    "maxlon": -56.5360308
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603004",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Cohab",
+    "population": "2033",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300915,
+  "bounds": {
+    "minlat": -29.1325332,
+    "minlon": -56.5547460,
+    "maxlat": -29.1244073,
+    "maxlon": -56.5441793
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603003",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Cidade Alta",
+    "population": "2419",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300916,
+  "bounds": {
+    "minlat": -29.1258053,
+    "minlon": -56.5533032,
+    "maxlat": -29.1161051,
+    "maxlon": -56.5439487
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603002",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Ponte Sêca",
+    "population": "794",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300917,
+  "bounds": {
+    "minlat": -29.1310516,
+    "minlon": -56.5603462,
+    "maxlat": -29.1155193,
+    "maxlon": -56.5516658
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603001",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Centro",
+    "population": "2286",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300918,
+  "bounds": {
+    "minlat": -29.1234236,
+    "minlon": -56.5765396,
+    "maxlat": -29.1145444,
+    "maxlon": -56.5573507
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4310603016",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Cerrinho Dois Umbús",
+    "population": "1400",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 17061541,
+  "bounds": {
+    "minlat": -29.7569250,
+    "minlon": -56.6646665,
+    "maxlat": -29.2953530,
+    "maxlon": -55.9347224
+  },
+  "tags": {
+    "admin_level": "10",
+    "alt_name": "Guaçu Boi",
+    "boundary": "administrative",
+    "name": "Guassu Boi",
+    "official_name": "7º Subdistrito Guassu Boi",
+    "related_law": "4850/2011",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

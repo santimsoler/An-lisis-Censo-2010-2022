@@ -1,0 +1,2123 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:47:19Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  ,
+    "note": "Served by backend: Overpass9"},
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198407636,
+  "lat": -29.6640810,
+  "lon": -57.1386889,
+  "tags": {
+    "name": "Ombucito",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198419103,
+  "lat": -29.7675518,
+  "lon": -57.5471247,
+  "tags": {
+    "name": "San Antonio",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198420668,
+  "lat": -29.7101070,
+  "lon": -57.5481117,
+  "tags": {
+    "name": "San Isidro",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198423234,
+  "lat": -29.2930831,
+  "lon": -57.5043716,
+  "tags": {
+    "name": "San Salvador",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 416766334,
+  "lat": -29.8734440,
+  "lon": -57.3019150,
+  "tags": {
+    "name": "Santana Velho",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416766339,
+  "lat": -29.9298730,
+  "lon": -56.9300660,
+  "tags": {
+    "name": "Nova",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416766341,
+  "lat": -29.9522450,
+  "lon": -57.1116450,
+  "tags": {
+    "name": "Santo Antônio",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416766371,
+  "lat": -30.1548160,
+  "lon": -57.2660940,
+  "tags": {
+    "name": "Vista Alegre",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 1373989325,
+  "lat": -29.7297474,
+  "lon": -57.1031353,
+  "tags": {
+    "name": "Barrio militar General San Martín",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1377831523,
+  "lat": -29.7080019,
+  "lon": -57.0974878,
+  "tags": {
+    "name": "Barrio Santa Rosa",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1385410162,
+  "lat": -29.7168335,
+  "lon": -57.1187652,
+  "tags": {
+    "name": "Caá Guazú",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1385440852,
+  "lat": -29.7127223,
+  "lon": -57.1176668,
+  "tags": {
+    "name": "508 Viviendas Sec. 300",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1385440854,
+  "lat": -29.7121521,
+  "lon": -57.1158558,
+  "tags": {
+    "name": "508 Viviendas Sec. 208",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1385842246,
+  "lat": -29.7106127,
+  "lon": -57.1152663,
+  "tags": {
+    "name": "Barrio Santa Barbara",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1385842247,
+  "lat": -29.7097777,
+  "lon": -57.1195767,
+  "tags": {
+    "name": "255 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1385842270,
+  "lat": -29.7082581,
+  "lon": -57.1166232,
+  "tags": {
+    "name": "Barrio Facundo Quiroga",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1391560272,
+  "lat": -29.7040720,
+  "lon": -57.1206808,
+  "tags": {
+    "name": "60 Viviendas",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1391560279,
+  "lat": -29.7058577,
+  "lon": -57.1226387,
+  "tags": {
+    "name": "80 Viviendas Grupo 1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1391653598,
+  "lat": -29.7042603,
+  "lon": -57.1238555,
+  "tags": {
+    "name": "17 de Agosto",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1391653619,
+  "lat": -29.7027539,
+  "lon": -57.1254498,
+  "tags": {
+    "name": "50 VIV G1,2,3,4",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1597748369,
+  "lat": -29.7075025,
+  "lon": -57.1122791,
+  "tags": {
+    "name": "Solidario",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2123300237,
+  "lat": -29.7118716,
+  "lon": -57.1212199,
+  "tags": {
+    "name": "B 60 viv",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2649744630,
+  "lat": -30.1236814,
+  "lon": -57.0841449,
+  "tags": {
+    "name": "Paso del León",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 3540380316,
+  "lat": -30.1042928,
+  "lon": -57.6666356,
+  "tags": {
+    "name": "Kilómetro 173",
+    "place": "hamlet",
+    "wikidata": "Q140326980"
+  }
+},
+{
+  "type": "node",
+  "id": 3627573434,
+  "lat": -30.0866317,
+  "lon": -57.0221610,
+  "tags": {
+    "name": "Passo do Leão",
+    "place": "locality",
+    "source": "Cartas Topográficas Exército Brasileiro"
+  }
+},
+{
+  "type": "node",
+  "id": 3659422882,
+  "lat": -30.0529111,
+  "lon": -57.1589375,
+  "tags": {
+    "name": "Granja São João",
+    "place": "locality",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 3659422884,
+  "lat": -30.0860841,
+  "lon": -57.0547335,
+  "tags": {
+    "name": "Lagoa da Música",
+    "place": "locality",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 3659422886,
+  "lat": -30.1650609,
+  "lon": -57.3810084,
+  "tags": {
+    "name": "Parada Beleza",
+    "place": "locality",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864772,
+  "lat": -29.7722650,
+  "lon": -57.0601739,
+  "tags": {
+    "name": "Emílio Brandi",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864773,
+  "lat": -29.7692517,
+  "lon": -57.0655161,
+  "tags": {
+    "name": "Cidade Alegria",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864774,
+  "lat": -29.7713557,
+  "lon": -57.0685023,
+  "tags": {
+    "name": "Rui Ramos",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864775,
+  "lat": -29.7731888,
+  "lon": -57.0731283,
+  "tags": {
+    "name": "Ipiranga",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864776,
+  "lat": -29.7806803,
+  "lon": -57.0783034,
+  "tags": {
+    "name": "Vila Júlia",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864777,
+  "lat": -29.7752771,
+  "lon": -57.0922373,
+  "tags": {
+    "name": "Alexandre Zachia",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864778,
+  "lat": -29.7749296,
+  "lon": -57.1028703,
+  "tags": {
+    "name": "Cabo Luís Quevedo",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864779,
+  "lat": -29.7624790,
+  "lon": -57.0624393,
+  "tags": {
+    "name": "Cidade Nova",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864780,
+  "lat": -29.7617605,
+  "lon": -57.0748210,
+  "tags": {
+    "name": "São João",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864781,
+  "lat": -29.7683959,
+  "lon": -57.0838431,
+  "tags": {
+    "name": "São Miguel",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864782,
+  "lat": -29.7680168,
+  "lon": -57.0915192,
+  "tags": {
+    "name": "Nova Esperança",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864783,
+  "lat": -29.7666771,
+  "lon": -57.0986488,
+  "tags": {
+    "name": "Francisca Tarragó",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864784,
+  "lat": -29.7560786,
+  "lon": -57.0738249,
+  "tags": {
+    "name": "Santana",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864785,
+  "lat": -29.7522524,
+  "lon": -57.0760768,
+  "tags": {
+    "name": "Santo Antônio",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864786,
+  "lat": -29.7543436,
+  "lon": -57.0856029,
+  "tags": {
+    "name": "Centro",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864787,
+  "lat": -29.7563610,
+  "lon": -57.0964689,
+  "tags": {
+    "name": "Bela Vista",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864788,
+  "lat": -29.7462093,
+  "lon": -57.0803218,
+  "tags": {
+    "loc_name": "Marduque",
+    "name": "Mascarenhas de Moraes",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864789,
+  "lat": -29.7603386,
+  "lon": -57.0523566,
+  "tags": {
+    "name": "Jóquei Clube",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864790,
+  "lat": -29.7664290,
+  "lon": -57.0530195,
+  "tags": {
+    "name": "Santo Inácio",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864791,
+  "lat": -29.7711575,
+  "lon": -57.0447960,
+  "tags": {
+    "name": "Distrito Rodoviário",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864792,
+  "lat": -29.7799651,
+  "lon": -57.0515901,
+  "tags": {
+    "name": "Aeroporto",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864793,
+  "lat": -29.7843647,
+  "lon": -57.0547074,
+  "tags": {
+    "name": "Jardim do Salso",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864794,
+  "lat": -29.7855777,
+  "lon": -57.0628843,
+  "tags": {
+    "name": "União das Vilas",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864795,
+  "lat": -29.7867031,
+  "lon": -57.0741041,
+  "tags": {
+    "name": "Salso de Baixo",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864796,
+  "lat": -29.7799201,
+  "lon": -57.0901168,
+  "tags": {
+    "name": "Rio Branco",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5315864797,
+  "lat": -29.7841652,
+  "lon": -57.1065163,
+  "tags": {
+    "name": "Tabajara Brites",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7711485828,
+  "lat": -29.7161601,
+  "lon": -57.1232503,
+  "tags": {
+    "name": "Chacra 213",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7711485829,
+  "lat": -29.7093261,
+  "lon": -57.1288357,
+  "tags": {
+    "name": "Barrio Pluri Anual (50 viv)",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7821164360,
+  "lat": -29.3067653,
+  "lon": -56.8743139,
+  "tags": {
+    "name": "Estancia Santa Elisa",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9684222124,
+  "lat": -29.7286967,
+  "lon": -57.1526062,
+  "tags": {
+    "name": "Palmar",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/5acc63a7-cc50-4f8f-8c09-076bace64438"
+  }
+},
+{
+  "type": "node",
+  "id": 9693431039,
+  "lat": -29.7113247,
+  "lon": -57.1194956,
+  "tags": {
+    "name": "Barrio 508 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732491114,
+  "lat": -29.7200848,
+  "lon": -57.0833926,
+  "tags": {
+    "name": "Barrio Costanera",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732534858,
+  "lat": -29.7066424,
+  "lon": -57.1264058,
+  "tags": {
+    "name": "Barrio Lujan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732541454,
+  "lat": -29.7037156,
+  "lon": -57.1241159,
+  "tags": {
+    "name": "Barrio Joaquin Madariaga 17 de Agosto",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732558536,
+  "lat": -29.7057786,
+  "lon": -57.0817412,
+  "tags": {
+    "name": "Barrio Catamarca",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732558537,
+  "lat": -29.7125500,
+  "lon": -57.0880286,
+  "tags": {
+    "name": "Centro de la Ciudad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732604174,
+  "lat": -29.7105354,
+  "lon": -57.1277728,
+  "tags": {
+    "name": "Barrio 50 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732615238,
+  "lat": -29.7138304,
+  "lon": -57.1294141,
+  "tags": {
+    "name": "Barrio Las Flores",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732615240,
+  "lat": -29.7131810,
+  "lon": -57.1251796,
+  "tags": {
+    "name": "Barrio Presidente Frondizi (100 viv)",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732616966,
+  "lat": -29.7166454,
+  "lon": -57.1255058,
+  "tags": {
+    "name": "Barrio  Libertador General San Martin",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732627589,
+  "lat": -29.7193000,
+  "lon": -57.1209480,
+  "tags": {
+    "name": "Barrio Caa Guazu",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732636343,
+  "lat": -29.7229214,
+  "lon": -57.0892915,
+  "tags": {
+    "name": "Barrio Costanera",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732636344,
+  "lat": -29.7223949,
+  "lon": -57.0963616,
+  "tags": {
+    "name": "Barrio Terminal",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732642505,
+  "lat": -29.7159519,
+  "lon": -57.0974415,
+  "tags": {
+    "name": "Barrio de Sub-Oficiales Yapeyu",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732668573,
+  "lat": -29.7101763,
+  "lon": -57.1177492,
+  "tags": {
+    "name": "Barrio Simeon Paiba",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732682784,
+  "lat": -29.7186551,
+  "lon": -57.1030969,
+  "tags": {
+    "name": "Barrio Monte Verde",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732690165,
+  "lat": -29.7080198,
+  "lon": -57.1105913,
+  "tags": {
+    "name": "Barrio 11 de Septiembre",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732719108,
+  "lat": -29.7117185,
+  "lon": -57.1037306,
+  "tags": {
+    "name": "Barrio Santa Rosa",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732729475,
+  "lat": -29.7048357,
+  "lon": -57.0940792,
+  "tags": {
+    "name": "Barrio Chaquito",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732734202,
+  "lat": -29.7093347,
+  "lon": -57.0990836,
+  "tags": {
+    "name": "Barrio Picaflor",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732734208,
+  "lat": -29.7054264,
+  "lon": -57.1188305,
+  "tags": {
+    "name": "Barrio 154 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732746314,
+  "lat": -29.7069743,
+  "lon": -57.1213280,
+  "tags": {
+    "name": "Barrio 99 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9732769055,
+  "lat": -29.7142608,
+  "lon": -57.1089011,
+  "tags": {
+    "name": "Barrio 132 Viv.",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9920274664,
+  "lat": -29.7870623,
+  "lon": -57.4687636,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9920910850,
+  "lat": -29.8527740,
+  "lon": -57.6030564,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9920910914,
+  "lat": -29.7472951,
+  "lon": -57.5563109,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10845278436,
+  "lat": -29.8421701,
+  "lon": -57.0955182,
+  "tags": {
+    "name": "Imbaá",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 12814759143,
+  "lat": -29.7108230,
+  "lon": -57.1028019,
+  "tags": {
+    "name": "Barrio Favaloro 100 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14363915311,
+  "lat": -30.0580071,
+  "lon": -57.2711814,
+  "tags": {
+    "name": "Matapi",
+    "place": "hamlet",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 14363915316,
+  "lat": -30.1202455,
+  "lon": -57.3494321,
+  "tags": {
+    "name": "Guterres",
+    "place": "neighbourhood",
+    "source": "CNEFE 2022 / IBGE"
+  }
+},
+{
+  "type": "way",
+  "id": 123121044,
+  "bounds": {
+    "minlat": -29.7195917,
+    "minlon": -57.0994231,
+    "maxlat": -29.7131252,
+    "maxlon": -57.0941968
+  },
+  "geometry": [
+    { "lat": -29.7131252, "lon": -57.0972345 },
+    { "lat": -29.7168357, "lon": -57.0941968 },
+    { "lat": -29.7195917, "lon": -57.0986614 },
+    { "lat": -29.7194241, "lon": -57.0989940 },
+    { "lat": -29.7164238, "lon": -57.0993588 },
+    { "lat": -29.7150074, "lon": -57.0994231 },
+    { "lat": -29.7143179, "lon": -57.0988867 },
+    { "lat": -29.7138893, "lon": -57.0984146 },
+    { "lat": -29.7131252, "lon": -57.0972345 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Barrio Militar Yapeyu"
+  }
+},
+{
+  "type": "way",
+  "id": 453422986,
+  "bounds": {
+    "minlat": -29.7148637,
+    "minlon": -57.1193569,
+    "maxlat": -29.7110860,
+    "maxlon": -57.1153435
+  },
+  "geometry": [
+    { "lat": -29.7110860, "lon": -57.1175048 },
+    { "lat": -29.7120162, "lon": -57.1167337 },
+    { "lat": -29.7136939, "lon": -57.1153435 },
+    { "lat": -29.7137321, "lon": -57.1154055 },
+    { "lat": -29.7148637, "lon": -57.1172431 },
+    { "lat": -29.7121956, "lon": -57.1193569 },
+    { "lat": -29.7111268, "lon": -57.1175822 },
+    { "lat": -29.7110860, "lon": -57.1175048 }
+  ],
+  "tags": {
+    "name": "Barrios 508 Sector 300",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 453423021,
+  "bounds": {
+    "minlat": -29.7134659,
+    "minlon": -57.1185924,
+    "maxlat": -29.7125965,
+    "maxlon": -57.1174167
+  },
+  "geometry": [
+    { "lat": -29.7131484, "lon": -57.1185924 },
+    { "lat": -29.7125965, "lon": -57.1176861 },
+    { "lat": -29.7129092, "lon": -57.1174167 },
+    { "lat": -29.7134659, "lon": -57.1183387 },
+    { "lat": -29.7131484, "lon": -57.1185924 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Manzana I"
+  }
+},
+{
+  "type": "way",
+  "id": 681400369,
+  "bounds": {
+    "minlat": -29.7822635,
+    "minlon": -57.0751104,
+    "maxlat": -29.7801316,
+    "maxlon": -57.0716597
+  },
+  "geometry": [
+    { "lat": -29.7807453, "lon": -57.0716597 },
+    { "lat": -29.7805867, "lon": -57.0724477 },
+    { "lat": -29.7801316, "lon": -57.0726682 },
+    { "lat": -29.7803617, "lon": -57.0735179 },
+    { "lat": -29.7807462, "lon": -57.0751104 },
+    { "lat": -29.7815619, "lon": -57.0750613 },
+    { "lat": -29.7822635, "lon": -57.0746165 },
+    { "lat": -29.7822593, "lon": -57.0742694 },
+    { "lat": -29.7812069, "lon": -57.0717431 },
+    { "lat": -29.7807453, "lon": -57.0716597 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Condomínio Horizontal Parque Residencial Ita",
+    "residential": "condominium"
+  }
+},
+{
+  "type": "way",
+  "id": 1166217553,
+  "bounds": {
+    "minlat": -29.8211452,
+    "minlon": -57.1065688,
+    "maxlat": -29.8181805,
+    "maxlon": -57.0990264
+  },
+  "geometry": [
+    { "lat": -29.8190742, "lon": -57.1065688 },
+    { "lat": -29.8198188, "lon": -57.1063918 },
+    { "lat": -29.8195396, "lon": -57.1043050 },
+    { "lat": -29.8211452, "lon": -57.1040583 },
+    { "lat": -29.8208939, "lon": -57.1016604 },
+    { "lat": -29.8192417, "lon": -57.1019125 },
+    { "lat": -29.8189159, "lon": -57.0993054 },
+    { "lat": -29.8186506, "lon": -57.0991659 },
+    { "lat": -29.8184691, "lon": -57.0992035 },
+    { "lat": -29.8181805, "lon": -57.0990264 },
+    { "lat": -29.8190742, "lon": -57.1065688 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Residencial Betel"
+  }
+},
+{
+  "type": "relation",
+  "id": 242685,
+  "bounds": {
+    "minlat": -30.2050473,
+    "minlon": -57.3290000,
+    "maxlat": -29.4001025,
+    "maxlon": -56.1502443
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400",
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Uruguaiana",
+    "name:ru": "Уругваяна",
+    "place": "municipality",
+    "population": "117210",
+    "population:date": "2023-08-31",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "type": "boundary",
+    "wikidata": "Q622823",
+    "wikipedia": "pt:Uruguaiana"
+  }
+},
+{
+  "type": "relation",
+  "id": 242748,
+  "bounds": {
+    "minlat": -30.3047374,
+    "minlon": -57.6489299,
+    "maxlat": -29.9494403,
+    "maxlon": -57.1044552
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4301875",
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Barra do Quaraí",
+    "place": "municipality",
+    "population": "4241",
+    "population:date": "2023-08-31",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "type": "boundary",
+    "wikidata": "Q654843",
+    "wikipedia": "pt:Barra do Quaraí"
+  }
+},
+{
+  "type": "relation",
+  "id": 2244096,
+  "bounds": {
+    "minlat": -29.7625736,
+    "minlon": -57.0914251,
+    "maxlat": -29.7484618,
+    "maxlon": -57.0798760
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400001",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Centro",
+    "population": "8857",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2244105,
+  "bounds": {
+    "minlat": -29.7764813,
+    "minlon": -57.0895519,
+    "maxlat": -29.7624881,
+    "maxlon": -57.0797184
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400019",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "São Miguel",
+    "population": "9143",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2244109,
+  "bounds": {
+    "minlat": -29.7485766,
+    "minlon": -57.0903174,
+    "maxlat": -29.7388333,
+    "maxlon": -57.0724163
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400002",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "loc_name": "Marduque",
+    "name": "Mascarenhas de Moraes",
+    "population": "2305",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2244113,
+  "bounds": {
+    "minlat": -29.7540141,
+    "minlon": -57.0800935,
+    "maxlat": -29.7482698,
+    "maxlon": -57.0683757
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400003",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Santo Antônio",
+    "population": "3376",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2244114,
+  "bounds": {
+    "minlat": -29.7613025,
+    "minlon": -57.1057180,
+    "maxlat": -29.7491581,
+    "maxlon": -57.0912144
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400026",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Bela Vista",
+    "population": "5048",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2244115,
+  "bounds": {
+    "minlat": -29.7603546,
+    "minlon": -57.0799678,
+    "maxlat": -29.7538998,
+    "maxlon": -57.0594955
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400004",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Santana",
+    "population": "4807",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2244116,
+  "bounds": {
+    "minlat": -29.7695951,
+    "minlon": -57.1155220,
+    "maxlat": -29.7611682,
+    "maxlon": -57.0974292
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400025",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Francisca Tarragó",
+    "population": "1689",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2244134,
+  "bounds": {
+    "minlat": -29.7721742,
+    "minlon": -57.0799279,
+    "maxlat": -29.7583101,
+    "maxlon": -57.0658516
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400005",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "São João",
+    "population": "10410",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245211,
+  "bounds": {
+    "minlat": -29.7738138,
+    "minlon": -57.0975913,
+    "maxlat": -29.7611956,
+    "maxlon": -57.0893911
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400020",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Nova Esperança",
+    "population": "8150",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245236,
+  "bounds": {
+    "minlat": -29.7833889,
+    "minlon": -57.1295661,
+    "maxlat": -29.7694903,
+    "maxlon": -57.0972115
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400024",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Cabo Luís Quevedo",
+    "population": "8855",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245286,
+  "bounds": {
+    "minlat": -29.7780437,
+    "minlon": -57.0973997,
+    "maxlat": -29.7736700,
+    "maxlon": -57.0877678
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400021",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Alexandre Zachia",
+    "population": "2488",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245328,
+  "bounds": {
+    "minlat": -29.8019025,
+    "minlon": -57.1359507,
+    "maxlat": -29.7796369,
+    "maxlon": -57.0970474
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400023",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Tabajara Brites",
+    "population": "5641",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245360,
+  "bounds": {
+    "minlat": -29.7859147,
+    "minlon": -57.0774481,
+    "maxlat": -29.7686178,
+    "maxlon": -57.0640891
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400015",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Ipiranga",
+    "population": "7826",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245361,
+  "bounds": {
+    "minlat": -29.7883129,
+    "minlon": -57.0901037,
+    "maxlat": -29.7721335,
+    "maxlon": -57.0745955
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400014",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Vila Júlia",
+    "population": "5584",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245366,
+  "bounds": {
+    "minlat": -29.7797086,
+    "minlon": -57.0723562,
+    "maxlat": -29.7668814,
+    "maxlon": -57.0655654
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400016",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Rui Ramos",
+    "population": "1456",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245401,
+  "bounds": {
+    "minlat": -29.7929463,
+    "minlon": -57.0630102,
+    "maxlat": -29.7717690,
+    "maxlon": -57.0275636
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400010",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Aeroporto",
+    "population": "381",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245402,
+  "bounds": {
+    "minlat": -29.7799589,
+    "minlon": -57.0581844,
+    "maxlat": -29.7668302,
+    "maxlon": -57.0275636
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400009",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Distrito Rodoviário",
+    "population": "988",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245403,
+  "bounds": {
+    "minlat": -29.7656281,
+    "minlon": -57.0747069,
+    "maxlat": -29.7431802,
+    "maxlon": -57.0338363
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400006",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Jóquei Clube",
+    "population": "2041",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245404,
+  "bounds": {
+    "minlat": -29.7687771,
+    "minlon": -57.0582481,
+    "maxlat": -29.7624133,
+    "maxlon": -57.0335426
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400008",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Santo Inácio",
+    "population": "2951",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245411,
+  "bounds": {
+    "minlat": -29.7943198,
+    "minlon": -57.0607590,
+    "maxlat": -29.7806404,
+    "maxlon": -57.0461098
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400011",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Jardim do Salso",
+    "population": "308",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245414,
+  "bounds": {
+    "minlat": -29.8002683,
+    "minlon": -57.0702356,
+    "maxlat": -29.7802247,
+    "maxlon": -57.0491649
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400012",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "União das Vilas",
+    "population": "10211",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245415,
+  "bounds": {
+    "minlat": -29.8011320,
+    "minlon": -57.0919259,
+    "maxlat": -29.7823190,
+    "maxlon": -57.0642300
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400013",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Salso de Baixo",
+    "population": "369",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245416,
+  "bounds": {
+    "minlat": -29.8018626,
+    "minlon": -57.0972873,
+    "maxlat": -29.7779057,
+    "maxlon": -57.0877735
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400022",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Rio Branco",
+    "population": "2573",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245419,
+  "bounds": {
+    "minlat": -29.7685306,
+    "minlon": -57.0677536,
+    "maxlat": -29.7585211,
+    "maxlon": -57.0581883
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400007",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Cidade Nova",
+    "population": "4601",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245426,
+  "bounds": {
+    "minlat": -29.7760224,
+    "minlon": -57.0617095,
+    "maxlat": -29.7683126,
+    "maxlon": -57.0581211
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400018",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Emílio Brandi",
+    "population": "1672",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 2245429,
+  "bounds": {
+    "minlat": -29.7799589,
+    "minlon": -57.0702504,
+    "maxlat": -29.7658208,
+    "maxlon": -57.0594866
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4322400017",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Cidade Alegria",
+    "population": "4000",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7337915,
+  "bounds": {
+    "minlat": -30.1215946,
+    "minlon": -57.3290000,
+    "maxlat": -29.6361101,
+    "maxlon": -56.6667295
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "432240005",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "description": "Distrito-sede",
+    "district:type": "municipal_seat",
+    "name": "Uruguaiana",
+    "place": "district",
+    "population": "112545",
+    "population:date": "2022",
+    "source:description": "IBGE",
+    "source:name": "Lei 2878;IBGE",
+    "source:population": "IBGE 2025-04-17",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7337916,
+  "bounds": {
+    "minlat": -29.6548383,
+    "minlon": -56.9723511,
+    "maxlat": -29.4726540,
+    "maxlon": -56.7256976
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "432240030",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "São Marcos",
+    "place": "district",
+    "population": "2043",
+    "population:date": "2022",
+    "postal_code": "97535-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7337919,
+  "bounds": {
+    "minlat": -30.2050473,
+    "minlon": -56.8890155,
+    "maxlat": -29.9115158,
+    "maxlon": -56.1502443
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "432240035",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Vertentes",
+    "place": "district",
+    "population": "655",
+    "population:date": "2022",
+    "postal_code": "97520-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7832620,
+  "bounds": {
+    "minlat": -30.1984046,
+    "minlon": -57.4545442,
+    "maxlat": -29.9928448,
+    "maxlon": -57.2517219
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "430187518",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Guterrez",
+    "place": "district",
+    "population": "341",
+    "population:date": "2022",
+    "postal_code": "97539-500",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7832621,
+  "bounds": {
+    "minlat": -30.2891936,
+    "minlon": -57.6489299,
+    "maxlat": -30.0822452,
+    "maxlon": -57.3660484
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "430187505",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "description": "Distrito-sede",
+    "district:type": "municipal_seat",
+    "name": "Barra do Quaraí",
+    "place": "district",
+    "population": "3441",
+    "population:date": "2022",
+    "postal_code": "97538-000",
+    "source:description": "IBGE",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7832622,
+  "bounds": {
+    "minlat": -30.3047374,
+    "minlon": -57.4292493,
+    "maxlat": -30.1322580,
+    "maxlon": -57.1441929
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "430187525",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Passo da Cruz",
+    "place": "district",
+    "population": "234",
+    "population:date": "2022",
+    "postal_code": "97539-700",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7832623,
+  "bounds": {
+    "minlat": -30.1688849,
+    "minlon": -57.3371279,
+    "maxlat": -29.9494403,
+    "maxlon": -57.1044552
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "430187515",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Francisco Borges",
+    "place": "district",
+    "population": "225",
+    "population:date": "2022",
+    "postal_code": "97539-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9430300,
+  "bounds": {
+    "minlat": -29.5109122,
+    "minlon": -56.9818193,
+    "maxlat": -29.4988132,
+    "maxlon": -56.9700262
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Tapebicuá",
+    "type": "boundary",
+    "wikidata": "Q2290364",
+    "wikipedia": "es:Tapebicuá"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128629,
+  "bounds": {
+    "minlat": -29.7071700,
+    "minlon": -57.1279732,
+    "maxlat": -29.7002846,
+    "maxlon": -57.1193336
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Joaquin Madariaga y 17 de agosto",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128637,
+  "bounds": {
+    "minlat": -29.7090245,
+    "minlon": -57.1289309,
+    "maxlat": -29.7045776,
+    "maxlon": -57.1237619
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Lujan",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128682,
+  "bounds": {
+    "minlat": -29.7136960,
+    "minlon": -57.0883236,
+    "maxlat": -29.6988413,
+    "maxlon": -57.0750276
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Catamarca",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128683,
+  "bounds": {
+    "minlat": -29.7203373,
+    "minlon": -57.0980390,
+    "maxlat": -29.7050248,
+    "maxlon": -57.0796976
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Centro de la Ciudad",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128817,
+  "bounds": {
+    "minlat": -29.7235803,
+    "minlon": -57.0880645,
+    "maxlat": -29.7159812,
+    "maxlon": -57.0786949
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Costanera",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128818,
+  "bounds": {
+    "minlat": -29.7175150,
+    "minlon": -57.1325001,
+    "maxlat": -29.7102600,
+    "maxlon": -57.1246758
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Las Flores",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128819,
+  "bounds": {
+    "minlat": -29.7159062,
+    "minlon": -57.1274250,
+    "maxlat": -29.7114987,
+    "maxlon": -57.1226942
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Presidente Frondizi (100 viv)",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128831,
+  "bounds": {
+    "minlat": -29.7120667,
+    "minlon": -57.1295824,
+    "maxlat": -29.7090245,
+    "maxlon": -57.1256775
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 50 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128866,
+  "bounds": {
+    "minlat": -29.7202890,
+    "minlon": -57.1283074,
+    "maxlat": -29.7142181,
+    "maxlon": -57.1204130
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Libertador General San Martin",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128867,
+  "bounds": {
+    "minlat": -29.7271636,
+    "minlon": -57.0951803,
+    "maxlat": -29.7203373,
+    "maxlon": -57.0854057
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Costanera",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128868,
+  "bounds": {
+    "minlat": -29.7250167,
+    "minlon": -57.0990355,
+    "maxlat": -29.7197877,
+    "maxlon": -57.0934923
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Terminal",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128876,
+  "bounds": {
+    "minlat": -29.7212317,
+    "minlon": -57.1037740,
+    "maxlat": -29.7120504,
+    "maxlon": -57.0934005
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio de Sub-Oficiales Yapeyu",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128878,
+  "bounds": {
+    "minlat": -29.7251141,
+    "minlon": -57.1292694,
+    "maxlat": -29.7150377,
+    "maxlon": -57.1139591
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Caa Guazu",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128889,
+  "bounds": {
+    "minlat": -29.7149677,
+    "minlon": -57.1216720,
+    "maxlat": -29.7078901,
+    "maxlon": -57.1144742
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Simeon Paiba",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128894,
+  "bounds": {
+    "minlat": -29.7217220,
+    "minlon": -57.1066633,
+    "maxlat": -29.7155798,
+    "maxlon": -57.1001687
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Monte Verde",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128913,
+  "bounds": {
+    "minlat": -29.7103563,
+    "minlon": -57.1186577,
+    "maxlat": -29.7061326,
+    "maxlon": -57.1138514
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Facundo Quiroga",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128914,
+  "bounds": {
+    "minlat": -29.7131586,
+    "minlon": -57.1166512,
+    "maxlat": -29.7086449,
+    "maxlon": -57.1115949
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Santa Barbara",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128936,
+  "bounds": {
+    "minlat": -29.7100239,
+    "minlon": -57.0990610,
+    "maxlat": -29.7006784,
+    "maxlon": -57.0868162
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Chaquito",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128949,
+  "bounds": {
+    "minlat": -29.7114394,
+    "minlon": -57.1158649,
+    "maxlat": -29.7034543,
+    "maxlon": -57.1073701
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 11 de Septiembre",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128950,
+  "bounds": {
+    "minlat": -29.7127240,
+    "minlon": -57.1030350,
+    "maxlat": -29.7058144,
+    "maxlon": -57.0948367
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Picaflor",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128994,
+  "bounds": {
+    "minlat": -29.7078901,
+    "minlon": -57.1207045,
+    "maxlat": -29.7035839,
+    "maxlon": -57.1158649
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 154 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14128997,
+  "bounds": {
+    "minlat": -29.7154853,
+    "minlon": -57.1085542,
+    "maxlat": -29.7065534,
+    "maxlon": -57.0990972
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Santa Rosa",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14129001,
+  "bounds": {
+    "minlat": -29.7097206,
+    "minlon": -57.1237619,
+    "maxlat": -29.7053145,
+    "maxlon": -57.1186577
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 99 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 15772362,
+  "bounds": {
+    "minlat": -29.6612187,
+    "minlon": -56.8924034,
+    "maxlat": -29.5070272,
+    "maxlon": -56.7002973
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "432240040",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "fixme": "IBGE:GEOCODIGO provável pela sequência natural, mas ainda não definido pelo IBGE",
+    "name": "Sanchuri",
+    "place": "district",
+    "population": "514",
+    "population:date": "2022",
+    "source:population": "IBGE 2025-04-17",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T17:17:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  ,
+    "note": "Served by backend: Overpass9"},
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198405292,
+  "lat": -28.4123640,
+  "lon": -58.8002789,
+  "tags": {
+    "name": "Muchas Islas",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198406116,
+  "lat": -28.4824827,
+  "lon": -58.5682176,
+  "tags": {
+    "name": "Naranjito",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198424989,
+  "lat": -28.7867205,
+  "lon": -58.7124171,
+  "tags": {
+    "name": "Santiago Alcorta",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198428193,
+  "lat": -28.7983829,
+  "lon": -58.3761661,
+  "tags": {
+    "name": "Tacuaritas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439168,
+  "lat": -28.3354200,
+  "lon": -58.5984980,
+  "tags": {
+    "name": "Anguá",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198442023,
+  "lat": -28.9500000,
+  "lon": -58.3666670,
+  "tags": {
+    "name": "Capitá Miní",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198445268,
+  "lat": -28.6597537,
+  "lon": -58.9635342,
+  "tags": {
+    "name": "Colonia Progreso",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198446893,
+  "lat": -28.7833330,
+  "lon": -58.9666670,
+  "tags": {
+    "name": "Desmochado",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457782,
+  "lat": -29.0370699,
+  "lon": -58.7817801,
+  "tags": {
+    "alt_name": "Paraje Cerrito",
+    "description": "Cerrito es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 13 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Cerrito",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457783,
+  "lat": -29.0284537,
+  "lon": -58.7917633,
+  "tags": {
+    "alt_name": "Paraje Puente Batel",
+    "description": "Puente Batel es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 12 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Puente Batel",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457784,
+  "lat": -28.9784687,
+  "lon": -58.8379295,
+  "tags": {
+    "alt_name": "Paraje Cafarreño",
+    "description": "Cafarreño es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 9 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Cafarreño",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457785,
+  "lat": -29.0046185,
+  "lon": -58.8868851,
+  "tags": {
+    "alt_name": "Paraje Laguna Sirena",
+    "description": "Laguna Sirena es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 4 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Laguna Sirena",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457786,
+  "lat": -29.0082769,
+  "lon": -58.9822222,
+  "tags": {
+    "alt_name": "Paraje Crucesitas",
+    "description": "Crucesitas es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 8 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Crucesitas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457787,
+  "lat": -28.9705599,
+  "lon": -58.9084256,
+  "tags": {
+    "alt_name": "Paraje Palermo",
+    "description": "Palermo es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 7 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Palermo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6992745350,
+  "lat": -28.9701748,
+  "lon": -58.7618634,
+  "tags": {
+    "alt_name": "Paraje Costa Batel",
+    "description": "Costa Batel es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 16 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Costa Batel",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7168003483,
+  "lat": -28.4553520,
+  "lon": -58.9473820,
+  "tags": {
+    "alt_name": "Paraje Las Garzas",
+    "name": "Las Garzas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8589884646,
+  "lat": -28.7473306,
+  "lon": -58.6534445,
+  "tags": {
+    "name": "Porvenir",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9531164839,
+  "lat": -28.7479370,
+  "lon": -58.8883880,
+  "tags": {
+    "alt_name": "Paraje Mallín Angosto",
+    "name": "Arroyo Gonzalez",
+    "place": "hamlet",
+    "ref": "18161A01",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/d8a3a174-a6ef-4e5d-a466-76055bb20749;Mapa Educativo (GPS)",
+    "source:url": "http://www.bahra.gob.ar/#descargas"
+  }
+},
+{
+  "type": "node",
+  "id": 9531164840,
+  "lat": -28.8820960,
+  "lon": -58.7853680,
+  "tags": {
+    "alt_name": "Paraje Los Adobes",
+    "name": "Algarrobal",
+    "official_name": "Paraje Algarrobal",
+    "place": "hamlet",
+    "ref": "18161A00",
+    "source": "Mapa Educativo (GPS)",
+    "source:url": "https://unidades-territoriales.obraspublicas.gob.ar/localities/details/de047c95-7862-4f09-8feb-502f881ff28c;http://mapa.mec.gob.ar;http://www.bahra.gob.ar/#descargas"
+  }
+},
+{
+  "type": "node",
+  "id": 9634407295,
+  "lat": -28.6688672,
+  "lon": -58.8421644,
+  "tags": {
+    "name": "Santo Domingo",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/7ab607ba-2f2e-410d-baa7-7082c0e2daff"
+  }
+},
+{
+  "type": "node",
+  "id": 9675573392,
+  "lat": -28.3208251,
+  "lon": -58.5461471,
+  "tags": {
+    "name": "Angua",
+    "place": "isolated_dwelling",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/00e733d9-c1a5-4bd5-bd84-16d336d2e9f7"
+  }
+},
+{
+  "type": "node",
+  "id": 9680522250,
+  "lat": -28.3897255,
+  "lon": -58.5868142,
+  "tags": {
+    "name": "Angua Costa Santa Lucia",
+    "place": "isolated_dwelling",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/9b9eb390-da57-4fba-90e7-6854763f63ac"
+  }
+},
+{
+  "type": "node",
+  "id": 9748896713,
+  "lat": -28.5704242,
+  "lon": -58.7028152,
+  "tags": {
+    "name": "Barrio Norte",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9748896714,
+  "lat": -28.5743061,
+  "lon": -58.7093830,
+  "tags": {
+    "name": "Barrio Centro",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9748896716,
+  "lat": -28.5758838,
+  "lon": -58.7134525,
+  "tags": {
+    "name": "Barrio Arroyito",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9748931217,
+  "lat": -28.5815579,
+  "lon": -58.7142735,
+  "tags": {
+    "name": "Barrio San Francisco",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9748978701,
+  "lat": -28.5698579,
+  "lon": -58.7113959,
+  "tags": {
+    "name": "Barrio Libertad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9748988307,
+  "lat": -28.5746373,
+  "lon": -58.7169377,
+  "tags": {
+    "name": "Barrio Costanera",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9749000045,
+  "lat": -28.5800992,
+  "lon": -58.7073392,
+  "tags": {
+    "name": "Barrio Malvinas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9749000046,
+  "lat": -28.5771841,
+  "lon": -58.7013071,
+  "tags": {
+    "name": "Barrio Urquiza",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14017837994,
+  "lat": -28.7646720,
+  "lon": -58.9247634,
+  "tags": {
+    "name": "Arroyo Paraíso",
+    "place": "locality",
+    "wikidata": "Q140293894"
+  }
+},
+{
+  "type": "relation",
+  "id": 9362074,
+  "bounds": {
+    "minlat": -29.0579798,
+    "minlon": -58.9617927,
+    "maxlat": -28.9930504,
+    "maxlon": -58.8401348
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "description": "Yatay Tí Calle es una localidad y pueblo argentino, cabecera del Municipio de Yatay Tí Calle, situado en el Departamento Lavalle de la Provincia de Corrientes.",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Yatay Tí Calle",
+    "population": "539",
+    "postal_code": "W3445XAS",
+    "source": "local knowledge",
+    "type": "boundary",
+    "wikidata": "Q6169831",
+    "wikipedia": "es:Yatay Tí Calle"
+  }
+},
+{
+  "type": "relation",
+  "id": 9389182,
+  "bounds": {
+    "minlat": -28.5895260,
+    "minlon": -58.7219090,
+    "maxlat": -28.5649520,
+    "maxlon": -58.6956842
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "San Roque",
+    "type": "boundary",
+    "wikidata": "Q995022",
+    "wikipedia": "es:San Roque (Corrientes)"
+  }
+},
+{
+  "type": "relation",
+  "id": 9440156,
+  "bounds": {
+    "minlat": -28.9731212,
+    "minlon": -58.6084128,
+    "maxlat": -28.9451501,
+    "maxlon": -58.5582984
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Chavarría",
+    "type": "boundary",
+    "wikidata": "Q5088475",
+    "wikipedia": "es:Chavarría"
+  }
+},
+{
+  "type": "relation",
+  "id": 9455547,
+  "bounds": {
+    "minlat": -28.7577555,
+    "minlon": -58.6652179,
+    "maxlat": -28.7435070,
+    "maxlon": -58.6469596
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Mantilla",
+    "type": "boundary",
+    "wikidata": "Q6069905",
+    "wikipedia": "es:Pedro R. Fernández"
+  }
+},
+{
+  "type": "relation",
+  "id": 10318430,
+  "bounds": {
+    "minlat": -29.0803668,
+    "minlon": -58.9928092,
+    "maxlat": -29.0340923,
+    "maxlon": -58.9276918
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Ifrán",
+    "postal_code": "W3453XAF",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10371413,
+  "bounds": {
+    "minlat": -29.0238746,
+    "minlon": -58.8111303,
+    "maxlat": -28.9246645,
+    "maxlon": -58.7090456
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Costa Batel",
+    "postal_code": "W3445XAE",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10371855,
+  "bounds": {
+    "minlat": -29.1122223,
+    "minlon": -58.8590741,
+    "maxlat": -28.9807146,
+    "maxlon": -58.7677277
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Puente Batel",
+    "postal_code": "W3445XAJ",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10376281,
+  "bounds": {
+    "minlat": -29.1486352,
+    "minlon": -58.8072770,
+    "maxlat": -28.9523825,
+    "maxlon": -58.6003393
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Cerrito",
+    "postal_code": "W3445XBN",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10535227,
+  "bounds": {
+    "minlat": -28.9891431,
+    "minlon": -58.9251055,
+    "maxlat": -28.9500821,
+    "maxlon": -58.8787018
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Palermo",
+    "postal_code": "3445",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10535252,
+  "bounds": {
+    "minlat": -29.0166674,
+    "minlon": -58.9421077,
+    "maxlat": -28.9841695,
+    "maxlon": -58.8753953
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Laguna Sirena",
+    "postal_code": "W3445XAI",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10556998,
+  "bounds": {
+    "minlat": -29.0175805,
+    "minlon": -58.8989747,
+    "maxlat": -28.9553689,
+    "maxlon": -58.8089453
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Cafarreño",
+    "postal_code": "W3445XAZ",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10558303,
+  "bounds": {
+    "minlat": -29.0375824,
+    "minlon": -58.9844674,
+    "maxlat": -28.9778942,
+    "maxlon": -58.9410528
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Crucesitas",
+    "postal_code": "W3445XAO",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10567040,
+  "bounds": {
+    "minlat": -29.0924798,
+    "minlon": -58.9415174,
+    "maxlat": -29.0441524,
+    "maxlon": -58.8512458
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "El Chaquito",
+    "postal_code": "3445",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12589650,
+  "bounds": {
+    "minlat": -29.0390841,
+    "minlon": -58.9280237,
+    "maxlat": -29.0265892,
+    "maxlon": -58.9154542
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B2",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12589651,
+  "bounds": {
+    "minlat": -29.0364329,
+    "minlon": -58.9173261,
+    "maxlat": -29.0282268,
+    "maxlon": -58.9031330
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B1",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12589653,
+  "bounds": {
+    "minlat": -29.0282429,
+    "minlon": -58.9273387,
+    "maxlat": -29.0176938,
+    "maxlon": -58.9137800
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B4",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12589903,
+  "bounds": {
+    "minlat": -29.0303181,
+    "minlon": -58.9154542,
+    "maxlat": -29.0195413,
+    "maxlon": -58.9011274
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B3",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12589904,
+  "bounds": {
+    "minlat": -29.0195413,
+    "minlon": -58.9267342,
+    "maxlat": -29.0047986,
+    "maxlon": -58.9120745
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B6",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12601134,
+  "bounds": {
+    "minlat": -29.0209336,
+    "minlon": -58.9137800,
+    "maxlat": -29.0106195,
+    "maxlon": -58.9005016
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B5",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14150030,
+  "bounds": {
+    "minlat": -28.5762931,
+    "minlon": -58.7084842,
+    "maxlat": -28.5660832,
+    "maxlon": -58.6971216
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Norte",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14150031,
+  "bounds": {
+    "minlat": -28.5780162,
+    "minlon": -58.7123669,
+    "maxlat": -28.5708945,
+    "maxlon": -58.7057452
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Centro",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14150032,
+  "bounds": {
+    "minlat": -28.5805611,
+    "minlon": -58.7166544,
+    "maxlat": -28.5737660,
+    "maxlon": -58.7113790
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Arroyito",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14150033,
+  "bounds": {
+    "minlat": -28.5895260,
+    "minlon": -58.7218704,
+    "maxlat": -28.5769968,
+    "maxlon": -58.7096417
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio San Francisco",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14150093,
+  "bounds": {
+    "minlat": -28.5746253,
+    "minlon": -58.7152934,
+    "maxlat": -28.5653574,
+    "maxlon": -58.7071408
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Libertad",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14150096,
+  "bounds": {
+    "minlat": -28.5806266,
+    "minlon": -58.7219090,
+    "maxlat": -28.5675435,
+    "maxlon": -58.7129594
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Costanera",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14150101,
+  "bounds": {
+    "minlat": -28.5851652,
+    "minlon": -58.7149843,
+    "maxlat": -28.5768282,
+    "maxlon": -58.7019915
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Malvinas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14150102,
+  "bounds": {
+    "minlat": -28.5835991,
+    "minlon": -58.7078325,
+    "maxlat": -28.5720389,
+    "maxlon": -58.6956842
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Urquiza",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

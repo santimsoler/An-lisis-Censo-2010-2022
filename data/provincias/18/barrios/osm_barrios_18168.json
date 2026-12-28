@@ -1,0 +1,4326 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:59:43Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198411116,
+  "lat": -27.8848798,
+  "lon": -55.9205081,
+  "tags": {
+    "alt_name": "Paraje María Sara",
+    "name": "Playadito",
+    "place": "hamlet",
+    "ref": "18084A14",
+    "source": "INDEC. ACA",
+    "source:url": "http://www.bahra.gob.ar/#descargas",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198428930,
+  "lat": -28.2171589,
+  "lon": -56.1161517,
+  "tags": {
+    "alt_name": "Paraje Paso Guenguel",
+    "name": "Desiderio Sosa",
+    "place": "hamlet",
+    "ref": "18168A06",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/dcbd4b03-ce51-412d-a4db-5ab6b9701716;Mapa Educativo (GPS)",
+    "source:url": "http://www.bahra.gob.ar/#descargas",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q55452492"
+  }
+},
+{
+  "type": "node",
+  "id": 198436042,
+  "lat": -28.1039844,
+  "lon": -55.8832043,
+  "tags": {
+    "name": "Villa San Gregorio",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198437232,
+  "lat": -28.7000000,
+  "lon": -56.8166670,
+  "tags": {
+    "name": "Yurucuá",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439488,
+  "lat": -28.6741086,
+  "lon": -56.1750718,
+  "tags": {
+    "name": "Arrocera San Luis",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198442824,
+  "lat": -28.2910061,
+  "lon": -56.1143301,
+  "tags": {
+    "name": "Caza Pava",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198446692,
+  "lat": -28.7096286,
+  "lon": -56.4093285,
+  "tags": {
+    "name": "Cuay Chico",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198446694,
+  "lat": -28.6664509,
+  "lon": -56.2873278,
+  "tags": {
+    "name": "Cuay Grande",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198448505,
+  "lat": -27.9313726,
+  "lon": -55.6472928,
+  "tags": {
+    "name": "Paraje El Paraíso",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198450898,
+  "lat": -28.1016846,
+  "lon": -56.6735698,
+  "tags": {
+    "name": "Galarza",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198459242,
+  "lat": -27.9175240,
+  "lon": -55.6538325,
+  "tags": {
+    "name": "Las Tunas",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 416658070,
+  "lat": -28.7867985,
+  "lon": -55.7682349,
+  "tags": {
+    "name": "Nhu-Porã",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416766285,
+  "lat": -28.4205653,
+  "lon": -55.8529808,
+  "tags": {
+    "name": "Estância Paraíso",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416766286,
+  "lat": -28.4979536,
+  "lon": -55.8588338,
+  "tags": {
+    "is_in": "Brasil, South America",
+    "is_in:country": "Brasil",
+    "is_in:country_code": "BR",
+    "name": "São Mateus",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 416766290,
+  "lat": -28.5660850,
+  "lon": -55.6751600,
+  "tags": {
+    "name": "Estância Santa Vitória",
+    "place": "hamlet",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 2443104603,
+  "lat": -27.8807791,
+  "lon": -55.7865185,
+  "tags": {
+    "name": "Rural Santa Catalina",
+    "place": "neighbourhood",
+    "wikidata": "Q16489537",
+    "wikipedia": "es:Rural"
+  }
+},
+{
+  "type": "node",
+  "id": 2687662868,
+  "lat": -28.1077278,
+  "lon": -56.0543266,
+  "tags": {
+    "FIXME": "mejorar tag place=*",
+    "name": "Establecimiento Las Marías",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 3836565240,
+  "lat": -27.7888954,
+  "lon": -55.8320411,
+  "tags": {
+    "name": "Paraje Centinela",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 3836567971,
+  "lat": -27.8185250,
+  "lon": -55.8211612,
+  "tags": {
+    "name": "Paraje Romero Cué",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 3852725932,
+  "lat": -27.9960275,
+  "lon": -55.7491386,
+  "tags": {
+    "name": "Colonia Apóstoles",
+    "place": "isolated_dwelling",
+    "source": "http://www.dices.net/mapas/argentina/mapa.php?nombre=Colonia-Apostoles&id=25034"
+  }
+},
+{
+  "type": "node",
+  "id": 3868534215,
+  "lat": -27.9961217,
+  "lon": -55.7717738,
+  "tags": {
+    "name": "Paraje La Cachuera",
+    "place": "isolated_dwelling",
+    "source": "IDE Misiones"
+  }
+},
+{
+  "type": "node",
+  "id": 3868534220,
+  "lat": -27.9567376,
+  "lon": -55.6617576,
+  "tags": {
+    "alt_name": "Paraje Tres Lunas",
+    "name": "Paraje Las Tunas",
+    "place": "hamlet",
+    "source": "IDE Misiones"
+  }
+},
+{
+  "type": "node",
+  "id": 4190816829,
+  "lat": -27.9327129,
+  "lon": -55.7593009,
+  "tags": {
+    "name": "Comandante Andresito",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4190816831,
+  "lat": -27.9243601,
+  "lon": -55.7639361,
+  "tags": {
+    "name": "San Martín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4190816832,
+  "lat": -27.9205157,
+  "lon": -55.7652388,
+  "tags": {
+    "name": "San Jorge",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4406361528,
+  "lat": -27.9133924,
+  "lon": -55.7984115,
+  "tags": {
+    "name": "Lomas del Mirador",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4408924855,
+  "lat": -27.9101527,
+  "lon": -55.7548540,
+  "tags": {
+    "name": "Las Ruinas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4408924857,
+  "lat": -27.9158604,
+  "lon": -55.7610554,
+  "tags": {
+    "name": "Chaquito",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4408924858,
+  "lat": -27.9176972,
+  "lon": -55.7479302,
+  "tags": {
+    "name": "Belgrano",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4408924859,
+  "lat": -27.9143701,
+  "lon": -55.7439389,
+  "tags": {
+    "name": "Evita",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4408924860,
+  "lat": -27.9034782,
+  "lon": -55.7460200,
+  "tags": {
+    "name": "Irigoyen",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4408924861,
+  "lat": -27.9004904,
+  "lon": -55.7492530,
+  "tags": {
+    "name": "Santa Bárbara",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4504114993,
+  "lat": -27.8992662,
+  "lon": -55.7432015,
+  "tags": {
+    "name": "20 de Junio",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5049824125,
+  "lat": -27.9191359,
+  "lon": -55.7664728,
+  "tags": {
+    "name": "Juan Pablo II",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5062711868,
+  "lat": -28.5619533,
+  "lon": -56.0469054,
+  "tags": {
+    "name": "San Martín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5279525416,
+  "lat": -28.5497067,
+  "lon": -56.0591768,
+  "tags": {
+    "name": "Estación",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5312993029,
+  "lat": -28.6382197,
+  "lon": -56.0089449,
+  "tags": {
+    "name": "Itachere",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5312993030,
+  "lat": -28.6275079,
+  "lon": -56.0302794,
+  "tags": {
+    "name": "Passo",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5312993031,
+  "lat": -28.6544045,
+  "lon": -56.0196348,
+  "tags": {
+    "name": "Bairro José Pareira Alvarez",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5312993032,
+  "lat": -28.6601185,
+  "lon": -56.0058023,
+  "tags": {
+    "name": "Centro",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5312993033,
+  "lat": -28.6670371,
+  "lon": -56.0120436,
+  "tags": {
+    "name": "Doutor Florêncio Aquino Guimarães",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5312993034,
+  "lat": -28.6684101,
+  "lon": -55.9949805,
+  "tags": {
+    "name": "Bettin",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5312993035,
+  "lat": -28.6709376,
+  "lon": -56.0048875,
+  "tags": {
+    "name": "Paraboi",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5312993036,
+  "lat": -28.6579996,
+  "lon": -56.0149074,
+  "tags": {
+    "name": "Maria do Carmo",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5312993037,
+  "lat": -28.6609817,
+  "lon": -55.9935371,
+  "tags": {
+    "name": "Pirahy",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5312993038,
+  "lat": -28.6492677,
+  "lon": -55.9965609,
+  "tags": {
+    "name": "Tiro",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5566663677,
+  "lat": -27.8817231,
+  "lon": -55.7667056,
+  "tags": {
+    "name": "Jardín Primavera",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5566692878,
+  "lat": -27.8962794,
+  "lon": -55.7636869,
+  "tags": {
+    "name": "8 de Octubre",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5566744298,
+  "lat": -27.9136555,
+  "lon": -55.7737580,
+  "tags": {
+    "name": "Loteo Warenycia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5566826476,
+  "lat": -27.9134931,
+  "lon": -55.7684183,
+  "tags": {
+    "name": "Centenario",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5566828080,
+  "lat": -27.9138434,
+  "lon": -55.7679578,
+  "tags": {
+    "name": "21 de Septiembre",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5573433092,
+  "lat": -27.9111118,
+  "lon": -55.8021359,
+  "tags": {
+    "name": "La Esperanza",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5573446566,
+  "lat": -27.9114575,
+  "lon": -55.8092099,
+  "tags": {
+    "name": "30 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5573514638,
+  "lat": -27.9105581,
+  "lon": -55.8010076,
+  "tags": {
+    "name": "25 de Marzo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5573599862,
+  "lat": -27.9110797,
+  "lon": -55.8104955,
+  "tags": {
+    "name": "Estación Apóstoles",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5575988475,
+  "lat": -27.9212369,
+  "lon": -55.7533871,
+  "tags": {
+    "name": "Fmacheski",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5576037654,
+  "lat": -27.9248115,
+  "lon": -55.7468710,
+  "tags": {
+    "name": "200 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5576056986,
+  "lat": -27.9184234,
+  "lon": -55.7429458,
+  "tags": {
+    "name": "Lote Agrícola 69",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5578285654,
+  "lat": -27.9259847,
+  "lon": -55.7572503,
+  "tags": {
+    "name": "Itatí",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5578311428,
+  "lat": -27.9193900,
+  "lon": -55.7470238,
+  "tags": {
+    "name": "56 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5578329359,
+  "lat": -27.9203143,
+  "lon": -55.7453706,
+  "tags": {
+    "name": "Santa Clara",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5578431831,
+  "lat": -27.9042332,
+  "lon": -55.7351572,
+  "tags": {
+    "name": "8 de Octubre",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5578465118,
+  "lat": -27.9021223,
+  "lon": -55.7591240,
+  "tags": {
+    "name": "110 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5578476478,
+  "lat": -27.9028719,
+  "lon": -55.7583629,
+  "tags": {
+    "name": "Juan Domingo Perón",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5578486085,
+  "lat": -27.9019559,
+  "lon": -55.7546307,
+  "tags": {
+    "name": "Santa Elena",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5754760992,
+  "lat": -28.0797995,
+  "lon": -56.3829517,
+  "tags": {
+    "name": "Espinillo",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5771648006,
+  "lat": -27.8738386,
+  "lon": -55.6224382,
+  "tags": {
+    "name": "Paraje La Capilla",
+    "place": "hamlet",
+    "source": "Diccionario Geográfico Toponímico de Misiones, pág, 414. Autor Prof Miguel Angel Stefañuk"
+  }
+},
+{
+  "type": "node",
+  "id": 5779144876,
+  "lat": -27.9825985,
+  "lon": -55.7502530,
+  "tags": {
+    "name": "Paraje El Paraíso",
+    "place": "hamlet",
+    "source": "Diccionario Toponimico Geográfico de Misiones. Autor Migule Stefañuk. Pág.248"
+  }
+},
+{
+  "type": "node",
+  "id": 5779350906,
+  "lat": -28.1045877,
+  "lon": -55.6738125,
+  "tags": {
+    "name": "Paso Carreta",
+    "place": "locality",
+    "source": "Diccionario Toponimico Geográfico de Misiones. Autor Migule Stefañuk. Pág. 147"
+  }
+},
+{
+  "type": "node",
+  "id": 5779357155,
+  "lat": -27.9744690,
+  "lon": -55.8004567,
+  "tags": {
+    "name": "Paso Mbocayá",
+    "place": "locality",
+    "source": "Diccionario Toponimico Geográfico de Misiones. Autor Migule Stefañuk. Pág. 517"
+  }
+},
+{
+  "type": "node",
+  "id": 6160220638,
+  "lat": -28.5088910,
+  "lon": -56.0615600,
+  "tags": {
+    "alt_name": "Atalaya",
+    "name": "Paraje Atalaya",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 6191369111,
+  "lat": -28.5288846,
+  "lon": -55.9674455,
+  "tags": {
+    "name": "Rincão de São Marcos",
+    "place": "locality",
+    "source": "IBGE"
+  }
+},
+{
+  "type": "node",
+  "id": 6471203169,
+  "lat": -28.0527966,
+  "lon": -56.0192420,
+  "tags": {
+    "name": "Barrio Centro",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7011021089,
+  "lat": -28.0343026,
+  "lon": -55.6453246,
+  "tags": {
+    "name": "Monte Hermoso II",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7078791287,
+  "lat": -27.8397656,
+  "lon": -56.1996978,
+  "tags": {
+    "alt_name": "Caabí Poí",
+    "fixme": "Revisar si el hamlet tiene el mismo nombre que tenía anteriormente el locality",
+    "name": "Paraje Caabí Poí",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7093956120,
+  "lat": -28.5436918,
+  "lon": -56.0952129,
+  "tags": {
+    "name": "Altos aires Barrio Privado",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7152665310,
+  "lat": -27.8132101,
+  "lon": -55.9615521,
+  "tags": {
+    "alt_name": "Las Lomas",
+    "name": "Paraje Las Lomas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7152665456,
+  "lat": -27.8462624,
+  "lon": -55.9048399,
+  "tags": {
+    "name": "Santos Lugares",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7159366523,
+  "lat": -27.9731924,
+  "lon": -56.3760692,
+  "tags": {
+    "name": "Concepción",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7159366530,
+  "lat": -28.0572821,
+  "lon": -55.8330472,
+  "tags": {
+    "alt_name": "Paraje Unión",
+    "name": "Colonia Unión",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7159366535,
+  "lat": -28.1782329,
+  "lon": -56.4403573,
+  "tags": {
+    "alt_name": "Paraje Cailar Cue",
+    "local_name": "Caillar Cué",
+    "name": "Cailar Cué",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7159366537,
+  "lat": -28.3157412,
+  "lon": -56.5301994,
+  "tags": {
+    "name": "Gomez Cué",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7159481502,
+  "lat": -28.7191632,
+  "lon": -56.8380318,
+  "tags": {
+    "alt_name": "Paraje Yuru Cuá",
+    "name": "Yuru Cuá",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7333613519,
+  "lat": -28.0495588,
+  "lon": -56.0352398,
+  "tags": {
+    "name": "Barrio 400 viv. InViCo Pte. Alfonsín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7333613520,
+  "lat": -28.0533149,
+  "lon": -56.0356967,
+  "tags": {
+    "name": "Barrio Cesáreo Navajas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7711727975,
+  "lat": -27.7700269,
+  "lon": -55.7901936,
+  "tags": {
+    "name": "Belgrano",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8318423514,
+  "lat": -27.9124575,
+  "lon": -55.6715783,
+  "tags": {
+    "name": "Paraje La Morocha",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8974796659,
+  "lat": -27.7913501,
+  "lon": -55.7154629,
+  "tags": {
+    "name": "Paraje Campo Gentilini",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8975296548,
+  "lat": -27.8748883,
+  "lon": -55.6958540,
+  "tags": {
+    "name": "Parece El Cruce",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9531153601,
+  "lat": -27.9438377,
+  "lon": -55.9869805,
+  "tags": {
+    "alt_name": "San Alonso",
+    "name": "Paraje La Helvética",
+    "place": "hamlet",
+    "ref": "18168A18",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/acd7b733-b8ce-40dc-9088-5535f9686f6c;Mapa Educativo (GPS)",
+    "source:url": "http://www.bahra.gob.ar/#descargas"
+  }
+},
+{
+  "type": "node",
+  "id": 9531153602,
+  "lat": -28.5911216,
+  "lon": -56.0314719,
+  "tags": {
+    "name": "Paraje La Esperanza",
+    "place": "locality",
+    "ref": "18168A17",
+    "source": "Mapa Educativo (GPS)",
+    "source:url": "http://www.bahra.gob.ar/#descargas"
+  }
+},
+{
+  "type": "node",
+  "id": 9631513668,
+  "lat": -28.5948133,
+  "lon": -56.0347894,
+  "tags": {
+    "name": "Hormiguero",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/fced6018-8292-45a6-bbbe-45537c05ede7"
+  }
+},
+{
+  "type": "node",
+  "id": 9710339206,
+  "lat": -28.0433052,
+  "lon": -56.0263793,
+  "tags": {
+    "name": "Barrio Esperanza",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710339207,
+  "lat": -28.0464326,
+  "lon": -56.0268881,
+  "tags": {
+    "name": "Barrio Narciso Vega",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710339208,
+  "lat": -28.0521727,
+  "lon": -56.0430080,
+  "tags": {
+    "name": "Barrio 36 viviendas InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710350532,
+  "lat": -28.0458697,
+  "lon": -56.0096733,
+  "tags": {
+    "name": "Barrio Vuelta Ombú",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710353117,
+  "lat": -28.0564267,
+  "lon": -56.0334063,
+  "tags": {
+    "name": "Barrio Santa Rita",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710353118,
+  "lat": -28.0605099,
+  "lon": -56.0262738,
+  "tags": {
+    "name": "Barrio 70 viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710353119,
+  "lat": -28.0616486,
+  "lon": -56.0286203,
+  "tags": {
+    "name": "Barrio Circunvalación Sur",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710353120,
+  "lat": -28.0587863,
+  "lon": -56.0250480,
+  "tags": {
+    "name": "Barrio 325 viviendas InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710353122,
+  "lat": -28.0606007,
+  "lon": -56.0168650,
+  "tags": {
+    "name": "Barrio 23 de septiembre",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710353123,
+  "lat": -28.0568620,
+  "lon": -56.0225643,
+  "tags": {
+    "name": "Barrio Victoria",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710353124,
+  "lat": -28.0570785,
+  "lon": -56.0190844,
+  "tags": {
+    "name": "Barrio 40 viviendas InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710353126,
+  "lat": -28.0524121,
+  "lon": -56.0121136,
+  "tags": {
+    "name": "Barrio Barbacua",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710353127,
+  "lat": -28.0456640,
+  "lon": -56.0190557,
+  "tags": {
+    "name": "Barrio 202",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710353128,
+  "lat": -28.0473340,
+  "lon": -56.0168637,
+  "tags": {
+    "name": "Barrio 81 viviendas InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9710353129,
+  "lat": -28.0411694,
+  "lon": -56.0154103,
+  "tags": {
+    "name": "Barrio Belgrano",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9743502402,
+  "lat": -28.0375943,
+  "lon": -56.0144689,
+  "tags": {
+    "name": "Barrio Circunvalación Norte",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9743626892,
+  "lat": -28.0599927,
+  "lon": -56.0202840,
+  "tags": {
+    "name": "Barrio 200 viviendas InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9743678659,
+  "lat": -28.0618305,
+  "lon": -56.0265010,
+  "tags": {
+    "name": "Barrio 28 EPAM InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754394421,
+  "lat": -28.5430456,
+  "lon": -56.0369170,
+  "tags": {
+    "name": "Barrio Cerro",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754446672,
+  "lat": -28.5395875,
+  "lon": -56.0431481,
+  "tags": {
+    "name": "Barrio Itacua",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754472633,
+  "lat": -28.5489391,
+  "lon": -56.0294090,
+  "tags": {
+    "name": "Barrio Puerto",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754475887,
+  "lat": -28.5612330,
+  "lon": -56.0487161,
+  "tags": {
+    "name": "Barrio 200 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754475888,
+  "lat": -28.5627789,
+  "lon": -56.0420672,
+  "tags": {
+    "name": "Barrio 26 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754475889,
+  "lat": -28.5640187,
+  "lon": -56.0405244,
+  "tags": {
+    "name": "Barrio 74 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754475890,
+  "lat": -28.5640687,
+  "lon": -56.0421506,
+  "tags": {
+    "name": "Barrio 100 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754475891,
+  "lat": -28.5637188,
+  "lon": -56.0433458,
+  "tags": {
+    "name": "Barrio 70 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754475892,
+  "lat": -28.5647043,
+  "lon": -56.0440288,
+  "tags": {
+    "name": "Barrio 100 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754475893,
+  "lat": -28.5661830,
+  "lon": -56.0430763,
+  "tags": {
+    "name": "Barrio 40 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754475894,
+  "lat": -28.5657350,
+  "lon": -56.0414185,
+  "tags": {
+    "name": "Barrio 30 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754475895,
+  "lat": -28.5671649,
+  "lon": -56.0420555,
+  "tags": {
+    "name": "Barrio 150 Viviendas Machado",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754475896,
+  "lat": -28.5686958,
+  "lon": -56.0428354,
+  "tags": {
+    "name": "Barrio 150 Viviendas Teresa de Calcuta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754475901,
+  "lat": -28.5693099,
+  "lon": -56.0414743,
+  "tags": {
+    "name": "Barrio 100 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754503064,
+  "lat": -28.5483706,
+  "lon": -56.0387965,
+  "tags": {
+    "name": "Barrio Centro",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754503065,
+  "lat": -28.5454328,
+  "lon": -56.0460052,
+  "tags": {
+    "name": "Barrio Sarmiento",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754520154,
+  "lat": -28.5501849,
+  "lon": -56.0484245,
+  "tags": {
+    "name": "Barrio Colón",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754526169,
+  "lat": -28.5558188,
+  "lon": -56.0492921,
+  "tags": {
+    "name": "Barrio Centenario",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754538668,
+  "lat": -28.5657195,
+  "lon": -56.0445262,
+  "tags": {
+    "name": "Barrio 100 Viviendas G2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754538669,
+  "lat": -28.5667264,
+  "lon": -56.0449327,
+  "tags": {
+    "name": "Barrio 20 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754538670,
+  "lat": -28.5672477,
+  "lon": -56.0451767,
+  "tags": {
+    "name": "Barrio 30 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754538671,
+  "lat": -28.5681903,
+  "lon": -56.0455507,
+  "tags": {
+    "name": "Barrio 100 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754538672,
+  "lat": -28.5660908,
+  "lon": -56.0462093,
+  "tags": {
+    "name": "Barrio 40 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754538674,
+  "lat": -28.5671048,
+  "lon": -56.0468272,
+  "tags": {
+    "name": "Barrio 26 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754553375,
+  "lat": -28.5648411,
+  "lon": -56.0472338,
+  "tags": {
+    "name": "Barrio 20 Viviendas Solidario",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754553376,
+  "lat": -28.5659765,
+  "lon": -56.0477867,
+  "tags": {
+    "name": "Barrio 90 Viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754553377,
+  "lat": -28.5653910,
+  "lon": -56.0491120,
+  "tags": {
+    "name": "Barrio 100 Viviendas Federal",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754554510,
+  "lat": -28.5541014,
+  "lon": -56.0418985,
+  "tags": {
+    "name": "Barrio 27 de agosto",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754580626,
+  "lat": -28.5585248,
+  "lon": -56.0427451,
+  "tags": {
+    "name": "Barrio Tiro Federal",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754580629,
+  "lat": -28.5607407,
+  "lon": -56.0314427,
+  "tags": {
+    "name": "Barrio Tablada",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9754596970,
+  "lat": -28.5714097,
+  "lon": -56.0414167,
+  "tags": {
+    "name": "Barrio Alfonsín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9939323124,
+  "lat": -28.0522174,
+  "lon": -56.0383241,
+  "tags": {
+    "name": "Barrio CO.VI.VIR.",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9939466839,
+  "lat": -28.0423106,
+  "lon": -56.0269729,
+  "tags": {
+    "name": "Barrio Malvinas Argentinas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9939497010,
+  "lat": -28.0428280,
+  "lon": -56.0223286,
+  "tags": {
+    "name": "Barrio Iberá",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9939497012,
+  "lat": -28.0434057,
+  "lon": -56.0236620,
+  "tags": {
+    "name": "Barrio 50 viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9939539367,
+  "lat": -28.0609869,
+  "lon": -56.0242013,
+  "tags": {
+    "name": "Barrio Los Álamos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9939539368,
+  "lat": -28.0623633,
+  "lon": -56.0246870,
+  "tags": {
+    "name": "Barrio Parque",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9939539369,
+  "lat": -28.0629454,
+  "lon": -56.0170563,
+  "tags": {
+    "name": "Barrio Libertador",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9942390614,
+  "lat": -28.0603019,
+  "lon": -56.0186348,
+  "tags": {
+    "name": "Barrio 128 viviendas InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9942472575,
+  "lat": -28.0573622,
+  "lon": -56.0176348,
+  "tags": {
+    "name": "Barrio 44 viviendas InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9942472578,
+  "lat": -28.0470763,
+  "lon": -56.0218933,
+  "tags": {
+    "name": "Barrio 10 EPAM InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9942472582,
+  "lat": -28.0496764,
+  "lon": -56.0085279,
+  "tags": {
+    "name": "Barrio 115-32-23-10 viviendas InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9942472589,
+  "lat": -28.0515470,
+  "lon": -56.0076019,
+  "tags": {
+    "name": "Barrio 40 viviendas InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9945001656,
+  "lat": -28.0528055,
+  "lon": -56.0082347,
+  "tags": {
+    "name": "Barrio 34 viviendas InViCo",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9945001657,
+  "lat": -28.0535551,
+  "lon": -56.0076401,
+  "tags": {
+    "name": "Barrio 100 viviendas InViCo Pte. Juan D. Perón",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9945001658,
+  "lat": -28.0512531,
+  "lon": -56.0060864,
+  "tags": {
+    "name": "Barrio Tapebicua",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9945001659,
+  "lat": -28.0484201,
+  "lon": -56.0037824,
+  "tags": {
+    "name": "Barrio 90 viviendas InViCo Don Raúl C. Vega",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9945001660,
+  "lat": -28.0480422,
+  "lon": -56.0047911,
+  "tags": {
+    "name": "Barrio 20 viviendas InViCo Don Raúl C. Vega",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9945001661,
+  "lat": -28.0452730,
+  "lon": -56.0050461,
+  "tags": {
+    "name": "Barrio Los Ceibos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10101025438,
+  "lat": -28.0633899,
+  "lon": -56.0212980,
+  "tags": {
+    "name": "Barrio 300 Viv. Invico",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10101046334,
+  "lat": -28.0625480,
+  "lon": -56.0193834,
+  "tags": {
+    "name": "Barrio San Martin Invico",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11366350177,
+  "lat": -28.5265669,
+  "lon": -56.1039677,
+  "tags": {
+    "name": "Paraje Naranjito",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11748099515,
+  "lat": -28.5417890,
+  "lon": -56.0440436,
+  "tags": {
+    "name": "Barrio Sarmiento",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11748099516,
+  "lat": -28.5424087,
+  "lon": -56.0463657,
+  "tags": {
+    "name": "Barrio Epam",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12621445153,
+  "lat": -27.7712208,
+  "lon": -55.7487679,
+  "tags": {
+    "name": "Los Arándanos",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12621451197,
+  "lat": -27.7725760,
+  "lon": -55.7784457,
+  "tags": {
+    "name": "San Martín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12621468488,
+  "lat": -27.7724370,
+  "lon": -55.7675912,
+  "tags": {
+    "name": "Divino Niño",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12621468493,
+  "lat": -27.7709067,
+  "lon": -55.7713972,
+  "tags": {
+    "name": "Jardín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12804181216,
+  "lat": -27.9238786,
+  "lon": -55.7702379,
+  "tags": {
+    "name": "Szczesny",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14227439330,
+  "lat": -28.0819075,
+  "lon": -55.9901797,
+  "tags": {
+    "alt_name": "San Justo",
+    "name": "Colonia San Justo",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/localities/details/ec7020fb-34ac-4742-8802-18a23c45ec4e"
+  }
+},
+{
+  "type": "node",
+  "id": 14320739956,
+  "lat": -27.8983935,
+  "lon": -55.7417517,
+  "tags": {
+    "alt_name": "Barrio La Cantera",
+    "name": "La Cantera",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 131856012,
+  "bounds": {
+    "minlat": -27.9135282,
+    "minlon": -55.7585319,
+    "maxlat": -27.9043691,
+    "maxlon": -55.7476157
+  },
+  "geometry": [
+    { "lat": -27.9108831, "lon": -55.7585319 },
+    { "lat": -27.9053538, "lon": -55.7523059 },
+    { "lat": -27.9044785, "lon": -55.7513203 },
+    { "lat": -27.9043691, "lon": -55.7511972 },
+    { "lat": -27.9075841, "lon": -55.7476157 },
+    { "lat": -27.9135282, "lon": -55.7542791 },
+    { "lat": -27.9135252, "lon": -55.7544955 },
+    { "lat": -27.9135107, "lon": -55.7555536 },
+    { "lat": -27.9108831, "lon": -55.7585319 }
+  ],
+  "tags": {
+    "name": "Las Ruinas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 131856976,
+  "bounds": {
+    "minlat": -27.9238295,
+    "minlon": -55.7622714,
+    "maxlat": -27.9075841,
+    "maxlon": -55.7439785
+  },
+  "geometry": [
+    { "lat": -27.9135282, "lon": -55.7542791 },
+    { "lat": -27.9145951, "lon": -55.7543003 },
+    { "lat": -27.9145860, "lon": -55.7554853 },
+    { "lat": -27.9206526, "lon": -55.7622714 },
+    { "lat": -27.9238295, "lon": -55.7586618 },
+    { "lat": -27.9107895, "lon": -55.7439785 },
+    { "lat": -27.9075841, "lon": -55.7476157 },
+    { "lat": -27.9135282, "lon": -55.7542791 }
+  ],
+  "tags": {
+    "name": "Centro",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 131856977,
+  "bounds": {
+    "minlat": -27.9206526,
+    "minlon": -55.7659503,
+    "maxlat": -27.9108831,
+    "maxlon": -55.7554853
+  },
+  "geometry": [
+    { "lat": -27.9145860, "lon": -55.7554853 },
+    { "lat": -27.9135107, "lon": -55.7555536 },
+    { "lat": -27.9108831, "lon": -55.7585319 },
+    { "lat": -27.9173980, "lon": -55.7659503 },
+    { "lat": -27.9206526, "lon": -55.7622714 },
+    { "lat": -27.9145860, "lon": -55.7554853 }
+  ],
+  "tags": {
+    "name": "Chaquito",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 131869767,
+  "bounds": {
+    "minlat": -27.9304257,
+    "minlon": -55.7695638,
+    "maxlat": -27.9206526,
+    "maxlon": -55.7586509
+  },
+  "geometry": [
+    { "lat": -27.9238295, "lon": -55.7586618 },
+    { "lat": -27.9240864, "lon": -55.7586509 },
+    { "lat": -27.9248372, "lon": -55.7595503 },
+    { "lat": -27.9291463, "lon": -55.7645089 },
+    { "lat": -27.9296951, "lon": -55.7651404 },
+    { "lat": -27.9304257, "lon": -55.7659811 },
+    { "lat": -27.9272864, "lon": -55.7695638 },
+    { "lat": -27.9240677, "lon": -55.7660601 },
+    { "lat": -27.9206526, "lon": -55.7622714 },
+    { "lat": -27.9238295, "lon": -55.7586618 }
+  ],
+  "tags": {
+    "name": "Barrio San Martín",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 460828505,
+  "bounds": {
+    "minlat": -27.9056047,
+    "minlon": -55.7425646,
+    "maxlat": -27.9018267,
+    "maxlon": -55.7385992
+  },
+  "geometry": [
+    { "lat": -27.9033130, "lon": -55.7425646 },
+    { "lat": -27.9056047, "lon": -55.7399842 },
+    { "lat": -27.9048566, "lon": -55.7391188 },
+    { "lat": -27.9039812, "lon": -55.7385992 },
+    { "lat": -27.9018267, "lon": -55.7408491 },
+    { "lat": -27.9033130, "lon": -55.7425646 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "9 de Noviembre"
+  }
+},
+{
+  "type": "way",
+  "id": 705187998,
+  "bounds": {
+    "minlat": -28.0502763,
+    "minlon": -56.0377542,
+    "maxlat": -28.0477734,
+    "maxlon": -56.0351087
+  },
+  "geometry": [
+    { "lat": -28.0481813, "lon": -56.0351087 },
+    { "lat": -28.0477734, "lon": -56.0372515 },
+    { "lat": -28.0498477, "lon": -56.0377542 },
+    { "lat": -28.0499533, "lon": -56.0372383 },
+    { "lat": -28.0500582, "lon": -56.0367254 },
+    { "lat": -28.0501639, "lon": -56.0362092 },
+    { "lat": -28.0502763, "lon": -56.0356599 },
+    { "lat": -28.0481813, "lon": -56.0351087 }
+  ],
+  "tags": {
+    "name": "Dr. Raúl R. Alfonsín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 743103798,
+  "bounds": {
+    "minlat": -28.6573913,
+    "minlon": -56.0229410,
+    "maxlat": -28.6543584,
+    "maxlon": -56.0194068
+  },
+  "geometry": [
+    { "lat": -28.6573913, "lon": -56.0217510 },
+    { "lat": -28.6560117, "lon": -56.0194068 },
+    { "lat": -28.6543584, "lon": -56.0209981 },
+    { "lat": -28.6551251, "lon": -56.0229410 },
+    { "lat": -28.6573913, "lon": -56.0217510 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Loteamento Altos da Boa Vista",
+    "residential": "single_family"
+  }
+},
+{
+  "type": "way",
+  "id": 776370890,
+  "bounds": {
+    "minlat": -28.0467710,
+    "minlon": -56.0170433,
+    "maxlat": -28.0464301,
+    "maxlon": -56.0167402
+  },
+  "geometry": [
+    { "lat": -28.0467615, "lon": -56.0170433 },
+    { "lat": -28.0465508, "lon": -56.0170326 },
+    { "lat": -28.0464301, "lon": -56.0170433 },
+    { "lat": -28.0464395, "lon": -56.0167483 },
+    { "lat": -28.0465437, "lon": -56.0167402 },
+    { "lat": -28.0465508, "lon": -56.0169173 },
+    { "lat": -28.0467710, "lon": -56.0169253 },
+    { "lat": -28.0467615, "lon": -56.0170433 }
+  ],
+  "tags": {
+    "addr:city": "Gobernador Ingeniero Valentín Virasoro",
+    "addr:postcode": "3342",
+    "addr:street": "25 de Mayo",
+    "landuse": "residential",
+    "name": "Fatima Apartamentos Amoblados",
+    "operator": "Fatima",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1051694387,
+  "bounds": {
+    "minlat": -28.6475791,
+    "minlon": -55.9893561,
+    "maxlat": -28.6435623,
+    "maxlon": -55.9827625
+  },
+  "geometry": [
+    { "lat": -28.6436596, "lon": -55.9883339 },
+    { "lat": -28.6462321, "lon": -55.9891828 },
+    { "lat": -28.6466760, "lon": -55.9893145 },
+    { "lat": -28.6469588, "lon": -55.9893561 },
+    { "lat": -28.6467399, "lon": -55.9873395 },
+    { "lat": -28.6475791, "lon": -55.9873811 },
+    { "lat": -28.6473450, "lon": -55.9827625 },
+    { "lat": -28.6454841, "lon": -55.9839093 },
+    { "lat": -28.6447482, "lon": -55.9843944 },
+    { "lat": -28.6438876, "lon": -55.9851186 },
+    { "lat": -28.6436778, "lon": -55.9853368 },
+    { "lat": -28.6435623, "lon": -55.9882889 },
+    { "lat": -28.6436596, "lon": -55.9883339 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Parque Lorena",
+    "residential": "urban"
+  }
+},
+{
+  "type": "relation",
+  "id": 242294,
+  "bounds": {
+    "minlat": -29.0824990,
+    "minlon": -56.3249856,
+    "maxlat": -28.3384988,
+    "maxlon": -55.2909708
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002",
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "São Borja",
+    "place": "municipality",
+    "population": "59676",
+    "population:date": "2023-08-31",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "type": "boundary",
+    "wikidata": "Q385327",
+    "wikipedia": "pt:São Borja"
+  }
+},
+{
+  "type": "relation",
+  "id": 242512,
+  "bounds": {
+    "minlat": -28.7075525,
+    "minlon": -55.7730823,
+    "maxlat": -28.2075952,
+    "maxlon": -55.1555944
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4317707",
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Santo Antônio das Missões",
+    "place": "municipality",
+    "population": "10300",
+    "population:date": "2023-08-31",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "type": "boundary",
+    "wikidata": "Q1784305",
+    "wikipedia": "pt:Santo Antônio das Missões"
+  }
+},
+{
+  "type": "relation",
+  "id": 242720,
+  "bounds": {
+    "minlat": -28.4163964,
+    "minlon": -55.7827663,
+    "maxlat": -28.0770169,
+    "maxlon": -55.2991525
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4308656",
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Garruchos",
+    "place": "municipality",
+    "population": "2688",
+    "population:date": "2023-08-31",
+    "postal_code": "97690-000",
+    "source": "IBGE",
+    "source:population": "IBGE, DOU de 31/08/2023",
+    "source:postal_code": "Correios",
+    "type": "boundary",
+    "wikidata": "Q1754446",
+    "wikipedia": "pt:Garruchos"
+  }
+},
+{
+  "type": "relation",
+  "id": 2294420,
+  "bounds": {
+    "minlat": -28.5794969,
+    "minlon": -56.0874398,
+    "maxlat": -28.5343330,
+    "maxlon": -56.0172271
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:country": "Argentina",
+    "is_in:state": "Corrientes",
+    "name": "Santo Tomé",
+    "type": "boundary",
+    "wikidata": "Q2031463",
+    "wikipedia": "es:Santo Tomé (Corrientes)"
+  }
+},
+{
+  "type": "relation",
+  "id": 2294445,
+  "bounds": {
+    "minlat": -28.0682514,
+    "minlon": -56.0467353,
+    "maxlat": -28.0251680,
+    "maxlon": -55.9975114
+  },
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "Gobernador Virasoro",
+    "boundary": "administrative",
+    "is_in:state": "Corrientes",
+    "name": "Gobernador Agrónomo Valentín Virasoro",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 3966895,
+  "bounds": {
+    "minlat": -27.9374692,
+    "minlon": -55.7781915,
+    "maxlat": -27.8944979,
+    "maxlon": -55.7290849
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Apóstoles",
+    "type": "boundary",
+    "wikidata": "Q2859097",
+    "wikipedia": "es:Apóstoles (Misiones)"
+  }
+},
+{
+  "type": "relation",
+  "id": 3986751,
+  "bounds": {
+    "minlat": -28.0745083,
+    "minlon": -55.6912518,
+    "maxlat": -28.0501815,
+    "maxlon": -55.6615125
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Azara",
+    "type": "boundary",
+    "wikidata": "Q5243541",
+    "wikipedia": "es:Azara (Misiones)"
+  }
+},
+{
+  "type": "relation",
+  "id": 6995517,
+  "bounds": {
+    "minlat": -28.4163964,
+    "minlon": -55.7827663,
+    "maxlat": -28.0770169,
+    "maxlon": -55.2991525
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "430865605",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "description": "Distrito-sede",
+    "district:type": "municipal_seat",
+    "name": "Garruchos",
+    "place": "district",
+    "population": "2688",
+    "population:date": "2022",
+    "source:description": "IBGE",
+    "source:name": "IBGE",
+    "source:population": "IBGE 2025-04-17",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7390963,
+  "bounds": {
+    "minlat": -29.0824990,
+    "minlon": -56.3249856,
+    "maxlat": -28.5336208,
+    "maxlon": -55.2909708
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431800225",
+    "admin_level": "9",
+    "alt_name": "Nhu-Porã",
+    "boundary": "administrative",
+    "name": "Nhu-Porã",
+    "place": "district",
+    "population": "4869",
+    "population:date": "2022",
+    "postal_code": "97682-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7390964,
+  "bounds": {
+    "minlat": -28.5834854,
+    "minlon": -56.0256557,
+    "maxlat": -28.3548823,
+    "maxlon": -55.6640124
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431800240",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Sarandi",
+    "place": "district",
+    "population": "903",
+    "population:date": "2022",
+    "source:population": "IBGE 2025-04-17",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7390965,
+  "bounds": {
+    "minlat": -28.4986302,
+    "minlon": -55.7041132,
+    "maxlat": -28.3384988,
+    "maxlon": -55.5071101
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431800235",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Samburá",
+    "place": "district",
+    "population": "675",
+    "population:date": "2022",
+    "source:population": "IBGE 2025-04-17",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7390966,
+  "bounds": {
+    "minlat": -28.7115922,
+    "minlon": -56.0503703,
+    "maxlat": -28.5937932,
+    "maxlon": -55.9504423
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431800205",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "description": "Distrito-sede",
+    "district:type": "municipal_seat",
+    "name": "São Borja",
+    "place": "district",
+    "population": "53229",
+    "population:date": "2022",
+    "postal_code": "97670-000",
+    "source:description": "IBGE",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7391214,
+  "bounds": {
+    "minlat": -28.7075525,
+    "minlon": -55.7730823,
+    "maxlat": -28.4023129,
+    "maxlon": -55.2467829
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "431770710",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "São José",
+    "place": "district",
+    "population": "1506",
+    "population:date": "2022",
+    "postal_code": "97875-000",
+    "source:population": "IBGE 2025-04-17",
+    "source:postal_code": "Correios",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7565186,
+  "bounds": {
+    "minlat": -27.9186730,
+    "minlon": -55.7408940,
+    "maxlat": -27.9178910,
+    "maxlon": -55.7394110
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Descamisados",
+    "residential": "irregular_settlement",
+    "source": "Barrios Populares de Argentina. Jefatura de Gabinete de Ministros. URL:http://datos.gob.ar/dataset/barrios-populares-argentina. Licencia: ODbL",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 7565220,
+  "bounds": {
+    "minlat": -27.9204820,
+    "minlon": -55.7427164,
+    "maxlat": -27.9160097,
+    "maxlon": -55.7375100
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Timbó",
+    "residential": "irregular_settlement",
+    "source": "Barrios Populares de Argentina. Jefatura de Gabinete de Ministros. URL:http://datos.gob.ar/dataset/barrios-populares-argentina. Licencia: ODbL",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 7565257,
+  "bounds": {
+    "minlat": -27.9271410,
+    "minlon": -55.7736617,
+    "maxlat": -27.9203307,
+    "maxlon": -55.7659404
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Szczesny",
+    "residential": "irregular_settlement",
+    "source": "Barrios Populares de Argentina. Jefatura de Gabinete de Ministros. URL:http://datos.gob.ar/dataset/barrios-populares-argentina. Licencia: ODbL",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8227248,
+  "bounds": {
+    "minlat": -27.8845585,
+    "minlon": -55.7906813,
+    "maxlat": -27.8788241,
+    "maxlon": -55.7842323
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Rural",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8227332,
+  "bounds": {
+    "minlat": -27.8859658,
+    "minlon": -55.7708477,
+    "maxlat": -27.8771957,
+    "maxlon": -55.7632150
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Jardín Primavera",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8227374,
+  "bounds": {
+    "minlat": -27.8982178,
+    "minlon": -55.7658175,
+    "maxlat": -27.8944504,
+    "maxlon": -55.7615879
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 8 de Octubre",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8227416,
+  "bounds": {
+    "minlat": -27.9165277,
+    "minlon": -55.7770834,
+    "maxlat": -27.9108720,
+    "maxlon": -55.7707583
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Loteo Warenycia",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8227501,
+  "bounds": {
+    "minlat": -27.9152164,
+    "minlon": -55.7690988,
+    "maxlat": -27.9130243,
+    "maxlon": -55.7666636
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 21 de Septiembre",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8227531,
+  "bounds": {
+    "minlat": -27.9147012,
+    "minlon": -55.7696973,
+    "maxlat": -27.9125556,
+    "maxlon": -55.7672722
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Centenario",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8238759,
+  "bounds": {
+    "minlat": -27.9120612,
+    "minlon": -55.8098190,
+    "maxlat": -27.9107355,
+    "maxlon": -55.8085758
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 30 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8238769,
+  "bounds": {
+    "minlat": -27.9117207,
+    "minlon": -55.8029231,
+    "maxlat": -27.9103918,
+    "maxlon": -55.8010916
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio La Esperanza",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8238775,
+  "bounds": {
+    "minlat": -27.9117201,
+    "minlon": -55.8023376,
+    "maxlat": -27.9093802,
+    "maxlon": -55.8000021
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 25 de Marzo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8238815,
+  "bounds": {
+    "minlat": -27.9157642,
+    "minlon": -55.8018961,
+    "maxlat": -27.9110868,
+    "maxlon": -55.7951209
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Lomas del Mirador",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8238863,
+  "bounds": {
+    "minlat": -27.9170845,
+    "minlon": -55.8175917,
+    "maxlat": -27.9041758,
+    "maxlon": -55.8029231
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Estación Apóstoles",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8238915,
+  "bounds": {
+    "minlat": -27.9370015,
+    "minlon": -55.7633328,
+    "maxlat": -27.9290332,
+    "maxlon": -55.7553248
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Comandante Andresito",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8239025,
+  "bounds": {
+    "minlat": -27.9204608,
+    "minlon": -55.7658016,
+    "maxlat": -27.9110563,
+    "maxlon": -55.7555086
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Chaquito",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8239111,
+  "bounds": {
+    "minlat": -27.9135252,
+    "minlon": -55.7583179,
+    "maxlat": -27.9045101,
+    "maxlon": -55.7477495
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Las Ruinas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8239188,
+  "bounds": {
+    "minlat": -27.9043133,
+    "minlon": -55.7546511,
+    "maxlat": -27.8945771,
+    "maxlon": -55.7437711
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Santa Bárbara",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8242222,
+  "bounds": {
+    "minlat": -27.9253294,
+    "minlon": -55.7584583,
+    "maxlat": -27.9175205,
+    "maxlon": -55.7478473
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Fmacheski",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8242394,
+  "bounds": {
+    "minlat": -27.9282006,
+    "minlon": -55.7595340,
+    "maxlat": -27.9240228,
+    "maxlon": -55.7546589
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Itatí",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8242440,
+  "bounds": {
+    "minlat": -27.9270368,
+    "minlon": -55.7491186,
+    "maxlat": -27.9232204,
+    "maxlon": -55.7448321
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "200 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8246032,
+  "bounds": {
+    "minlat": -27.9172519,
+    "minlon": -55.7474914,
+    "maxlat": -27.9109298,
+    "maxlon": -55.7402117
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Evita",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8246051,
+  "bounds": {
+    "minlat": -27.9204575,
+    "minlon": -55.7482104,
+    "maxlat": -27.9183134,
+    "maxlon": -55.7457680
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 56 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8246086,
+  "bounds": {
+    "minlat": -27.9198288,
+    "minlon": -55.7510625,
+    "maxlat": -27.9141231,
+    "maxlon": -55.7439189
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Belgrano",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8246087,
+  "bounds": {
+    "minlat": -27.9219311,
+    "minlon": -55.7466512,
+    "maxlat": -27.9189410,
+    "maxlon": -55.7440671
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Santa Clara",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8246168,
+  "bounds": {
+    "minlat": -27.9139974,
+    "minlon": -55.7510898,
+    "maxlat": -27.8984184,
+    "maxlon": -55.7392222
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Irigoyen",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8246169,
+  "bounds": {
+    "minlat": -27.9000355,
+    "minlon": -55.7446227,
+    "maxlat": -27.8976726,
+    "maxlon": -55.7419534
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 20 de Junio",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8246270,
+  "bounds": {
+    "minlat": -27.9056357,
+    "minlon": -55.7364055,
+    "maxlat": -27.9030717,
+    "maxlon": -55.7334525
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 8 de Octubre",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8246324,
+  "bounds": {
+    "minlat": -27.9032650,
+    "minlon": -55.7607588,
+    "maxlat": -27.9003443,
+    "maxlon": -55.7574813
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 110 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8246362,
+  "bounds": {
+    "minlat": -27.9040249,
+    "minlon": -55.7595716,
+    "maxlat": -27.9014032,
+    "maxlon": -55.7566273
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Juan Domingo Perón",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8246387,
+  "bounds": {
+    "minlat": -27.9026811,
+    "minlon": -55.7554946,
+    "maxlat": -27.9011646,
+    "maxlon": -55.7537922
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Santa Elena",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300541,
+  "bounds": {
+    "minlat": -28.6690851,
+    "minlon": -56.0109202,
+    "maxlat": -28.6492328,
+    "maxlon": -55.9982462
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002001",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Centro",
+    "population": "8198",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300542,
+  "bounds": {
+    "minlat": -28.6575005,
+    "minlon": -56.0302392,
+    "maxlat": -28.6323748,
+    "maxlon": -56.0033245
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002007",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Várzea",
+    "population": "5904",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300543,
+  "bounds": {
+    "minlat": -28.6640663,
+    "minlon": -56.0217767,
+    "maxlat": -28.6503894,
+    "maxlon": -56.0087613
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002006",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Maria do Carmo",
+    "population": "2824",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300544,
+  "bounds": {
+    "minlat": -28.6763510,
+    "minlon": -56.0189814,
+    "maxlat": -28.6615275,
+    "maxlon": -56.0077992
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002005",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Doutor Florencio Aquino Guimarães",
+    "population": "2391",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300545,
+  "bounds": {
+    "minlat": -28.6751000,
+    "minlon": -56.0093250,
+    "maxlat": -28.6664210,
+    "maxlon": -55.9997097
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002004",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Paraboi",
+    "population": "2765",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300546,
+  "bounds": {
+    "minlat": -28.6735942,
+    "minlon": -56.0026191,
+    "maxlat": -28.6637515,
+    "maxlon": -55.9870094
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002003",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Bettin",
+    "population": "3318",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300547,
+  "bounds": {
+    "minlat": -28.6643885,
+    "minlon": -55.9993094,
+    "maxlat": -28.6571460,
+    "maxlon": -55.9877953
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002002",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Pirahy",
+    "population": "2395",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300548,
+  "bounds": {
+    "minlat": -28.6588015,
+    "minlon": -56.0044076,
+    "maxlat": -28.6361052,
+    "maxlon": -55.9887126
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002010",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Tiro",
+    "population": "6847",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300549,
+  "bounds": {
+    "minlat": -28.6503921,
+    "minlon": -56.0190417,
+    "maxlat": -28.6286933,
+    "maxlon": -56.0009623
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002009",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Itachere",
+    "population": "6088",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9300550,
+  "bounds": {
+    "minlat": -28.6382114,
+    "minlon": -56.0503703,
+    "maxlat": -28.6150017,
+    "maxlon": -56.0088160
+  },
+  "tags": {
+    "IBGE:GEOCODIGO": "4318002008",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Passo",
+    "population": "10733",
+    "source": "IBGE Setores Censitários",
+    "source:population": "IBGE 2010",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10715931,
+  "bounds": {
+    "minlat": -27.7765964,
+    "minlon": -55.7947931,
+    "maxlat": -27.7581489,
+    "maxlon": -55.7657077
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "San José",
+    "type": "boundary",
+    "wikidata": "Q7414513",
+    "wikipedia": "es:San José (Misiones)"
+  }
+},
+{
+  "type": "relation",
+  "id": 11570777,
+  "bounds": {
+    "minlat": -27.9174160,
+    "minlon": -55.8116926,
+    "maxlat": -27.9074644,
+    "maxlon": -55.7945803
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Estación Apóstoles",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 11571199,
+  "bounds": {
+    "minlat": -28.1175933,
+    "minlon": -55.6332450,
+    "maxlat": -28.1090766,
+    "maxlon": -55.6253057
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Puerto Azara",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144030,
+  "bounds": {
+    "minlat": -28.0503187,
+    "minlon": -56.0368883,
+    "maxlat": -28.0428145,
+    "maxlon": -56.0226337
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Narciso Vega",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144064,
+  "bounds": {
+    "minlat": -28.0446474,
+    "minlon": -56.0291577,
+    "maxlat": -28.0424176,
+    "maxlon": -56.0226474
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Esperanza",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144078,
+  "bounds": {
+    "minlat": -28.0510657,
+    "minlon": -56.0377934,
+    "maxlat": -28.0470028,
+    "maxlon": -56.0309096
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 400 viviendas InViCo Pte. Alfonsín",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144123,
+  "bounds": {
+    "minlat": -28.0558812,
+    "minlon": -56.0140022,
+    "maxlat": -28.0489251,
+    "maxlon": -56.0106249
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Barbacua",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144124,
+  "bounds": {
+    "minlat": -28.0494617,
+    "minlon": -56.0130156,
+    "maxlat": -28.0409453,
+    "maxlon": -56.0056779
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Vuelta Ombú",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144125,
+  "bounds": {
+    "minlat": -28.0480129,
+    "minlon": -56.0187336,
+    "maxlat": -28.0461183,
+    "maxlon": -56.0149683
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 81 viviendas InViCo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144126,
+  "bounds": {
+    "minlat": -28.0417257,
+    "minlon": -56.0168501,
+    "maxlat": -28.0397618,
+    "maxlon": -56.0137735
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Belgrano",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144141,
+  "bounds": {
+    "minlat": -28.0512133,
+    "minlon": -56.0242932,
+    "maxlat": -28.0379992,
+    "maxlon": -56.0129228
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 202",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144142,
+  "bounds": {
+    "minlat": -28.0381756,
+    "minlon": -56.0163229,
+    "maxlat": -28.0367865,
+    "maxlon": -56.0131761
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Circunvalación Norte",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144177,
+  "bounds": {
+    "minlat": -28.0575023,
+    "minlon": -56.0267342,
+    "maxlat": -28.0492537,
+    "maxlon": -56.0135573
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Centro",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144178,
+  "bounds": {
+    "minlat": -28.0578864,
+    "minlon": -56.0197869,
+    "maxlat": -28.0566224,
+    "maxlon": -56.0184059
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 40 viviendas InViCo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144181,
+  "bounds": {
+    "minlat": -28.0619859,
+    "minlon": -56.0441451,
+    "maxlat": -28.0490213,
+    "maxlon": -56.0264708
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Cesáreo Navajas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144192,
+  "bounds": {
+    "minlat": -28.0528209,
+    "minlon": -56.0437135,
+    "maxlat": -28.0517050,
+    "maxlon": -56.0422773
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 36 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144195,
+  "bounds": {
+    "minlat": -28.0596682,
+    "minlon": -56.0279675,
+    "maxlat": -28.0552495,
+    "maxlon": -56.0144917
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Victoria",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144197,
+  "bounds": {
+    "minlat": -28.0580975,
+    "minlon": -56.0360951,
+    "maxlat": -28.0553551,
+    "maxlon": -56.0317851
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Santa Rita",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144267,
+  "bounds": {
+    "minlat": -28.0609407,
+    "minlon": -56.0289798,
+    "maxlat": -28.0572981,
+    "maxlon": -56.0211951
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 325 viviendas InViCo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144268,
+  "bounds": {
+    "minlat": -28.0614157,
+    "minlon": -56.0217483,
+    "maxlat": -28.0585276,
+    "maxlon": -56.0187431
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 200 viviendas InViCo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144292,
+  "bounds": {
+    "minlat": -28.0621096,
+    "minlon": -56.0176848,
+    "maxlat": -28.0592524,
+    "maxlon": -56.0146358
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 23 de septiembre",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144329,
+  "bounds": {
+    "minlat": -28.0613440,
+    "minlon": -56.0271222,
+    "maxlat": -28.0599863,
+    "maxlon": -56.0251016
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 70 viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144330,
+  "bounds": {
+    "minlat": -28.0624333,
+    "minlon": -56.0273552,
+    "maxlat": -28.0609930,
+    "maxlon": -56.0253258
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 28 EPAM InViCo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14144331,
+  "bounds": {
+    "minlat": -28.0631591,
+    "minlon": -56.0302104,
+    "maxlat": -28.0605871,
+    "maxlon": -56.0271222
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Circunvalación Sur",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159375,
+  "bounds": {
+    "minlat": -28.5482183,
+    "minlon": -56.0416280,
+    "maxlat": -28.5389917,
+    "maxlon": -56.0304994
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Cerro",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159411,
+  "bounds": {
+    "minlat": -28.5438795,
+    "minlon": -56.0477018,
+    "maxlat": -28.5364961,
+    "maxlon": -56.0386916
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Itacua",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159440,
+  "bounds": {
+    "minlat": -28.5557227,
+    "minlon": -56.0342129,
+    "maxlat": -28.5422461,
+    "maxlon": -56.0267386
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Puerto",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159477,
+  "bounds": {
+    "minlat": -28.5637747,
+    "minlon": -56.0516333,
+    "maxlat": -28.5595646,
+    "maxlon": -56.0471957
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 200 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159478,
+  "bounds": {
+    "minlat": -28.5647094,
+    "minlon": -56.0489713,
+    "maxlat": -28.5601655,
+    "maxlon": -56.0446556
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio San Martin",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159479,
+  "bounds": {
+    "minlat": -28.5639153,
+    "minlon": -56.0438616,
+    "maxlat": -28.5616200,
+    "maxlon": -56.0405529
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 26 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159480,
+  "bounds": {
+    "minlat": -28.5655833,
+    "minlon": -56.0417081,
+    "maxlat": -28.5626806,
+    "maxlon": -56.0392057
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 74 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159481,
+  "bounds": {
+    "minlat": -28.5656561,
+    "minlon": -56.0449371,
+    "maxlat": -28.5634225,
+    "maxlon": -56.0411606
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 100 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159482,
+  "bounds": {
+    "minlat": -28.5646012,
+    "minlon": -56.0444222,
+    "maxlat": -28.5629109,
+    "maxlon": -56.0425030
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 70 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159483,
+  "bounds": {
+    "minlat": -28.5672782,
+    "minlon": -56.0454711,
+    "maxlat": -28.5646012,
+    "maxlon": -56.0417081
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 40 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159484,
+  "bounds": {
+    "minlat": -28.5667552,
+    "minlon": -56.0422644,
+    "maxlat": -28.5650835,
+    "maxlon": -56.0403937
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 30 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159485,
+  "bounds": {
+    "minlat": -28.5682916,
+    "minlon": -56.0430162,
+    "maxlat": -28.5662605,
+    "maxlon": -56.0409357
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 150 Viviendas Machado",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159486,
+  "bounds": {
+    "minlat": -28.5703728,
+    "minlon": -56.0440368,
+    "maxlat": -28.5678141,
+    "maxlon": -56.0417184
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 150 Viviendas Teresa de Calcuta",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159487,
+  "bounds": {
+    "minlat": -28.5709380,
+    "minlon": -56.0427391,
+    "maxlat": -28.5680079,
+    "maxlon": -56.0401116
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 100 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159497,
+  "bounds": {
+    "minlat": -28.5536546,
+    "minlon": -56.0440132,
+    "maxlat": -28.5450949,
+    "maxlon": -56.0318364
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Centro",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159498,
+  "bounds": {
+    "minlat": -28.5499918,
+    "minlon": -56.0506315,
+    "maxlat": -28.5413638,
+    "maxlon": -56.0410222
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Sarmiento",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159510,
+  "bounds": {
+    "minlat": -28.5548854,
+    "minlon": -56.0529172,
+    "maxlat": -28.5474962,
+    "maxlon": -56.0440132
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Colón",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159552,
+  "bounds": {
+    "minlat": -28.5663208,
+    "minlon": -56.0452494,
+    "maxlat": -28.5653337,
+    "maxlon": -56.0436352
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 100 Viviendas G2",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159553,
+  "bounds": {
+    "minlat": -28.5673186,
+    "minlon": -56.0456967,
+    "maxlat": -28.5662887,
+    "maxlon": -56.0440835
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 20 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159554,
+  "bounds": {
+    "minlat": -28.5677732,
+    "minlon": -56.0459000,
+    "maxlat": -28.5668176,
+    "maxlon": -56.0443510
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 30 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159555,
+  "bounds": {
+    "minlat": -28.5694026,
+    "minlon": -56.0467123,
+    "maxlat": -28.5672720,
+    "maxlon": -56.0445704
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 100 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159556,
+  "bounds": {
+    "minlat": -28.5669518,
+    "minlon": -56.0471302,
+    "maxlat": -28.5654952,
+    "maxlon": -56.0453412
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 40 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159557,
+  "bounds": {
+    "minlat": -28.5679061,
+    "minlon": -56.0475694,
+    "maxlat": -28.5663949,
+    "maxlon": -56.0457559
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 26 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159558,
+  "bounds": {
+    "minlat": -28.5600956,
+    "minlon": -56.0552072,
+    "maxlat": -28.5523996,
+    "maxlon": -56.0450467
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Centenario",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159563,
+  "bounds": {
+    "minlat": -28.5654952,
+    "minlon": -56.0479732,
+    "maxlat": -28.5642755,
+    "maxlon": -56.0463313
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 20 Viviendas Solidario",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159564,
+  "bounds": {
+    "minlat": -28.5673335,
+    "minlon": -56.0488396,
+    "maxlat": -28.5649784,
+    "maxlon": -56.0466882
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 90 Viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159565,
+  "bounds": {
+    "minlat": -28.5668558,
+    "minlon": -56.0502210,
+    "maxlat": -28.5644945,
+    "maxlon": -56.0479732
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 100 Viviendas Federal",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159580,
+  "bounds": {
+    "minlat": -28.5585702,
+    "minlon": -56.0464046,
+    "maxlat": -28.5499918,
+    "maxlon": -56.0342129
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 27 de agosto",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159590,
+  "bounds": {
+    "minlat": -28.5633043,
+    "minlon": -56.0473209,
+    "maxlat": -28.5553839,
+    "maxlon": -56.0365542
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Tiro Federal",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159613,
+  "bounds": {
+    "minlat": -28.5673121,
+    "minlon": -56.0388518,
+    "maxlat": -28.5536546,
+    "maxlon": -56.0172271
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Tablada",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14159655,
+  "bounds": {
+    "minlat": -28.5721051,
+    "minlon": -56.0420992,
+    "maxlat": -28.5707983,
+    "maxlon": -56.0406145
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Alfonsín",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14438530,
+  "bounds": {
+    "minlat": -28.0526674,
+    "minlon": -56.0389740,
+    "maxlat": -28.0516199,
+    "maxlon": -56.0375774
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio CO.VI.VIR",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14438811,
+  "bounds": {
+    "minlat": -28.0432741,
+    "minlon": -56.0289019,
+    "maxlat": -28.0410663,
+    "maxlon": -56.0245009
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Malvinas Argentinas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14438864,
+  "bounds": {
+    "minlat": -28.0439291,
+    "minlon": -56.0233885,
+    "maxlat": -28.0416950,
+    "maxlon": -56.0209986
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Iberá",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14438865,
+  "bounds": {
+    "minlat": -28.0442623,
+    "minlon": -56.0249798,
+    "maxlat": -28.0424437,
+    "maxlon": -56.0225691
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 50 viviendas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14438958,
+  "bounds": {
+    "minlat": -28.0617535,
+    "minlon": -56.0253258,
+    "maxlat": -28.0603292,
+    "maxlon": -56.0227720
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Los Álamos",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14438959,
+  "bounds": {
+    "minlat": -28.0639274,
+    "minlon": -56.0275985,
+    "maxlat": -28.0613440,
+    "maxlon": -56.0230227
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Parque",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14438961,
+  "bounds": {
+    "minlat": -28.0641732,
+    "minlon": -56.0181939,
+    "maxlat": -28.0617316,
+    "maxlon": -56.0155048
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Libertador",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14441947,
+  "bounds": {
+    "minlat": -28.0617316,
+    "minlon": -56.0193114,
+    "maxlat": -28.0589716,
+    "maxlon": -56.0171270
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 128 viviendas InViCo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14442158,
+  "bounds": {
+    "minlat": -28.0582046,
+    "minlon": -56.0186524,
+    "maxlat": -28.0568199,
+    "maxlon": -56.0166655
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 44 viviendas InViCo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14442159,
+  "bounds": {
+    "minlat": -28.0476028,
+    "minlon": -56.0223002,
+    "maxlat": -28.0466035,
+    "maxlon": -56.0215107
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 10 EPAM InViCo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14442160,
+  "bounds": {
+    "minlat": -28.0508368,
+    "minlon": -56.0107834,
+    "maxlat": -28.0491204,
+    "maxlon": -56.0059649
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 115-32-23-10 viviendas InViCo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14442161,
+  "bounds": {
+    "minlat": -28.0526425,
+    "minlon": -56.0084566,
+    "maxlat": -28.0505909,
+    "maxlon": -56.0073030
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 40 viviendas InViCo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14445775,
+  "bounds": {
+    "minlat": -28.0531696,
+    "minlon": -56.0087832,
+    "maxlat": -28.0508627,
+    "maxlon": -56.0075629
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 34 viviendas InViCo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14445776,
+  "bounds": {
+    "minlat": -28.0542741,
+    "minlon": -56.0089393,
+    "maxlat": -28.0526425,
+    "maxlon": -56.0063941
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 100 viviendas InViCo Pte. Juan D. Perón",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14445777,
+  "bounds": {
+    "minlat": -28.0518490,
+    "minlon": -56.0062546,
+    "maxlat": -28.0507698,
+    "maxlon": -56.0056638
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Tapebicua",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14445778,
+  "bounds": {
+    "minlat": -28.0496186,
+    "minlon": -56.0047981,
+    "maxlat": -28.0474862,
+    "maxlon": -56.0033211
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 90 viviendas InViCo Don Raúl C. Vega",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14445779,
+  "bounds": {
+    "minlat": -28.0485476,
+    "minlon": -56.0050706,
+    "maxlat": -28.0475159,
+    "maxlon": -56.0044324
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 20 viviendas InViCo Don Raúl C. Vega",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14445780,
+  "bounds": {
+    "minlat": -28.0475225,
+    "minlon": -56.0057744,
+    "maxlat": -28.0440068,
+    "maxlon": -56.0033753
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Los Ceibos",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14695209,
+  "bounds": {
+    "minlat": -28.0649633,
+    "minlon": -56.0234959,
+    "maxlat": -28.0609407,
+    "maxlon": -56.0171598
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio 300 Viv. Invico",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14695268,
+  "bounds": {
+    "minlat": -28.0651568,
+    "minlon": -56.0232756,
+    "maxlat": -28.0607532,
+    "maxlon": -56.0161684
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio San Martin Invico",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 18757390,
+  "bounds": {
+    "minlat": -27.7764599,
+    "minlon": -55.7832264,
+    "maxlat": -27.7685892,
+    "maxlon": -55.7730442
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio San Martín",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 18757391,
+  "bounds": {
+    "minlat": -27.7718949,
+    "minlon": -55.7797824,
+    "maxlat": -27.7654464,
+    "maxlon": -55.7722204
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Centro",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 18757392,
+  "bounds": {
+    "minlat": -27.7740550,
+    "minlon": -55.7901362,
+    "maxlat": -27.7649817,
+    "maxlon": -55.7766732
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Malvinas",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 18757400,
+  "bounds": {
+    "minlat": -27.7726918,
+    "minlon": -55.7624655,
+    "maxlat": -27.7607650,
+    "maxlon": -55.7557692
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Don Bosco",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 18757401,
+  "bounds": {
+    "minlat": -27.7738988,
+    "minlon": -55.7531363,
+    "maxlat": -27.7688166,
+    "maxlon": -55.7466826
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Los Arándanos",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 18757408,
+  "bounds": {
+    "minlat": -27.7737183,
+    "minlon": -55.7683402,
+    "maxlat": -27.7714519,
+    "maxlon": -55.7668981
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Divino Niño",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 18757409,
+  "bounds": {
+    "minlat": -27.7719656,
+    "minlon": -55.7729916,
+    "maxlat": -27.7697572,
+    "maxlon": -55.7696413
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Jardín",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 18757742,
+  "bounds": {
+    "minlat": -27.7738155,
+    "minlon": -55.7941586,
+    "maxlat": -27.7681440,
+    "maxlon": -55.7844182
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Belgrano",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

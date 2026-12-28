@@ -1,0 +1,700 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:49:29Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198397844,
+  "lat": -27.5333330,
+  "lon": -58.1333330,
+  "tags": {
+    "name": "Lomas de Galarza",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198401470,
+  "lat": -27.5421233,
+  "lon": -57.9093714,
+  "tags": {
+    "name": "Maloyas",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198401572,
+  "lat": -27.9528053,
+  "lon": -58.1265738,
+  "tags": {
+    "name": "Manantiales",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198404802,
+  "lat": -27.5781217,
+  "lon": -58.0333330,
+  "tags": {
+    "alt_name": "Monte Grande",
+    "name": "Tres Cruces",
+    "note": "Según la página «Unidades Territoriales» de la secretaría de Obras públicas, el nombre del paraje es «Tres Cruces»\nFuente: https://snop-ppo.obraspublicas.gob.ar/localities/details/5711f52b-5c59-4c5b-9716-4b50f1275477",
+    "place": "isolated_dwelling",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/5711f52b-5c59-4c5b-9716-4b50f1275477",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198409727,
+  "lat": -27.5231013,
+  "lon": -58.6554707,
+  "tags": {
+    "name": "Barrio Paso Martinez",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198414612,
+  "lat": -27.8720853,
+  "lon": -57.9276089,
+  "tags": {
+    "name": "Puisoyé",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198415703,
+  "lat": -27.8320142,
+  "lon": -58.2964917,
+  "tags": {
+    "name": "Ramones",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198418455,
+  "lat": -27.8049445,
+  "lon": -57.9347385,
+  "tags": {
+    "name": "Saldaña",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439587,
+  "lat": -27.6166670,
+  "lon": -58.5666670,
+  "tags": {
+    "name": "Arroyo Pontón",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198441620,
+  "lat": -27.4666670,
+  "lon": -58.4000000,
+  "tags": {
+    "name": "Campo Grande",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198443030,
+  "lat": -27.8328823,
+  "lon": -57.9013411,
+  "tags": {
+    "fixme": "Repetido con hamlet al SW",
+    "name": "Cerrito",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198443144,
+  "lat": -27.5697104,
+  "lon": -57.9369752,
+  "tags": {
+    "name": "Cerrudo Cué",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+    "wikidata": "Q140293850"
+  }
+},
+{
+  "type": "node",
+  "id": 198446545,
+  "lat": -27.4474103,
+  "lon": -58.1053373,
+  "tags": {
+    "name": "Grande Costa",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198449560,
+  "lat": -27.8509581,
+  "lon": -58.3830755,
+  "tags": {
+    "name": "Empedrado Limpio",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 4879539814,
+  "lat": -27.5177310,
+  "lon": -58.5528977,
+  "tags": {
+    "name": "Itatí",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985799,
+  "lat": -27.6874522,
+  "lon": -57.8376160,
+  "tags": {
+    "ele": "69.544",
+    "name": "Loma Villanueva",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985800,
+  "lat": -27.6980547,
+  "lon": -57.9300876,
+  "tags": {
+    "name": "La Flecha",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985801,
+  "lat": -27.7495882,
+  "lon": -58.0746617,
+  "tags": {
+    "name": "Galeano",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985802,
+  "lat": -27.7788758,
+  "lon": -58.1695354,
+  "tags": {
+    "ele": "70",
+    "name": "Rincón de Vences",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985803,
+  "lat": -27.7868411,
+  "lon": -58.2052145,
+  "tags": {
+    "name": "Villa Maria",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985804,
+  "lat": -27.8115222,
+  "lon": -58.2525759,
+  "tags": {
+    "alt_name": "Rincón De Vences",
+    "name": "Felipe Cue",
+    "place": "isolated_dwelling",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/6a7b3c06-ea6b-469d-99fe-36c391bc35ab"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985805,
+  "lat": -27.8461777,
+  "lon": -58.0250385,
+  "tags": {
+    "ele": "69",
+    "name": "Rincón Arazaty",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985806,
+  "lat": -27.9052164,
+  "lon": -57.9763040,
+  "tags": {
+    "ele": "70",
+    "name": "Fernández",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985807,
+  "lat": -27.9126398,
+  "lon": -57.8615511,
+  "tags": {
+    "ele": "70",
+    "name": "Frontera",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080839,
+  "lat": -27.9171105,
+  "lon": -58.0868577,
+  "tags": {
+    "name": "San Juan",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7132140760,
+  "lat": -27.5439588,
+  "lon": -58.5662534,
+  "tags": {
+    "alt_name": "Paraje Puerto Melo",
+    "name": "Espinallar",
+    "place": "hamlet",
+    "ref": "18140A14",
+    "source": "Mapa Educativo (GPS)",
+    "source:url": "http://www.bahra.gob.ar/#descargas"
+  }
+},
+{
+  "type": "node",
+  "id": 7468672006,
+  "lat": -27.8414942,
+  "lon": -57.9121524,
+  "tags": {
+    "name": "Cerrito",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9604255327,
+  "lat": -27.5053928,
+  "lon": -58.0714279,
+  "tags": {
+    "name": "Lomas De Galarza",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/820158c7-1ece-4b29-bff2-ebb867f6656c"
+  }
+},
+{
+  "type": "node",
+  "id": 9708012972,
+  "lat": -27.4998062,
+  "lon": -58.6097309,
+  "tags": {
+    "name": "Desaguadero",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/104f9948-3412-4e6b-96db-4747a1da713f"
+  }
+},
+{
+  "type": "node",
+  "id": 11410852405,
+  "lat": -27.5013704,
+  "lon": -58.6234253,
+  "tags": {
+    "name": "El Molino de Santa Lucía",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14367256483,
+  "lat": -27.4626555,
+  "lon": -58.6526345,
+  "tags": {
+    "name": "Barrio Santa Lucía",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14367332704,
+  "lat": -27.4653470,
+  "lon": -58.6527876,
+  "tags": {
+    "name": "Barrio Pinar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14367332708,
+  "lat": -27.4546180,
+  "lon": -58.6472756,
+  "tags": {
+    "name": "Barrio Itatí Sur",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14367332710,
+  "lat": -27.4502122,
+  "lon": -58.6461324,
+  "tags": {
+    "name": "Barrio Itatí Norte",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14367332714,
+  "lat": -27.4498830,
+  "lon": -58.6497901,
+  "tags": {
+    "name": "Barrio Esperanza",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14367332715,
+  "lat": -27.4496638,
+  "lon": -58.6530688,
+  "tags": {
+    "name": "Barrio Chino",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14367332717,
+  "lat": -27.4493571,
+  "lon": -58.6561790,
+  "tags": {
+    "name": "Barrio Parque Tradición",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14367332720,
+  "lat": -27.4443838,
+  "lon": -58.6544444,
+  "tags": {
+    "name": "Barrio Los Timbó",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14367332721,
+  "lat": -27.4588199,
+  "lon": -58.6624881,
+  "tags": {
+    "name": "Barrio Rincón del Carmen",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14367332727,
+  "lat": -27.4658582,
+  "lon": -58.6661090,
+  "tags": {
+    "name": "Barrio Leconte",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "relation",
+  "id": 14224561,
+  "bounds": {
+    "minlat": -27.6629123,
+    "minlon": -58.8288528,
+    "maxlat": -27.5309922,
+    "maxlon": -58.6534946
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Seccional Riachuelo",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14224828,
+  "bounds": {
+    "minlat": -27.5149776,
+    "minlon": -58.7661529,
+    "maxlat": -27.4532943,
+    "maxlon": -58.6327131
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Seccional 10°",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14227641,
+  "bounds": {
+    "minlat": -27.5652467,
+    "minlon": -58.7891627,
+    "maxlat": -27.5015534,
+    "maxlon": -58.6441571
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Seccional 20°",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 19234601,
+  "bounds": {
+    "minlat": -27.5201286,
+    "minlon": -58.6801591,
+    "maxlat": -27.3900984,
+    "maxlon": -58.5492955
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Comisaría Distrito Santa Ana",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 19234602,
+  "bounds": {
+    "minlat": -27.4488261,
+    "minlon": -58.6709079,
+    "maxlat": -27.3912506,
+    "maxlon": -58.5954844
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Comisaría Distrito Ingenio Primer Correntino",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21968353,
+  "bounds": {
+    "minlat": -27.4642292,
+    "minlon": -58.6543007,
+    "maxlat": -27.4614886,
+    "maxlon": -58.6508216
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Barrio Santa Lucía",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21969152,
+  "bounds": {
+    "minlat": -27.4667589,
+    "minlon": -58.6545154,
+    "maxlat": -27.4639350,
+    "maxlon": -58.6511723
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Barrio Pinar",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21969153,
+  "bounds": {
+    "minlat": -27.4566618,
+    "minlon": -58.6504922,
+    "maxlat": -27.4520879,
+    "maxlon": -58.6449292
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Barrio Itatí Sur",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21969154,
+  "bounds": {
+    "minlat": -27.4528003,
+    "minlon": -58.6483611,
+    "maxlat": -27.4487179,
+    "maxlon": -58.6440413
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Barrio Itatí Norte",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21969155,
+  "bounds": {
+    "minlat": -27.4522802,
+    "minlon": -58.6520840,
+    "maxlat": -27.4481606,
+    "maxlon": -58.6476514
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Barrio Esperanza",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21969156,
+  "bounds": {
+    "minlat": -27.4517013,
+    "minlon": -58.6546056,
+    "maxlat": -27.4477085,
+    "maxlon": -58.6513631
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Barrio Chino",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21969157,
+  "bounds": {
+    "minlat": -27.4513056,
+    "minlon": -58.6580563,
+    "maxlat": -27.4471523,
+    "maxlon": -58.6538135
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Barrio Parque Tradición",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21969158,
+  "bounds": {
+    "minlat": -27.4443838,
+    "minlon": -58.6544444,
+    "maxlat": -27.4443838,
+    "maxlon": -58.6544444
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Barrio Los Timbó",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21969159,
+  "bounds": {
+    "minlat": -27.4602545,
+    "minlon": -58.6662477,
+    "maxlat": -27.4566900,
+    "maxlon": -58.6604691
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Barrio Rincón del Carmen",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21969160,
+  "bounds": {
+    "minlat": -27.4746563,
+    "minlon": -58.6703976,
+    "maxlat": -27.4594828,
+    "maxlon": -58.6609612
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Barrio Leconte",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21970769,
+  "bounds": {
+    "minlat": -27.4622952,
+    "minlon": -58.6760340,
+    "maxlat": -27.4570289,
+    "maxlon": -58.6680309
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Barrio Tierra Hermosa",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

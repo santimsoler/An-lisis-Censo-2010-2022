@@ -1,0 +1,176 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:45:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  ,
+    "note": "Served by backend: Overpass8"},
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198401572,
+  "lat": -27.9528053,
+  "lon": -58.1265738,
+  "tags": {
+    "name": "Manantiales",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198414612,
+  "lat": -27.8720853,
+  "lon": -57.9276089,
+  "tags": {
+    "name": "Puisoyé",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198414884,
+  "lat": -27.9923343,
+  "lon": -57.9910684,
+  "tags": {
+    "name": "Paraje Punta Grande",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198415703,
+  "lat": -27.8320142,
+  "lon": -58.2964917,
+  "tags": {
+    "name": "Ramones",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198449560,
+  "lat": -27.8509581,
+  "lon": -58.3830755,
+  "tags": {
+    "name": "Empedrado Limpio",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985804,
+  "lat": -27.8115222,
+  "lon": -58.2525759,
+  "tags": {
+    "alt_name": "Rincón De Vences",
+    "name": "Felipe Cue",
+    "place": "isolated_dwelling",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/6a7b3c06-ea6b-469d-99fe-36c391bc35ab"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985805,
+  "lat": -27.8461777,
+  "lon": -58.0250385,
+  "tags": {
+    "ele": "69",
+    "name": "Rincón Arazaty",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985806,
+  "lat": -27.9052164,
+  "lon": -57.9763040,
+  "tags": {
+    "ele": "70",
+    "name": "Fernández",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080835,
+  "lat": -28.1575164,
+  "lon": -58.3083869,
+  "tags": {
+    "name": "Santa Ana",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080836,
+  "lat": -28.0856514,
+  "lon": -58.3132281,
+  "tags": {
+    "ele": "70",
+    "name": "Loma Alta",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/3ad79226-2b01-46cc-8b52-98939ceedea0"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080837,
+  "lat": -28.0417746,
+  "lon": -58.1008588,
+  "tags": {
+    "name": "Santa Maria",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080838,
+  "lat": -28.0179258,
+  "lon": -58.0283966,
+  "tags": {
+    "name": "Santa Teresa",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080839,
+  "lat": -27.9171105,
+  "lon": -58.0868577,
+  "tags": {
+    "name": "San Juan",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9609036998,
+  "lat": -28.2003661,
+  "lon": -57.9349637,
+  "tags": {
+    "fixme": "add name",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9647049000,
+  "lat": -28.0560129,
+  "lon": -58.2426815,
+  "tags": {
+    "alt_name": "Paraje La Yerba",
+    "name": "La Yerba",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/280bac9d-2766-49f9-8de6-3455d09f75b4"
+  }
+}
+
+  ]
+}

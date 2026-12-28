@@ -1,0 +1,518 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:42:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198401504,
+  "lat": -29.6210891,
+  "lon": -58.9798063,
+  "tags": {
+    "name": "Malvinas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198408076,
+  "lat": -29.5800487,
+  "lon": -59.2196603,
+  "tags": {
+    "name": "Pago Redondo",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198408493,
+  "lat": -30.4195849,
+  "lon": -58.8932278,
+  "tags": {
+    "name": "Palo a Pique",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198413984,
+  "lat": -29.5045540,
+  "lon": -59.6205087,
+  "tags": {
+    "name": "Puerto Malabrigo",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198441789,
+  "lat": -30.1873884,
+  "lon": -59.0761661,
+  "tags": {
+    "name": "Cañaditas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198446204,
+  "lat": -30.2594870,
+  "lon": -59.3662546,
+  "tags": {
+    "alt_name": "Paraje El 50",
+    "name": "Coronel Abraham Schweizer",
+    "place": "hamlet",
+    "ref": "18049A09",
+    "source:url": "http://www.bahra.gob.ar/#descargas",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip;Mapa Educativo (GPS)"
+  }
+},
+{
+  "type": "node",
+  "id": 198450241,
+  "lat": -29.7871880,
+  "lon": -59.3388996,
+  "tags": {
+    "name": "Fanegas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198452109,
+  "lat": -30.2982955,
+  "lon": -59.5507245,
+  "tags": {
+    "name": "Rincón de Guayquiraró",
+    "place": "hamlet",
+    "short_name": "Guayquiraró",
+    "source": "Instituto Geográfico Nacional de la República Argentina",
+    "wikidata": "Q140293675"
+  }
+},
+{
+  "type": "node",
+  "id": 198454897,
+  "lat": -30.2519926,
+  "lon": -59.4024462,
+  "tags": {
+    "name": "La Casualidad",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198458449,
+  "lat": -30.3738871,
+  "lon": -58.9822172,
+  "tags": {
+    "name": "Las Mulitas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 7571635716,
+  "lat": -30.0130937,
+  "lon": -59.5241855,
+  "tags": {
+    "alt_name": "Barrio San Cayetano",
+    "name": "San Cayetano",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8589884652,
+  "lat": -30.0150981,
+  "lon": -59.5201003,
+  "tags": {
+    "name": "Barrio San Cayetano",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8645397628,
+  "lat": -30.3807676,
+  "lon": -58.7454621,
+  "tags": {
+    "name": "Barrio Pompeya",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9076943898,
+  "lat": -30.3081720,
+  "lon": -58.8176734,
+  "tags": {
+    "name": "Colonia Oficial 18",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/95fa46ee-4c97-40ba-98c6-2544b87618ba"
+  }
+},
+{
+  "type": "node",
+  "id": 9361100054,
+  "lat": -30.3673979,
+  "lon": -58.8032465,
+  "tags": {
+    "name": "La Te",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/db4ea698-654b-493d-a295-980d865f2910"
+  }
+},
+{
+  "type": "node",
+  "id": 9361134516,
+  "lat": -30.3679868,
+  "lon": -59.1509876,
+  "tags": {
+    "name": "Costa De Mulas",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/df743d0a-750e-49e3-ab03-a89ccc4155ca"
+  }
+},
+{
+  "type": "node",
+  "id": 9530192200,
+  "lat": -30.0586559,
+  "lon": -58.8057804,
+  "tags": {
+    "name": "La Estrella",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199244,
+  "lat": -30.1886354,
+  "lon": -58.9609589,
+  "tags": {
+    "name": "Paraje Paso Bermúdez",
+    "place": "isolated_dwelling",
+    "wikidata": "Q140293930"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199255,
+  "lat": -30.2215663,
+  "lon": -59.2024949,
+  "tags": {
+    "name": "Santa María",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199256,
+  "lat": -30.1488381,
+  "lon": -59.2500427,
+  "tags": {
+    "name": "San Antonio",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199257,
+  "lat": -30.1910992,
+  "lon": -59.3038966,
+  "tags": {
+    "name": "Rincón del Sarandí",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199258,
+  "lat": -30.2166625,
+  "lon": -59.3305665,
+  "tags": {
+    "name": "Paso Lallana",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199259,
+  "lat": -30.1998922,
+  "lon": -59.4187085,
+  "tags": {
+    "name": "Campo Bordón",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199260,
+  "lat": -30.2317272,
+  "lon": -59.4034929,
+  "tags": {
+    "name": "La Rinconada",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199261,
+  "lat": -30.2583452,
+  "lon": -59.4955450,
+  "tags": {
+    "name": "Tres Mojones",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199262,
+  "lat": -30.2405458,
+  "lon": -59.5507154,
+  "tags": {
+    "name": "Villa Rosa",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199263,
+  "lat": -30.2633496,
+  "lon": -59.5478339,
+  "tags": {
+    "name": "Arroyo Soro",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199276,
+  "lat": -30.3258883,
+  "lon": -59.4902556,
+  "tags": {
+    "name": "Guayquiraró",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9593099280,
+  "lat": -30.0214180,
+  "lon": -59.5228893,
+  "tags": {
+    "name": "Barrio San Antonio",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9594977516,
+  "lat": -30.0011959,
+  "lon": -59.5160947,
+  "tags": {
+    "name": "Barrio San Fernando",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9711816183,
+  "lat": -30.1066018,
+  "lon": -58.7666273,
+  "tags": {
+    "name": "El Poñi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9733786938,
+  "lat": -30.0092753,
+  "lon": -59.5182540,
+  "tags": {
+    "name": "Barrio San Cayetano",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9811012417,
+  "lat": -29.8696228,
+  "lon": -59.4577548,
+  "tags": {
+    "name": "El Carmen",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/acdb70b8-68eb-4342-958e-6623c9263812"
+  }
+},
+{
+  "type": "node",
+  "id": 13055097934,
+  "lat": -30.0999988,
+  "lon": -59.5400512,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13055103711,
+  "lat": -30.0804349,
+  "lon": -59.5373637,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13273106911,
+  "lat": -29.7051257,
+  "lon": -59.2931698,
+  "tags": {
+    "name": "Paso Los Angeles",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13981742275,
+  "lat": -30.2957203,
+  "lon": -59.1792764,
+  "tags": {
+    "name": "Aquino",
+    "place": "locality",
+    "wikidata": "Q140293651"
+  }
+},
+{
+  "type": "node",
+  "id": 14331013508,
+  "lat": -29.9688925,
+  "lon": -59.2993052,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 14331043815,
+  "lat": -30.0202420,
+  "lon": -59.1499968,
+  "tags": {
+    "name": "Paraje El Malezal",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "way",
+  "id": 674017173,
+  "bounds": {
+    "minlat": -30.0247940,
+    "minlon": -59.5249701,
+    "maxlat": -30.0218766,
+    "maxlon": -59.5210432
+  },
+  "geometry": [
+    { "lat": -30.0228663, "lon": -59.5234765 },
+    { "lat": -30.0235767, "lon": -59.5247317 },
+    { "lat": -30.0239167, "lon": -59.5244793 },
+    { "lat": -30.0239865, "lon": -59.5244687 },
+    { "lat": -30.0240320, "lon": -59.5245774 },
+    { "lat": -30.0239318, "lon": -59.5246476 },
+    { "lat": -30.0241352, "lon": -59.5249701 },
+    { "lat": -30.0245784, "lon": -59.5246476 },
+    { "lat": -30.0239865, "lon": -59.5235992 },
+    { "lat": -30.0247940, "lon": -59.5230698 },
+    { "lat": -30.0236556, "lon": -59.5210432 },
+    { "lat": -30.0234583, "lon": -59.5211589 },
+    { "lat": -30.0235311, "lon": -59.5213132 },
+    { "lat": -30.0230090, "lon": -59.5216743 },
+    { "lat": -30.0227084, "lon": -59.5211028 },
+    { "lat": -30.0218766, "lon": -59.5216883 },
+    { "lat": -30.0220910, "lon": -59.5220708 },
+    { "lat": -30.0223611, "lon": -59.5225459 },
+    { "lat": -30.0230697, "lon": -59.5219793 },
+    { "lat": -30.0235827, "lon": -59.5229015 },
+    { "lat": -30.0228299, "lon": -59.5234064 },
+    { "lat": -30.0228483, "lon": -59.5234418 },
+    { "lat": -30.0228663, "lon": -59.5234765 }
+  ],
+  "tags": {
+    "name": "San Antonio",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 674017174,
+  "bounds": {
+    "minlat": -30.0221866,
+    "minlon": -59.5273194,
+    "maxlat": -30.0202033,
+    "maxlon": -59.5251407
+  },
+  "geometry": [
+    { "lat": -30.0206617, "lon": -59.5273194 },
+    { "lat": -30.0221866, "lon": -59.5263267 },
+    { "lat": -30.0214858, "lon": -59.5251407 },
+    { "lat": -30.0208115, "lon": -59.5255734 },
+    { "lat": -30.0209702, "lon": -59.5259602 },
+    { "lat": -30.0202033, "lon": -59.5264947 },
+    { "lat": -30.0206617, "lon": -59.5273194 }
+  ],
+  "tags": {
+    "name": "65 viviendas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "relation",
+  "id": 12603650,
+  "bounds": {
+    "minlat": -30.4134532,
+    "minlon": -58.7935899,
+    "maxlat": -30.3710120,
+    "maxlon": -58.7279869
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "San José de Feliciano",
+    "type": "boundary",
+    "wikidata": "Q2501258",
+    "wikipedia": "es:San José de Feliciano"
+  }
+},
+{
+  "type": "relation",
+  "id": 14102444,
+  "bounds": {
+    "minlat": -30.1032925,
+    "minlon": -58.8195606,
+    "maxlat": -30.0659357,
+    "maxlon": -58.7757870
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Sauce",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

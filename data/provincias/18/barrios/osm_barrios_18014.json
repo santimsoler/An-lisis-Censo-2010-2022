@@ -1,0 +1,138 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:32:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  ,
+    "note": "Served by backend: Overpass3"},
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198407660,
+  "lat": -27.6333330,
+  "lon": -57.8000000,
+  "tags": {
+    "name": "Ombú Loma",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198439398,
+  "lat": -27.5785792,
+  "lon": -57.4500220,
+  "tags": {
+    "name": "Arerunguá",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198452453,
+  "lat": -27.5070584,
+  "lon": -57.3886751,
+  "tags": {
+    "name": "Ibahay",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 1601763235,
+  "lat": -27.3846927,
+  "lon": -57.7613251,
+  "tags": {
+    "name": "Tuyutí",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 1601763239,
+  "lat": -27.3855230,
+  "lon": -57.7335556,
+  "tags": {
+    "name": "Valencia",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985798,
+  "lat": -27.5266445,
+  "lon": -57.7305425,
+  "tags": {
+    "ele": "67.01300000000001",
+    "name": "Timbo Cora",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985811,
+  "lat": -27.5773204,
+  "lon": -57.4003718,
+  "tags": {
+    "ele": "67",
+    "name": "Carandaity",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5231985813,
+  "lat": -27.4611926,
+  "lon": -57.5281869,
+  "tags": {
+    "name": "Santa Isabel",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9727837946,
+  "lat": -27.5546412,
+  "lon": -57.5317852,
+  "tags": {
+    "name": "Barrio Santa Rosa",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14069725336,
+  "lat": -27.5168700,
+  "lon": -57.4010000,
+  "tags": {
+    "name": "Ibahay",
+    "place": "isolated_dwelling",
+    "wikidata": "Q140293693"
+  }
+},
+{
+  "type": "relation",
+  "id": 11191298,
+  "bounds": {
+    "minlat": -27.3474393,
+    "minlon": -57.6510365,
+    "maxlat": -27.3213050,
+    "maxlon": -57.6241279
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Cerrito",
+    "type": "boundary",
+    "wikidata": "Q2723843",
+    "wikipedia": "es:Cerrito (Paraguay)"
+  }
+}
+
+  ]
+}

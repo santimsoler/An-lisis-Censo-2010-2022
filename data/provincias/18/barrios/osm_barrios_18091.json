@@ -1,0 +1,1168 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:45:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198402766,
+  "lat": -29.1706392,
+  "lon": -59.0649665,
+  "tags": {
+    "name": "Maruchas",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198424989,
+  "lat": -28.7867205,
+  "lon": -58.7124171,
+  "tags": {
+    "name": "Santiago Alcorta",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198428297,
+  "lat": -29.1665686,
+  "lon": -58.6993777,
+  "tags": {
+    "name": "Tala",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198433294,
+  "lat": -29.0125763,
+  "lon": -59.0835047,
+  "tags": {
+    "name": "Villa Aquino",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198445003,
+  "lat": -29.0973470,
+  "lon": -59.0526163,
+  "tags": {
+    "name": "Colonia Isabel Victoria",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198445252,
+  "lat": -29.1826398,
+  "lon": -59.1776104,
+  "tags": {
+    "name": "Colonia Porvenir",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198446893,
+  "lat": -28.7833330,
+  "lon": -58.9666670,
+  "tags": {
+    "name": "Desmochado",
+    "place": "locality",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198452485,
+  "lat": -29.0716431,
+  "lon": -58.9746023,
+  "tags": {
+    "alt_name": "Punta Ifrán",
+    "description": "Ifrán es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 8 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Ifrán",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5108102907,
+  "lat": -28.9883423,
+  "lon": -59.1114090,
+  "tags": {
+    "name": "La Estancia",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457782,
+  "lat": -29.0370699,
+  "lon": -58.7817801,
+  "tags": {
+    "alt_name": "Paraje Cerrito",
+    "description": "Cerrito es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 13 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Cerrito",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457783,
+  "lat": -29.0284537,
+  "lon": -58.7917633,
+  "tags": {
+    "alt_name": "Paraje Puente Batel",
+    "description": "Puente Batel es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 12 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Puente Batel",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457784,
+  "lat": -28.9784687,
+  "lon": -58.8379295,
+  "tags": {
+    "alt_name": "Paraje Cafarreño",
+    "description": "Cafarreño es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 9 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Cafarreño",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457785,
+  "lat": -29.0046185,
+  "lon": -58.8868851,
+  "tags": {
+    "alt_name": "Paraje Laguna Sirena",
+    "description": "Laguna Sirena es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 4 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Laguna Sirena",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457786,
+  "lat": -29.0082769,
+  "lon": -58.9822222,
+  "tags": {
+    "alt_name": "Paraje Crucesitas",
+    "description": "Crucesitas es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 8 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Crucesitas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 5731457787,
+  "lat": -28.9705599,
+  "lon": -58.9084256,
+  "tags": {
+    "alt_name": "Paraje Palermo",
+    "description": "Palermo es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 7 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Palermo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6044612679,
+  "lat": -28.9419458,
+  "lon": -59.1479619,
+  "tags": {
+    "alt_name": "Colonia Echeverría",
+    "name": "Cecilio Echevarría",
+    "place": "hamlet",
+    "wikidata": "Q101419597"
+  }
+},
+{
+  "type": "node",
+  "id": 6044612680,
+  "lat": -28.9636869,
+  "lon": -59.1251487,
+  "tags": {
+    "alt_name": "Colonia Martínez",
+    "name": "Colonia Juan Martínez",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/a3e17002-725a-450b-ac0f-0e4c1ab5e22f"
+  }
+},
+{
+  "type": "node",
+  "id": 6369421808,
+  "lat": -29.2052900,
+  "lon": -58.8137179,
+  "tags": {
+    "alt_name": "Paraje Paso López",
+    "description": "Paso López es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 22 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Paso López",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6992745350,
+  "lat": -28.9701748,
+  "lon": -58.7618634,
+  "tags": {
+    "alt_name": "Paraje Costa Batel",
+    "description": "Costa Batel es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 16 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "Costa Batel",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7122278437,
+  "lat": -29.0574442,
+  "lon": -58.9130973,
+  "tags": {
+    "alt_name": "Paraje El Chaquito",
+    "description": "El Chaquito, también conocido como El Porongo, es un paraje y zona rural argentina, ubicado en el Municipio de Yatay Tí Calle, Provincia de Corrientes. Se halla a unos 4 kilómetros de la localidad de Yatay Tí Calle, de la cual depende administrativamente.",
+    "name": "El Chaquito",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 7464554586,
+  "lat": -29.0029526,
+  "lon": -59.1730576,
+  "tags": {
+    "name": "Puerto Viejo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7464554702,
+  "lat": -29.0282383,
+  "lon": -59.1281434,
+  "tags": {
+    "name": "Paraje La Bolsa",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7464758617,
+  "lat": -28.9841862,
+  "lon": -59.1486157,
+  "tags": {
+    "name": "Paraje La Loma",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7464758662,
+  "lat": -28.9146453,
+  "lon": -59.0910114,
+  "tags": {
+    "alt_name": "Paraje Colonia San José",
+    "name": "Colonia San José",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7464758668,
+  "lat": -29.0652066,
+  "lon": -59.2061583,
+  "tags": {
+    "name": "Rincón de Soto",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7897032338,
+  "lat": -29.1142744,
+  "lon": -58.9865483,
+  "tags": {
+    "name": "Punta Ifrán",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9386580932,
+  "lat": -28.8965267,
+  "lon": -59.1875660,
+  "tags": {
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 9531164840,
+  "lat": -28.8820960,
+  "lon": -58.7853680,
+  "tags": {
+    "alt_name": "Paraje Los Adobes",
+    "name": "Algarrobal",
+    "official_name": "Paraje Algarrobal",
+    "place": "hamlet",
+    "ref": "18161A00",
+    "source": "Mapa Educativo (GPS)",
+    "source:url": "https://unidades-territoriales.obraspublicas.gob.ar/localities/details/de047c95-7862-4f09-8feb-502f881ff28c;http://mapa.mec.gob.ar;http://www.bahra.gob.ar/#descargas"
+  }
+},
+{
+  "type": "node",
+  "id": 9730108071,
+  "lat": -29.1173374,
+  "lon": -59.2295492,
+  "tags": {
+    "name": "Barrio Santa Clara",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1135406193,
+  "bounds": {
+    "minlat": -29.1210138,
+    "minlon": -59.2270135,
+    "maxlat": -29.1157621,
+    "maxlon": -59.2252213
+  },
+  "geometry": [
+    { "lat": -29.1159353, "lon": -59.2252213 },
+    { "lat": -29.1157621, "lon": -59.2259883 },
+    { "lat": -29.1208611, "lon": -59.2270135 },
+    { "lat": -29.1210138, "lon": -59.2263807 },
+    { "lat": -29.1159353, "lon": -59.2252213 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.701",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135406488,
+  "bounds": {
+    "minlat": -29.1208611,
+    "minlon": -59.2277165,
+    "maxlat": -29.1192443,
+    "maxlon": -59.2266922
+  },
+  "geometry": [
+    { "lat": -29.1194045, "lon": -59.2266922 },
+    { "lat": -29.1192443, "lon": -59.2274135 },
+    { "lat": -29.1206915, "lon": -59.2277165 },
+    { "lat": -29.1208611, "lon": -59.2270135 },
+    { "lat": -29.1194045, "lon": -59.2266922 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.700",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135406715,
+  "bounds": {
+    "minlat": -29.1194045,
+    "minlon": -59.2274135,
+    "maxlat": -29.1182856,
+    "maxlon": -59.2264953
+  },
+  "geometry": [
+    { "lat": -29.1184695, "lon": -59.2264953 },
+    { "lat": -29.1182856, "lon": -59.2272047 },
+    { "lat": -29.1192443, "lon": -59.2274135 },
+    { "lat": -29.1194045, "lon": -59.2266922 },
+    { "lat": -29.1184695, "lon": -59.2264953 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.699",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135407661,
+  "bounds": {
+    "minlat": -29.1184695,
+    "minlon": -59.2272047,
+    "maxlat": -29.1172933,
+    "maxlon": -59.2262884
+  },
+  "geometry": [
+    { "lat": -29.1174873, "lon": -59.2262884 },
+    { "lat": -29.1172933, "lon": -59.2269886 },
+    { "lat": -29.1182856, "lon": -59.2272047 },
+    { "lat": -29.1184695, "lon": -59.2264953 },
+    { "lat": -29.1174873, "lon": -59.2262884 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.698",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135407720,
+  "bounds": {
+    "minlat": -29.1174873,
+    "minlon": -59.2269886,
+    "maxlat": -29.1162962,
+    "maxlon": -59.2260862
+  },
+  "geometry": [
+    { "lat": -29.1165106, "lon": -59.2261095 },
+    { "lat": -29.1162962, "lon": -59.2268561 },
+    { "lat": -29.1172933, "lon": -59.2269886 },
+    { "lat": -29.1174873, "lon": -59.2262884 },
+    { "lat": -29.1165718, "lon": -59.2260862 },
+    { "lat": -29.1165106, "lon": -59.2261095 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.697",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135408015,
+  "bounds": {
+    "minlat": -29.1206915,
+    "minlon": -59.2283708,
+    "maxlat": -29.1190918,
+    "maxlon": -59.2274135
+  },
+  "geometry": [
+    { "lat": -29.1192443, "lon": -59.2274135 },
+    { "lat": -29.1190918, "lon": -59.2280665 },
+    { "lat": -29.1205336, "lon": -59.2283708 },
+    { "lat": -29.1206915, "lon": -59.2277165 },
+    { "lat": -29.1192443, "lon": -59.2274135 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.693",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135408179,
+  "bounds": {
+    "minlat": -29.1192443,
+    "minlon": -59.2280665,
+    "maxlat": -29.1181163,
+    "maxlon": -59.2272047
+  },
+  "geometry": [
+    { "lat": -29.1182856, "lon": -59.2272047 },
+    { "lat": -29.1181163, "lon": -59.2278571 },
+    { "lat": -29.1190918, "lon": -59.2280665 },
+    { "lat": -29.1192443, "lon": -59.2274135 },
+    { "lat": -29.1182856, "lon": -59.2272047 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.694",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135408337,
+  "bounds": {
+    "minlat": -29.1182856,
+    "minlon": -59.2278571,
+    "maxlat": -29.1171124,
+    "maxlon": -59.2269886
+  },
+  "geometry": [
+    { "lat": -29.1172933, "lon": -59.2269886 },
+    { "lat": -29.1171124, "lon": -59.2276416 },
+    { "lat": -29.1181163, "lon": -59.2278571 },
+    { "lat": -29.1182856, "lon": -59.2272047 },
+    { "lat": -29.1172933, "lon": -59.2269886 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.695",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135408579,
+  "bounds": {
+    "minlat": -29.1172933,
+    "minlon": -59.2276416,
+    "maxlat": -29.1161525,
+    "maxlon": -59.2268561
+  },
+  "geometry": [
+    { "lat": -29.1162962, "lon": -59.2268561 },
+    { "lat": -29.1161525, "lon": -59.2274365 },
+    { "lat": -29.1171124, "lon": -59.2276416 },
+    { "lat": -29.1172933, "lon": -59.2269886 },
+    { "lat": -29.1162962, "lon": -59.2268561 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.696",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135409832,
+  "bounds": {
+    "minlat": -29.1205336,
+    "minlon": -59.2290804,
+    "maxlat": -29.1189277,
+    "maxlon": -59.2280665
+  },
+  "geometry": [
+    { "lat": -29.1190918, "lon": -59.2280665 },
+    { "lat": -29.1189277, "lon": -59.2287648 },
+    { "lat": -29.1203617, "lon": -59.2290804 },
+    { "lat": -29.1205336, "lon": -59.2283708 },
+    { "lat": -29.1190918, "lon": -59.2280665 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.692",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135409953,
+  "bounds": {
+    "minlat": -29.1190918,
+    "minlon": -59.2287648,
+    "maxlat": -29.1179522,
+    "maxlon": -59.2278571
+  },
+  "geometry": [
+    { "lat": -29.1181163, "lon": -59.2278571 },
+    { "lat": -29.1179522, "lon": -59.2285607 },
+    { "lat": -29.1189277, "lon": -59.2287648 },
+    { "lat": -29.1190918, "lon": -59.2280665 },
+    { "lat": -29.1181163, "lon": -59.2278571 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.691",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135410026,
+  "bounds": {
+    "minlat": -29.1181163,
+    "minlon": -59.2285607,
+    "maxlat": -29.1169556,
+    "maxlon": -59.2276416
+  },
+  "geometry": [
+    { "lat": -29.1171124, "lon": -59.2276416 },
+    { "lat": -29.1169556, "lon": -59.2283522 },
+    { "lat": -29.1179522, "lon": -59.2285607 },
+    { "lat": -29.1181163, "lon": -59.2278571 },
+    { "lat": -29.1171124, "lon": -59.2276416 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.690",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135410124,
+  "bounds": {
+    "minlat": -29.1171124,
+    "minlon": -59.2283522,
+    "maxlat": -29.1159884,
+    "maxlon": -59.2274365
+  },
+  "geometry": [
+    { "lat": -29.1161525, "lon": -59.2274365 },
+    { "lat": -29.1159884, "lon": -59.2281289 },
+    { "lat": -29.1169556, "lon": -59.2283522 },
+    { "lat": -29.1171124, "lon": -59.2276416 },
+    { "lat": -29.1161525, "lon": -59.2274365 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.689",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135431524,
+  "bounds": {
+    "minlat": -29.1203617,
+    "minlon": -59.2297661,
+    "maxlat": -29.1187658,
+    "maxlon": -59.2287648
+  },
+  "geometry": [
+    { "lat": -29.1187658, "lon": -59.2294648 },
+    { "lat": -29.1189277, "lon": -59.2287648 },
+    { "lat": -29.1203617, "lon": -59.2290804 },
+    { "lat": -29.1201930, "lon": -59.2297661 },
+    { "lat": -29.1187658, "lon": -59.2294648 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.685",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135431876,
+  "bounds": {
+    "minlat": -29.1189277,
+    "minlon": -59.2294648,
+    "maxlat": -29.1178012,
+    "maxlon": -59.2285607
+  },
+  "geometry": [
+    { "lat": -29.1178012, "lon": -59.2292467 },
+    { "lat": -29.1187658, "lon": -59.2294648 },
+    { "lat": -29.1189277, "lon": -59.2287648 },
+    { "lat": -29.1179522, "lon": -59.2285607 },
+    { "lat": -29.1178012, "lon": -59.2292467 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.686",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135432248,
+  "bounds": {
+    "minlat": -29.1179522,
+    "minlon": -59.2292467,
+    "maxlat": -29.1168270,
+    "maxlon": -59.2283522
+  },
+  "geometry": [
+    { "lat": -29.1169556, "lon": -59.2283522 },
+    { "lat": -29.1168270, "lon": -59.2290264 },
+    { "lat": -29.1178012, "lon": -59.2292467 },
+    { "lat": -29.1179522, "lon": -59.2285607 },
+    { "lat": -29.1169556, "lon": -59.2283522 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.687",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135432348,
+  "bounds": {
+    "minlat": -29.1169556,
+    "minlon": -59.2290264,
+    "maxlat": -29.1158197,
+    "maxlon": -59.2281289
+  },
+  "geometry": [
+    { "lat": -29.1159884, "lon": -59.2281289 },
+    { "lat": -29.1158197, "lon": -59.2288128 },
+    { "lat": -29.1168270, "lon": -59.2290264 },
+    { "lat": -29.1169556, "lon": -59.2283522 },
+    { "lat": -29.1159884, "lon": -59.2281289 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.688",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135435760,
+  "bounds": {
+    "minlat": -29.1201930,
+    "minlon": -59.2304567,
+    "maxlat": -29.1186316,
+    "maxlon": -59.2294648
+  },
+  "geometry": [
+    { "lat": -29.1187658, "lon": -59.2294648 },
+    { "lat": -29.1186316, "lon": -59.2301407 },
+    { "lat": -29.1200393, "lon": -59.2304567 },
+    { "lat": -29.1201930, "lon": -59.2297661 },
+    { "lat": -29.1187658, "lon": -59.2294648 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.684",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135436354,
+  "bounds": {
+    "minlat": -29.1187658,
+    "minlon": -59.2301407,
+    "maxlat": -29.1176496,
+    "maxlon": -59.2292467
+  },
+  "geometry": [
+    { "lat": -29.1178012, "lon": -59.2292467 },
+    { "lat": -29.1176496, "lon": -59.2299303 },
+    { "lat": -29.1186316, "lon": -59.2301407 },
+    { "lat": -29.1187658, "lon": -59.2294648 },
+    { "lat": -29.1178012, "lon": -59.2292467 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.685",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135436513,
+  "bounds": {
+    "minlat": -29.1178012,
+    "minlon": -59.2299303,
+    "maxlat": -29.1166571,
+    "maxlon": -59.2290264
+  },
+  "geometry": [
+    { "lat": -29.1168270, "lon": -59.2290264 },
+    { "lat": -29.1166571, "lon": -59.2297247 },
+    { "lat": -29.1176496, "lon": -59.2299303 },
+    { "lat": -29.1178012, "lon": -59.2292467 },
+    { "lat": -29.1168270, "lon": -59.2290264 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.682",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1135436937,
+  "bounds": {
+    "minlat": -29.1168270,
+    "minlon": -59.2297247,
+    "maxlat": -29.1156589,
+    "maxlon": -59.2288128
+  },
+  "geometry": [
+    { "lat": -29.1158197, "lon": -59.2288128 },
+    { "lat": -29.1156589, "lon": -59.2295122 },
+    { "lat": -29.1166571, "lon": -59.2297247 },
+    { "lat": -29.1168270, "lon": -59.2290264 },
+    { "lat": -29.1158197, "lon": -59.2288128 }
+  ],
+  "tags": {
+    "landuse": "residential",
+    "name": "Mz.681",
+    "residential": "urban"
+  }
+},
+{
+  "type": "relation",
+  "id": 9362074,
+  "bounds": {
+    "minlat": -29.0579798,
+    "minlon": -58.9617927,
+    "maxlat": -28.9930504,
+    "maxlon": -58.8401348
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "description": "Yatay Tí Calle es una localidad y pueblo argentino, cabecera del Municipio de Yatay Tí Calle, situado en el Departamento Lavalle de la Provincia de Corrientes.",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Yatay Tí Calle",
+    "population": "539",
+    "postal_code": "W3445XAS",
+    "source": "local knowledge",
+    "type": "boundary",
+    "wikidata": "Q6169831",
+    "wikipedia": "es:Yatay Tí Calle"
+  }
+},
+{
+  "type": "relation",
+  "id": 9440156,
+  "bounds": {
+    "minlat": -28.9731212,
+    "minlon": -58.6084128,
+    "maxlat": -28.9451501,
+    "maxlon": -58.5582984
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Chavarría",
+    "type": "boundary",
+    "wikidata": "Q5088475",
+    "wikipedia": "es:Chavarría"
+  }
+},
+{
+  "type": "relation",
+  "id": 10318430,
+  "bounds": {
+    "minlat": -29.0803668,
+    "minlon": -58.9928092,
+    "maxlat": -29.0340923,
+    "maxlon": -58.9276918
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Ifrán",
+    "postal_code": "W3453XAF",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10371413,
+  "bounds": {
+    "minlat": -29.0238746,
+    "minlon": -58.8111303,
+    "maxlat": -28.9246645,
+    "maxlon": -58.7090456
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Costa Batel",
+    "postal_code": "W3445XAE",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10371855,
+  "bounds": {
+    "minlat": -29.1122223,
+    "minlon": -58.8590741,
+    "maxlat": -28.9807146,
+    "maxlon": -58.7677277
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Puente Batel",
+    "postal_code": "W3445XAJ",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10376281,
+  "bounds": {
+    "minlat": -29.1486352,
+    "minlon": -58.8072770,
+    "maxlat": -28.9523825,
+    "maxlon": -58.6003393
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Cerrito",
+    "postal_code": "W3445XBN",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10377942,
+  "bounds": {
+    "minlat": -29.2593325,
+    "minlon": -58.8689998,
+    "maxlat": -29.1117622,
+    "maxlon": -58.7211298
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Paso López",
+    "postal_code": "W3460XAR",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10535227,
+  "bounds": {
+    "minlat": -28.9891431,
+    "minlon": -58.9251055,
+    "maxlat": -28.9500821,
+    "maxlon": -58.8787018
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Palermo",
+    "postal_code": "3445",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10535252,
+  "bounds": {
+    "minlat": -29.0166674,
+    "minlon": -58.9421077,
+    "maxlat": -28.9841695,
+    "maxlon": -58.8753953
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Laguna Sirena",
+    "postal_code": "W3445XAI",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10556998,
+  "bounds": {
+    "minlat": -29.0175805,
+    "minlon": -58.8989747,
+    "maxlat": -28.9553689,
+    "maxlon": -58.8089453
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Cafarreño",
+    "postal_code": "W3445XAZ",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10558303,
+  "bounds": {
+    "minlat": -29.0375824,
+    "minlon": -58.9844674,
+    "maxlat": -28.9778942,
+    "maxlon": -58.9410528
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "Crucesitas",
+    "postal_code": "W3445XAO",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 10567040,
+  "bounds": {
+    "minlat": -29.0924798,
+    "minlon": -58.9415174,
+    "maxlat": -29.0441524,
+    "maxlon": -58.8512458
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "is_in:municipality": "Municipio de Yatay Tí Calle",
+    "name": "El Chaquito",
+    "postal_code": "3445",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12589650,
+  "bounds": {
+    "minlat": -29.0390841,
+    "minlon": -58.9280237,
+    "maxlat": -29.0265892,
+    "maxlon": -58.9154542
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B2",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12589651,
+  "bounds": {
+    "minlat": -29.0364329,
+    "minlon": -58.9173261,
+    "maxlat": -29.0282268,
+    "maxlon": -58.9031330
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B1",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12589653,
+  "bounds": {
+    "minlat": -29.0282429,
+    "minlon": -58.9273387,
+    "maxlat": -29.0176938,
+    "maxlon": -58.9137800
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B4",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12589903,
+  "bounds": {
+    "minlat": -29.0303181,
+    "minlon": -58.9154542,
+    "maxlat": -29.0195413,
+    "maxlon": -58.9011274
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B3",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12589904,
+  "bounds": {
+    "minlat": -29.0195413,
+    "minlon": -58.9267342,
+    "maxlat": -29.0047986,
+    "maxlon": -58.9120745
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B6",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12601134,
+  "bounds": {
+    "minlat": -29.0209336,
+    "minlon": -58.9137800,
+    "maxlat": -29.0106195,
+    "maxlon": -58.9005016
+  },
+  "tags": {
+    "addr:city": "Yatay Tí Calle",
+    "addr:postcode": "3445",
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Sector B5",
+    "place": "neighbourhood",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 14125153,
+  "bounds": {
+    "minlat": -29.1210138,
+    "minlon": -59.2338823,
+    "maxlat": -29.1076240,
+    "maxlon": -59.2240736
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "Barrio Santa Clara",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 19246340,
+  "bounds": {
+    "minlat": -29.1365767,
+    "minlon": -59.2649975,
+    "maxlat": -29.0758898,
+    "maxlon": -59.2113060
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Comisaría 2da Goya",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

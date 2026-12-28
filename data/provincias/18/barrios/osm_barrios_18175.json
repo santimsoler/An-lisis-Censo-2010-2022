@@ -1,0 +1,91 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T16:02:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198441789,
+  "lat": -30.1873884,
+  "lon": -59.0761661,
+  "tags": {
+    "name": "Cañaditas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 6114540901,
+  "lat": -30.1936939,
+  "lon": -58.4640026,
+  "tags": {
+    "name": "Basualdo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9076937409,
+  "lat": -30.2168715,
+  "lon": -58.6648173,
+  "tags": {
+    "name": "Rincón de Mesa",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/ef59f6bf-108a-4e25-a0cd-2817e70c30fb"
+  }
+},
+{
+  "type": "node",
+  "id": 9530192200,
+  "lat": -30.0586559,
+  "lon": -58.8057804,
+  "tags": {
+    "name": "La Estrella",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530199244,
+  "lat": -30.1886354,
+  "lon": -58.9609589,
+  "tags": {
+    "name": "Paraje Paso Bermúdez",
+    "place": "isolated_dwelling",
+    "wikidata": "Q140293930"
+  }
+},
+{
+  "type": "node",
+  "id": 9711816183,
+  "lat": -30.1066018,
+  "lon": -58.7666273,
+  "tags": {
+    "name": "El Poñi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "relation",
+  "id": 14102444,
+  "bounds": {
+    "minlat": -30.1032925,
+    "minlon": -58.8195606,
+    "maxlat": -30.0659357,
+    "maxlon": -58.7757870
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Sauce",
+    "type": "boundary"
+  }
+}
+
+  ]
+}

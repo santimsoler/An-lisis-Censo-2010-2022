@@ -1,0 +1,236 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T15:38:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 198414884,
+  "lat": -27.9923343,
+  "lon": -57.9910684,
+  "tags": {
+    "name": "Paraje Punta Grande",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198428193,
+  "lat": -28.7983829,
+  "lon": -58.3761661,
+  "tags": {
+    "name": "Tacuaritas",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198441029,
+  "lat": -28.8179172,
+  "lon": -58.1548387,
+  "tags": {
+    "name": "Boquerón",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198445084,
+  "lat": -28.0596990,
+  "lon": -57.6395557,
+  "tags": {
+    "name": "Colonia Madariaga",
+    "place": "hamlet",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 198445422,
+  "lat": -28.1408425,
+  "lon": -58.5112382,
+  "tags": {
+    "name": "Colonia Sargento Juan Bautista Cabral",
+    "place": "isolated_dwelling",
+    "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+  }
+},
+{
+  "type": "node",
+  "id": 5159075128,
+  "lat": -28.4733526,
+  "lon": -57.8903788,
+  "tags": {
+    "name": "Los Lapachos",
+    "place": "locality",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/5f676a3a-ad18-469d-b979-0091d587be68"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080835,
+  "lat": -28.1575164,
+  "lon": -58.3083869,
+  "tags": {
+    "name": "Santa Ana",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080836,
+  "lat": -28.0856514,
+  "lon": -58.3132281,
+  "tags": {
+    "ele": "70",
+    "name": "Loma Alta",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/3ad79226-2b01-46cc-8b52-98939ceedea0"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080837,
+  "lat": -28.0417746,
+  "lon": -58.1008588,
+  "tags": {
+    "name": "Santa Maria",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5232080838,
+  "lat": -28.0179258,
+  "lon": -58.0283966,
+  "tags": {
+    "name": "Santa Teresa",
+    "place": "isolated_dwelling"
+  }
+},
+{
+  "type": "node",
+  "id": 5654650966,
+  "lat": -28.2548613,
+  "lon": -58.1289572,
+  "tags": {
+    "name": "Llamarada",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5657184363,
+  "lat": -28.2626866,
+  "lon": -58.1191964,
+  "tags": {
+    "name": "Jardín",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 6419586032,
+  "lat": -28.0559637,
+  "lon": -57.6239334,
+  "tags": {
+    "name": "Paraje Silvero Cue",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 7159366529,
+  "lat": -28.2284537,
+  "lon": -57.7824761,
+  "tags": {
+    "name": "Espinillos",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/a1c82fa2-9e2c-4cf8-97ed-8641309198c8"
+  }
+},
+{
+  "type": "node",
+  "id": 9609036998,
+  "lat": -28.2003661,
+  "lon": -57.9349637,
+  "tags": {
+    "fixme": "add name",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9647049000,
+  "lat": -28.0560129,
+  "lon": -58.2426815,
+  "tags": {
+    "alt_name": "Paraje La Yerba",
+    "name": "La Yerba",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/280bac9d-2766-49f9-8de6-3455d09f75b4"
+  }
+},
+{
+  "type": "node",
+  "id": 9675573392,
+  "lat": -28.3208251,
+  "lon": -58.5461471,
+  "tags": {
+    "name": "Angua",
+    "place": "isolated_dwelling",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/00e733d9-c1a5-4bd5-bd84-16d336d2e9f7"
+  }
+},
+{
+  "type": "node",
+  "id": 9686691954,
+  "lat": -28.4030498,
+  "lon": -57.8836223,
+  "tags": {
+    "name": "Paso Batalla",
+    "place": "hamlet",
+    "source": "https://unidades-territoriales.obraspublicas.gob.ar/Localities/Details/056c345d-ed25-4981-b41d-c724542cef11"
+  }
+},
+{
+  "type": "node",
+  "id": 12769270522,
+  "lat": -28.5111870,
+  "lon": -57.7560707,
+  "tags": {
+    "name": "Paraje Yahaveré",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 12770878073,
+  "lat": -28.4268313,
+  "lon": -57.7779218,
+  "tags": {
+    "name": "Calvo Cue",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 12770878078,
+  "lat": -28.3742600,
+  "lon": -57.8635637,
+  "tags": {
+    "fixme": "Verificar la ubicacion correcta",
+    "name": "Lomas de Veròn",
+    "place": "locality"
+  }
+}
+
+  ]
+}
