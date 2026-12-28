@@ -1,0 +1,74 @@
+barrio,pob_2010,pob_2022,construido_desde,nota,pct_construido_2010,pct_construido_2020,fotos_lluvia_40mm,con_agua_todas,fotos_desde_urbanizado,con_agua_desde_urbanizado,fechas_con_agua_desde_urbanizado,fechas_con_agua_antes
+Laguna Bosco,1234,1695,2010.0,ya construido en 2010 (puede ser anterior),13.2,14.7,38,8,28,7,"2017-02-06, 2018-05-11, 2018-05-12, 2018-07-21, 2018-11-18, 2018-11-19, 2021-02-04",1986-11-11
+Cruz del Sur,476,472,2010.0,ya construido en 2010 (puede ser anterior),5.3,5.3,40,9,30,7,"2016-10-19, 2018-05-11, 2018-07-21, 2018-11-18, 2018-11-19, 2019-12-16, 2021-02-04","1986-11-11, 2001-11-11"
+Esperanza,3388,4082,2010.0,ya construido en 2010 (puede ser anterior),10.7,13.6,39,3,28,1,2016-10-19,"1986-11-11, 2001-11-11"
+Matadero,494,981,2020.0,,4.1,6.5,38,3,14,1,2024-01-12,"2000-02-27, 2001-11-11"
+San Ramón,4443,5262,2010.0,ya construido en 2010 (puede ser anterior),16.0,17.1,36,1,26,0,,2001-11-11
+Francisco Palau,3402,4187,2010.0,ya construido en 2010 (puede ser anterior),33.3,33.5,37,0,28,0,,
+Centro,3427,4049,2010.0,ya construido en 2010 (puede ser anterior),24.9,25.0,35,0,26,0,,
+Villa Scofano,3063,3636,2010.0,ya construido en 2010 (puede ser anterior),18.9,20.2,33,1,25,0,,2001-11-11
+Arco Iris,2917,3592,2010.0,ya construido en 2010 (puede ser anterior),19.9,21.4,35,0,26,0,,
+Plácido Martínez,2970,3251,2010.0,ya construido en 2010 (puede ser anterior),23.0,23.0,37,0,27,0,,
+Malvinas Argentinas,2433,3004,2010.0,ya construido en 2010 (puede ser anterior),21.3,21.4,38,0,29,0,,
+La Rotonda,2590,2777,2010.0,ya construido en 2010 (puede ser anterior),19.0,19.3,37,1,28,0,,2001-11-11
+Bario Mariano Moreno,1912,2304,2010.0,ya construido en 2010 (puede ser anterior),29.3,29.5,40,0,31,0,,
+Independencia,1693,2125,2010.0,ya construido en 2010 (puede ser anterior),16.0,17.1,38,0,28,0,,
+Medalla Milagrosa,1818,2054,2010.0,ya construido en 2010 (puede ser anterior),7.8,8.0,40,0,31,0,,
+Juan B. Alberdi,1206,1924,2010.0,ya construido en 2010 (puede ser anterior),16.2,20.8,37,1,29,0,,2001-11-11
+Juan XXIII,1448,1698,2010.0,ya construido en 2010 (puede ser anterior),13.0,14.8,36,0,27,0,,
+Villa Vital,1458,1691,2010.0,ya construido en 2010 (puede ser anterior),19.6,21.3,41,0,30,0,,
+Virgen de Itatí,1335,1647,2010.0,ya construido en 2010 (puede ser anterior),17.4,18.0,39,0,29,0,,
+Sarmiento,1315,1634,2010.0,ya construido en 2010 (puede ser anterior),17.5,19.5,37,1,28,0,,2001-11-11
+Ñanderoga,1224,1478,2010.0,ya construido en 2010 (puede ser anterior),12.8,14.6,36,1,29,0,,2001-11-11
+Primero de Mayo,1213,1387,2010.0,ya construido en 2010 (puede ser anterior),15.9,16.2,37,0,28,0,,
+25 de mayo,964,1267,2010.0,ya construido en 2010 (puede ser anterior),12.6,16.5,37,0,29,0,,
+Mauricio Valenzuela,1145,1263,2010.0,ya construido en 2010 (puede ser anterior),11.0,11.8,39,0,29,0,,
+Gruta de Lourdes,653,1153,2010.0,ya construido en 2010 (puede ser anterior),7.8,10.5,38,0,29,0,,
+Coembota,1178,1140,2010.0,ya construido en 2010 (puede ser anterior),11.5,13.7,37,0,28,0,,
+Resurrección,685,1031,2010.0,ya construido en 2010 (puede ser anterior),6.4,7.2,40,0,30,0,,
+Manuel Pando,797,992,2010.0,ya construido en 2010 (puede ser anterior),14.8,15.3,40,0,29,0,,
+Yapeyú,679,971,2010.0,ya construido en 2010 (puede ser anterior),11.9,12.4,39,0,29,0,,
+Francisco I,515,918,2020.0,,4.5,7.3,40,5,15,0,,"1986-11-11, 2001-11-11, 2010-05-05, 2012-12-28, 2018-07-21"
+Manuel Belgrano,889,879,2010.0,ya construido en 2010 (puede ser anterior),15.6,15.6,37,1,27,0,,2001-11-11
+9 de julio,923,830,2010.0,ya construido en 2010 (puede ser anterior),16.5,17.4,35,0,28,0,,
+Santa Lucia,621,796,2010.0,ya construido en 2010 (puede ser anterior),6.9,9.1,36,0,27,0,,
+Los Golondrinas,796,795,2010.0,ya construido en 2010 (puede ser anterior),18.6,19.9,36,0,29,0,,
+Mons. Alberto Devoto,603,775,,menos de 5% construido en todas las épocas,4.2,4.5,39,0,0,0,,
+Aeroclub (100 Viv:),133,761,,menos de 5% construido en todas las épocas,1.5,2.8,41,2,0,0,,"2001-11-11, 2018-05-11"
+Santa Clara,309,749,,menos de 5% construido en todas las épocas,3.6,3.8,37,5,0,0,,"1986-11-11, 2016-10-19, 2018-05-11, 2018-05-12, 2025-09-03"
+Sargento Cabral,660,740,2010.0,ya construido en 2010 (puede ser anterior),9.3,10.3,39,0,30,0,,
+126 viviendas Santa Rita,436,737,,menos de 5% construido en todas las épocas,3.4,4.7,35,5,0,0,,"2016-10-19, 2018-05-11, 2018-05-12, 2018-11-18, 2018-11-19"
+Estrella del Sur,457,661,,menos de 5% construido en todas las épocas,4.1,4.6,40,2,0,0,,"2001-11-11, 2016-10-19"
+San Francisco de Asís,598,651,2010.0,ya construido en 2010 (puede ser anterior),11.5,12.2,38,1,29,0,,2001-11-11
+Prefectura Naval Argentina,373,650,2010.0,ya construido en 2010 (puede ser anterior),8.3,13.1,34,0,26,0,,
+Ñapinda,523,636,,menos de 5% construido en todas las épocas,3.2,4.4,38,7,0,0,,"1986-11-11, 2001-11-11, 2016-10-19, 2018-05-11, 2018-07-21, 2018-11-18, 2018-11-19"
+Virgen del Rosario Oeste,586,613,2010.0,ya construido en 2010 (puede ser anterior),16.9,17.3,36,0,27,0,,
+Costa de las Rosas,415,607,2010.0,ya construido en 2010 (puede ser anterior),8.6,8.7,35,0,27,0,,
+Gral. San Martín,574,604,2010.0,ya construido en 2010 (puede ser anterior),9.9,10.6,39,0,29,0,,
+99 viviendas Reina de la Paz,390,601,2020.0,,4.4,5.7,36,0,15,0,,
+96 viviendas,547,547,2010.0,ya construido en 2010 (puede ser anterior),18.8,20.1,37,1,30,0,,2001-11-11
+25 de octubre,521,522,2010.0,ya construido en 2010 (puede ser anterior),12.5,12.6,37,0,28,0,,
+Villa del Rosario Este,445,509,2010.0,ya construido en 2010 (puede ser anterior),6.3,6.5,38,0,30,0,,
+17 de agosto,522,499,2010.0,ya construido en 2010 (puede ser anterior),9.7,9.9,39,0,29,0,,
+Dr. Jose Rosembaun,495,484,2010.0,ya construido en 2010 (puede ser anterior),7.5,8.0,38,1,29,0,,2001-11-11
+Los Eucaliptus,437,476,2010.0,ya construido en 2010 (puede ser anterior),12.3,13.2,36,0,27,0,,
+Virgen de Luján,533,474,2010.0,ya construido en 2010 (puede ser anterior),7.8,7.9,39,1,30,0,,2001-11-11
+Héroes de Malvinas,518,468,2010.0,ya construido en 2010 (puede ser anterior),8.9,8.9,39,2,29,0,,"1986-11-11, 2001-11-11"
+Bartolomé Mitre,464,466,,menos de 5% construido en todas las épocas,3.3,3.4,39,0,0,0,,
+102 viviendas del Bicentenario,359,430,,menos de 5% construido en todas las épocas,2.1,2.9,37,0,0,0,,
+Sta. Rosa de Lima,426,419,2010.0,ya construido en 2010 (puede ser anterior),7.9,8.0,38,1,29,0,,2001-11-11
+Dr. Mateo Marincovich,421,376,,menos de 5% construido en todas las épocas,4.4,4.5,40,1,0,0,,2001-11-11
+Sagrado Corazón de Jesús,331,374,2010.0,ya construido en 2010 (puede ser anterior),6.7,7.4,38,0,29,0,,
+Santiago de Hoz,363,369,2010.0,ya construido en 2010 (puede ser anterior),8.2,8.6,38,2,29,0,,"1986-11-11, 2001-11-11"
+Santa Catalina,261,367,,menos de 5% construido en todas las épocas,2.3,2.5,38,0,0,0,,
+100 viviendas Santa Ana,235,349,,menos de 5% construido en todas las épocas,2.4,4.0,36,1,0,0,,2018-05-11
+Villa Orestina,150,336,,menos de 5% construido en todas las épocas,2.7,3.1,38,5,0,0,,"1986-11-11, 2016-10-19, 2018-05-11, 2018-05-12, 2024-01-12"
+Madre Teresa de Calcuta,330,316,,menos de 5% construido en todas las épocas,3.1,3.2,39,2,0,0,,"1986-11-11, 2001-11-11"
+65 viviendas,81,268,,menos de 5% construido en todas las épocas,2.2,2.9,38,2,0,0,,"2022-03-11, 2025-09-03"
+100 viviendas CGT,31,259,,menos de 5% construido en todas las épocas,0.9,3.4,38,4,0,0,,"2014-10-07, 2014-12-18, 2018-05-11, 2018-05-12"
+Puerto Boca,200,240,,menos de 5% construido en todas las épocas,1.3,1.4,39,5,0,0,,"1993-01-30, 2010-05-05, 2018-11-19, 2021-02-04, 2026-12-03"
+Jardín,193,218,2010.0,ya construido en 2010 (puede ser anterior),10.1,10.5,36,0,27,0,,
+Puerto Goya,156,190,,menos de 5% construido en todas las épocas,1.2,1.2,39,3,0,0,,"1993-01-30, 2010-05-05, 2016-10-19"
+Coquin Carrea,188,173,,menos de 5% construido en todas las épocas,4.7,4.7,38,1,0,0,,1986-11-11
+Leandro N. Alem,43,101,,menos de 5% construido en todas las épocas,1.3,1.4,39,2,0,0,,"2016-10-19, 2024-01-12"
+Remanso,41,76,,menos de 5% construido en todas las épocas,1.3,1.4,40,0,0,0,,

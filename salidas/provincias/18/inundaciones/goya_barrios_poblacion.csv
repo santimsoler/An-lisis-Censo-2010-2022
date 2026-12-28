@@ -1,0 +1,8 @@
+barrio,pob_2010,pob_2022,construido_desde,nota,pct_construido_2010,pct_construido_2020,fotos_lluvia_40mm,con_agua_todas,fotos_desde_urbanizado,con_agua_desde_urbanizado,fechas_con_agua_desde_urbanizado,fechas_con_agua_antes
+Esperanza,3253,3877,2010.0,ya construido en 2010 (puede ser anterior),12.9,16.4,38,3,27,1,2016-10-19,"1986-11-11, 2001-11-11"
+Itatí,1335,1647,2010.0,ya construido en 2010 (puede ser anterior),17.4,18.0,39,0,29,0,,
+Francisco I,515,918,2020.0,,4.5,7.3,40,5,15,0,,"1986-11-11, 2001-11-11, 2010-05-05, 2012-12-28, 2018-07-21"
+Matadero,430,902,2020.0,,4.4,7.2,38,2,14,0,,"1986-11-11, 2001-11-11"
+Villa Orestina,148,330,,menos de 5% construido en todas las épocas,3.2,3.7,38,4,0,0,,"1986-11-11, 2018-05-11, 2018-05-12, 2024-01-12"
+Puerto Boca,156,187,,menos de 5% construido en todas las épocas,1.4,1.5,39,5,0,0,,"1993-01-30, 2010-05-05, 2018-11-19, 2021-02-04, 2026-12-03"
+Los Chacales,35,99,,menos de 5% construido en todas las épocas,0.8,1.0,40,5,0,0,,"1986-11-11, 2001-11-11, 2016-10-19, 2018-05-11, 2018-05-12"
