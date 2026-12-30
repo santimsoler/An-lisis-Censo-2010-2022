@@ -41,7 +41,7 @@ F["dia"] = pd.to_datetime(F.fecha).dt.tz_convert("America/Argentina/Buenos_Aires
 F["familia"] = np.select([F.satelite.str.contains("landsat-[457]", regex=True), F.satelite.str.contains("landsat-[89]", regex=True)],
                          ["Landsat TM/ETM+", "Landsat OLI"], "Sentinel-2")
 E = pd.read_csv(io.BytesIO(leer("fotos_elegidas.csv"))).drop_duplicates("dia")
-F = F.merge(E[["dia", "motivo"]], on="dia", how="left")
+F = F.merge(E[["dia", "motivo", "rio"]].rename(columns={"rio": "rio_m"}), on="dia", how="left")
 ll = pd.read_csv(io.BytesIO(leer("lluvia_diaria_1980.csv"))).set_index("time").precipitation_sum.fillna(0)
 ll.index = ll.index.astype(str)
 F["lluvia_3d"] = F.dia.map(ll.rolling(3).sum()).round(1)
@@ -52,8 +52,11 @@ F = F.sort_values("fecha").drop_duplicates("dia").reset_index(drop=True)
 cargar = lambda f: np.load(io.BytesIO(leer("img/" + f)))["m"]
 print(CIUDAD, len(G), "radios;", len(F), "fotos:", F.familia.value_counts().to_dict())
 
-# frecuencia de agua en fotos secas, por familia
-seco = F.lluvia_7d < 5
+# frecuencia de agua en fotos secas, por familia. En Goya la base seca es además con río por debajo de 4,5 m:
+# si no, las crecidas (1998, 2016) entran en la base y el agua que dejan pasa por "normal".
+RIO_BASE = {"goya": 4.5}.get(CIUDAD)
+F["seco_base"] = (F.lluvia_7d < 5) & ((F.rio_m < RIO_BASE) | F.rio_m.isna() if RIO_BASE else True)
+seco = F.seco_base
 FREQ = {}
 for fam, q in F[seco].groupby("familia"):
     agua = np.zeros((H, W), "uint16"); vis = np.zeros((H, W), "uint16")
@@ -64,21 +67,31 @@ for fam, q in F[seco].groupby("familia"):
 todas = sum(FREQ[k][0] * FREQ[k][1] for k in FREQ) / np.maximum(sum(FREQ[k][1] for k in FREQ), 1)
 perm = todas > 0.40
 
+from scipy.ndimage import distance_transform_edt
+dist_perm = distance_transform_edt(~perm) * 10 * (abs(T.a) / 10)
+lejos = (dist_perm > 4000) & ~urb; cerca = (dist_perm <= 500) & ~perm; centro = urb & (dist_perm > 1500)
+pct_lejos, pct_cerca, pct_centro = [], [], []
 pct, claro, por_radio = [], [], np.full((len(F), len(G) + 1), np.nan, dtype="float32")
 for i, r in F.iterrows():
     m = cargar(r.archivo)
     fr, vis = FREQ.get(r.familia, (todas, None))
     v = (m != 128) & urb & ~perm
     a = ((m & 2) > 0) & (fr < 0.10) & v                     # agua clara (MNDWI > 0,2): menos falsas alarmas en techos y asfalto
+    vv = m != 128; ww = ((m & 2) > 0) & vv
+    pct_lejos.append(100 * (ww & lejos).sum() / max((vv & lejos).sum(), 1)); pct_cerca.append(100 * (ww & cerca).sum() / max((vv & cerca).sum(), 1))
+    pct_centro.append(100 * (ww & centro).sum() / max((vv & centro).sum(), 1))
     claro.append(v.sum() / max((urb & ~perm).sum(), 1))
     pct.append(100 * a.sum() / max(v.sum(), 1))
     cnt_v = np.bincount(R[v], minlength=len(G) + 1); cnt_a = np.bincount(R[a], minlength=len(G) + 1)
     ok = cnt_v >= 0.6 * np.bincount(R[urb & ~perm], minlength=len(G) + 1)       # radio despejado en al menos 60%
     por_radio[i, ok] = 100 * cnt_a[ok] / np.maximum(cnt_v[ok], 1)
 F["claro_urbano"] = np.round(claro, 3); F["pct_anegado"] = np.round(pct, 3)
-# fotos con niebla o nubes finas que la máscara no detecta: aparece "agua" en buena parte de la ciudad a la vez
-F["descartada"] = F.pct_anegado > 20
-print("fotos descartadas por niebla o nubes finas (más del 20% de la ciudad con agua):", int(F.descartada.sum()),
+# fotos con niebla o nubes finas que la máscara no detecta. Una crecida o una lluvia no dejan agua en la parte alta de la
+# ciudad (a más de 1,5 km del agua permanente) ni muy lejos de todo río (más de 4 km) casi tanto como cerca del río; la bruma sí.
+# (antes se descartaba toda foto con más del 20% de la ciudad mojada, y eso tiraba crecidas grandes como la de mayo de 1998)
+F["pct_lejos_4km"] = np.round(pct_lejos, 2); F["pct_ciudad_alta"] = np.round(pct_centro, 2); F["pct_cerca_500m"] = np.round(pct_cerca, 2)
+F["descartada"] = (F.pct_ciudad_alta > 8) | ((F.pct_lejos_4km > 25) & (F.pct_cerca_500m < 2 * F.pct_lejos_4km))
+print("fotos descartadas por niebla o nubes finas (agua lejos del río casi como cerca):", int(F.descartada.sum()),
       F[F.descartada].dia.tolist())
 por_radio[F.descartada.values] = np.nan
 F_todas = F.copy(); F = F[~F.descartada].reset_index(drop=True); por_radio = por_radio[~F_todas.descartada.values]

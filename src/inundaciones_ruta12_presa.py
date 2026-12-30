@@ -61,7 +61,7 @@ def frac(m):
 filas = []
 for _, r in F.iterrows():
     m = np.load(io.BytesIO(zo.read(O + "img/" + r.archivo)))["m"]
-    filas.append({"dia": r.dia, "familia": r.familia, "anio": r.anio, "lluvia_3d": r.lluvia_3d, "lluvia_7d": r.lluvia_7d,
+    filas.append({"dia": r.dia, "familia": r.familia, "anio": r.anio, "lluvia_3d": r.lluvia_3d, "lluvia_7d": r.lluvia_7d, "seco_base": r.seco_base,
                   **{f"{b[0]}_{b[1]}": v for b, v in frac(m).items()}})
 X = pd.DataFrame(filas); cols = [f"{b[0]}_{b[1]}" for b in BANDAS]
 # río (media diaria del Paraná en Goya) y lluvia
@@ -74,7 +74,7 @@ for n in ["rio_23_desde1960.csv", "rio_26265_desde1960.csv", "rio_6844_desde1960
     rio = s if rio is None else rio.combine_first(s)
 X["rio"] = X.dia.map(rio)
 sec = X[X.lluvia_7d < 5]
-seco = X[X.lluvia_7d < 5]
+seco = X[X.seco_base.astype(bool)]
 def exceso(r):
     s = seco[(seco.familia == r.familia) & ((seco.anio - r.anio).abs() <= 4)]
     return pd.Series({c: 100 * (r[c] - s[c].mean()) for c in cols})

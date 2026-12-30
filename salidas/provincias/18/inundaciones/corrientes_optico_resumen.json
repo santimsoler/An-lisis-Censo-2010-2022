@@ -1,22 +1,23 @@
 {
  "ciudad": "corrientes",
- "fotos": 235,
- "fotos_con_lluvia": 114,
+ "fotos": 232,
+ "fotos_con_lluvia": 112,
  "pares": {
-  "n": 518,
+  "n": 501,
   "fechas_ahora": 67,
-  "fechas_antes": 45,
-  "anegado_antes_medio": 1.17,
-  "anegado_ahora_medio": 0.196,
-  "diferencia_media": -0.974,
+  "fechas_antes": 43,
+  "anegado_antes_medio": 0.762,
+  "anegado_ahora_medio": 0.201,
+  "diferencia_media": -0.562,
   "ic90": [
-   -1.227,
-   -0.722
+   -0.734,
+   -0.391
   ]
  },
  "radios_antes_ahora": {
-  "antes se anegaba y ahora no": 282,
-  "sin señal clara": 162,
-  "se anega en las dos épocas": 4
+  "sin señal clara": 326,
+  "antes se anegaba y ahora no": 117,
+  "se anega en las dos épocas": 4,
+  "antes no y ahora sí": 1
  }
 }

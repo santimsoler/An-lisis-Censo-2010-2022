@@ -34,7 +34,7 @@ F["sat"] = F.satelite.str.replace(r"Sentinel-2.", "Sentinel-2", regex=True)
 F["epoca"] = pd.cut(F.anio, [1983, 1999, 2012, 2026], labels=["1984-1999", "2000-2012", "2013-2026"]).astype(str)
 cargar = lambda f: np.load(io.BytesIO(leer("img/" + f)))["m"]
 
-seco = F[F.lluvia_7d < 5]
+seco = F[F.seco_base.astype(bool)] if "seco_base" in F else F[F.lluvia_7d < 5]
 FE = {}
 for ep, q in seco.groupby("epoca"):
     a = np.zeros((H, W), "uint16"); v = np.zeros((H, W), "uint16")

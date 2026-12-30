@@ -94,7 +94,7 @@ F = pd.read_csv(f"{S}/goya_optico_fotos.csv")
 F = F[~F.descartada].copy(); F["anio"] = F.dia.str[:4].astype(int)
 F["sat"] = F.satelite.str.replace(r"Sentinel-2.", "Sentinel-2", regex=True)
 cargar = lambda f: np.load(io.BytesIO(leer("img/" + f)))["m"]
-seco = F.lluvia_7d < 5
+seco = F.seco_base.astype(bool)
 FREQ, cnt = {}, {}
 for fam, q in F[seco].groupby("familia"):
     a = np.zeros((H, W), "uint16"); v = np.zeros((H, W), "uint16")
@@ -121,9 +121,9 @@ for n in ["rio_23_desde1960.csv", "rio_26265_desde1960.csv", "rio_6844_desde1960
     x["dia"] = pd.to_datetime(x[0], utc=True, errors="coerce").dt.tz_convert("America/Argentina/Buenos_Aires").dt.date.astype(str)
     s = pd.to_numeric(x[x.columns[-2]], errors="coerce").groupby(x.dia).mean(); s = s[(s > -5) & (s < 20)]
     rio = s if rio is None else rio.combine_first(s)
-X = X.merge(F[["dia", "lluvia_3d", "lluvia_7d", "carga_30d"]], on="dia")
+X = X.merge(F[["dia", "lluvia_3d", "lluvia_7d", "carga_30d", "seco_base"]], on="dia")
 X["rio_m"] = X.dia.map(rio)
-sec = X[X.lluvia_7d < 5]
+sec = X[X.seco_base.astype(bool)]
 for b in Z.barrio:
     def base(r):
         q = sec[(sec.sat == r.sat) & ((sec.anio - r.anio).abs() <= 4)][b].dropna()

@@ -4,8 +4,8 @@
  "suelo_siempre_seco_km2": 159.9,
  "exceso_lluvia_40mm_por_epoca": {
   "1984-1999": {
-   "mean": 1.115,
-   "median": 0.374,
+   "mean": 1.117,
+   "median": 0.372,
    "count": 5
   },
   "2000-2012": {
@@ -15,7 +15,7 @@
   },
   "2013-2026": {
    "mean": 0.129,
-   "median": 0.018,
+   "median": 0.017,
    "count": 24
   }
  }
