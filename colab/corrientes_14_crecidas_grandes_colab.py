@@ -17,7 +17,7 @@ import pystac_client, planetary_computer
 from pyproj import Transformer
 
 CAJA = (-59.3730, -29.2522, -59.1802, -29.0885)          # Goya, oeste, sur, este, norte
-CRECIDAS = {                                              # río del INA en Goya: picos de 6,4 m o más
+CRECIDAS = globals().get("CRECIDAS_SOLO") or {          # río del INA en Goya: picos de 6,4 m o más
     "1977": ("1977-01-01", "1977-07-31"),
     "1982-83": ("1982-08-01", "1983-09-30"),
     "1990": ("1989-12-15", "1990-04-15"),
@@ -26,9 +26,9 @@ CRECIDAS = {                                              # río del INA en Goya
     "2015-16": ("2015-11-15", "2016-03-15"),
     "2026": ("2026-11-01", dt.date.today().isoformat()),
 }
-CLARO_MIN = 0.30                # se guarda si al menos 30% de la ciudad se ve
+CLARO_MIN = globals().get("CLARO_MIN", 0.30)   # se guarda si al menos 30% de la ciudad se ve (0 = todas)
 SECAS_POR_CRECIDA = 3           # fotos secas de referencia por crecida y tipo de sensor (año anterior o posterior)
-OUT = "crecidas_goya"; os.makedirs(f"{OUT}/img", exist_ok=True)
+OUT = globals().get("SALIDA", "crecidas_goya"); os.makedirs(f"{OUT}/img", exist_ok=True)
 def log(m): print(m, flush=True)
 
 o, s_, e, n = CAJA
@@ -100,7 +100,7 @@ def guardar(col, it, crecida, tipo):
            "crecida": crecida, "tipo": tipo}
     try:
         i8, claro = indice(col, it); reg["claro_ciudad"] = round(float(claro), 3)
-        if claro >= CLARO_MIN:
+        if claro >= CLARO_MIN and claro > 0.01:
             f = f"{it.datetime:%Y%m%d_%H%M%S}_{reg['sensor'].replace('/', '')}_{it.id[-12:]}.npz"
             np.savez_compressed(f"{OUT}/img/{f}", i=i8); reg["archivo"] = f
     except Exception as ex:
