@@ -1,0 +1,20 @@
+{
+ "epsg": 32721,
+ "transform": [
+  30.0,
+  0.0,
+  269032.04198412015,
+  0.0,
+  -30.0,
+  6780245.93142732
+ ],
+ "ancho": 637,
+ "alto": 617,
+ "caja": [
+  -59.373,
+  -29.2522,
+  -59.1802,
+  -29.0885
+ ],
+ "valores": "i = \u00edndice de agua x100 (int8; MNDWI en TM/ETM+/OLI, NDWI verde-NIR en MSS); -128 nube o sin dato"
+}
