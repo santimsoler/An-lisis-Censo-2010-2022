@@ -93,6 +93,8 @@ satélite,2010-04-27,0.0,5.05,,agua visible en la foto
 satélite,2010-05-05,49.000000000000014,5.4,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,2010-12-15,0.0,4.51,,agua visible en la foto
 satélite,2010-12-23,4.1,4.76,,agua visible en la foto
+boletín,2011-01-28,73.0,4.25,,barrios nombrados (revisado)
+boletín,2011-02-07,150.0,4.45,Matadero;San Ramón;Sarmiento,barrios nombrados (revisado)
 satélite,2011-02-17,0.0,4.69,,agua visible en la foto
 satélite,2011-03-05,0.0,5.27,,agua visible en la foto
 satélite,2011-03-21,4.1,5.42,Puerto Boca,agua visible en la foto
@@ -110,13 +112,13 @@ satélite,2012-12-28,86.1,3.95,,agua visible en la foto
 satélite,2013-03-18,0.0,4.61,,agua visible en la foto
 satélite,2013-04-27,0.0,4.56,,agua visible en la foto
 satélite,2013-06-30,0.0,5.49,Puerto Boca,agua visible en la foto
-satélite,2013-07-08,12.2,5.76,Puerto Boca;Puerto Goya,agua visible en la foto
-satélite,2013-07-16,3.0,5.97,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+boletín,2013-07-08,14.2,5.76,Puerto Boca,barrios nombrados (revisado)
 satélite,2013-07-24,0.0,5.42,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,2014-04-22,0.0,4.55,,agua visible en la foto
 satélite,2014-05-08,0.0,5.21,Puerto Boca,agua visible en la foto
 satélite,2014-06-09,0.0,4.82,,agua visible en la foto
 satélite,2014-06-17,0.0,5.67,Puerto Boca;Puerto Goya,agua visible en la foto
+boletín,2014-06-24,2.000000000000007,5.73,Puerto Boca,barrios nombrados (revisado)
 satélite,2014-07-19,0.0,5.62,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,2014-08-12,0.0,5.22,,agua visible en la foto
 satélite,2014-08-20,0.0,4.89,,agua visible en la foto
@@ -128,6 +130,7 @@ satélite,2015-01-03,34.220168067226865,4.28,,agua visible en la foto
 satélite,2015-02-12,71.9,3.88,,agua visible en la foto
 satélite,2015-08-07,23.900000000000002,5.4,,agua visible en la foto
 satélite,2015-08-23,0.0,4.66,,agua visible en la foto
+boletín,2015-12-29,85.0,6.46,Los Chacales;Puerto Boca,barrios nombrados (revisado)
 satélite,2016-01-14,38.1,6.3,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
 satélite,2016-01-22,0.0,6.34,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
 satélite,2016-02-07,23.9,6.016249999999999,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
@@ -162,8 +165,7 @@ satélite,2017-11-24,5.1,4.62,,agua visible en la foto
 satélite,2018-01-11,0.0,4.7,,agua visible en la foto
 satélite,2018-01-17,0.0,4.76,,agua visible en la foto
 satélite,2018-01-19,0.0,4.925000000000001,,agua visible en la foto
-satélite,2018-01-22,15.057142857142859,5.24,,agua visible en la foto
-satélite,2018-01-27,5.1,5.57,Puerto Boca,agua visible en la foto
+boletín,2018-01-24,15.057142857142859,5.46,Puerto Boca,barrios nombrados (revisado)
 satélite,2018-02-04,0.0,5.6,Puerto Boca,agua visible en la foto
 satélite,2018-02-06,0.0,5.6,,agua visible en la foto
 satélite,2018-02-12,17.8,5.36,,agua visible en la foto
