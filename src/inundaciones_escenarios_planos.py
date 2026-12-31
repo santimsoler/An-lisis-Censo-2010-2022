@@ -99,7 +99,13 @@ if CIUDAD == "goya":
     _sec = X[X.dia.map(lambda d: d in F.index and F.loc[d, "lluvia_7d"] < 5 and (F.loc[d, "rio_m"] < 4.5 if F.loc[d, "rio_m"] == F.loc[d, "rio_m"] else True))]
     RECURRENTE = {b for b in nombres if f"{b}_exceso" in X.columns and (_sec[f"{b}_exceso"] >= 3).mean() > 0.03}
     print("barrios con agua recurrente sin lluvia:", sorted(RECURRENTE))
-    RIBERA = {"Puerto Boca", "Puerto Goya", "Santa Catalina", "Bartolomé Mitre", "Costa de las Rosas", "Remanso"}   # los que aparecen con agua en cada crecida
+    # Revisión con el usuario: en Bartolomé Mitre y Costa de las Rosas (zonas altas) el agua de las fotos es el riacho y sus
+    # bordes; en 100 Viviendas CGT y Leandro N. Alem es el canal de Chiappe y el terreno sin poblar lindero. Medido: casi
+    # toda el agua satelital cae fuera de la zona construida (src/inundaciones_agua_en_construido.py). Por eso:
+    #  - crecida: solo Puerto Boca, Puerto Goya y Santa Catalina (con familias asistidas por inundación en los boletines)
+    #  - lluvia: solo cuenta si al menos 25% del agua cae sobre zona construida
+    RIBERA = {"Puerto Boca", "Puerto Goya", "Santa Catalina"}
+    AC = pd.read_csv(f"{S}/goya_fotos_agua_en_construido.csv").set_index(["dia", "barrio"]).pct_en_construido
     for r in X.itertuples(index=False):
         d = pd.Timestamp(r.dia)
         if any(a <= d <= b for a, b in rangos): continue      # ya cubierto por el boletín de ese evento
@@ -123,7 +129,7 @@ if CIUDAD == "goya":
         alta = F.loc[r.dia, "pct_ciudad_alta"] if r.dia in F.index else 0
         if len(an) >= 15 or alta >= 4.5: continue
         llu7 = l7.get(d, np.nan)
-        an = {b for b in an if (b in RIBERA and h >= 4.5) or (b not in RIBERA and (mm >= 30 or (llu7 >= 50 and b not in RECURRENTE)))}
+        an = {b for b in an if (b in RIBERA and h >= 4.5) or (b not in RIBERA and (mm >= 30 or (llu7 >= 50 and b not in RECURRENTE)) and AC.get((r.dia, b), 0) >= 25)}
         ev.append({"fuente": "satélite", "fecha": d, "lluvia_mm": mm,
                    "rio_m": h, "anegados": an, "observa": "agua visible en la foto"})
 else:
@@ -140,11 +146,14 @@ EV.assign(anegados=EV.anegados.map(lambda s: ";".join(sorted(s)))).to_csv(f"{S}/
 print(f"eventos: {len(EV)} ({EV.fuente.value_counts().to_dict()})")
 
 # ---------- 3. escenarios ----------
+# El satélite casi no ve el agua en calles: un día de lluvia sin agua visible no prueba que el barrio no se anegó.
+# Por eso los escenarios de lluvia usan solo los eventos de los boletines; el de creciente usa las fotos (agua abierta).
+BOL = EV.fuente != "satélite"; SAT = EV.fuente == "satélite"
 ESC = {
-    "Lluvia fuerte (80+ mm), río bajo (<4,5 m)": (EV.lluvia_mm >= 80) & (EV.rio_m < 4.5),
-    "Lluvia fuerte (80+ mm), río alto (4,5+ m)": (EV.lluvia_mm >= 80) & (EV.rio_m >= 4.5),
-    "Temporal (150+ mm), cualquier río": (EV.lluvia_mm >= 150),
-    "Creciente (5,5+ m) sin lluvia fuerte": (EV.lluvia_mm < 40) & (EV.rio_m >= 5.5),
+    "Lluvia 80+ mm, río bajo (<4,5 m)": BOL & (EV.lluvia_mm >= 80) & (EV.rio_m < 4.5),
+    "Lluvia 80+ mm, río alto (4,5+ m)": BOL & (EV.lluvia_mm >= 80) & (EV.rio_m >= 4.5),
+    "Temporal (150+ mm), cualquier río": BOL & (EV.lluvia_mm >= 150),
+    "Creciente (5,5+ m) sin lluvia fuerte": SAT & (EV.lluvia_mm < 40) & (EV.rio_m >= 5.5),
 }
 if CIUDAD == "corrientes":
     ESC = {"Lluvia 60-120 mm": (EV.lluvia_mm >= 60) & (EV.lluvia_mm < 120), "Lluvia 120+ mm": EV.lluvia_mm >= 120}
@@ -178,20 +187,24 @@ nc = 2 if len(ks) > 2 else len(ks); nr = int(np.ceil(len(ks) / nc))
 fig, axs = plt.subplots(nr, nc, figsize=(6.2 * nc, 6.2 * nr + 0.6))
 axs = np.atleast_1d(axs).ravel()
 cmap = matplotlib.colors.ListedColormap(["#f2efe6", "#fde0a6", "#f4a259", "#d9502f", "#8c1d18"])
-norm = matplotlib.colors.BoundaryNorm([0, 1, 25, 50, 75, 101], cmap.N)
 for ax, k in zip(axs, ks):
-    G.plot(ax=ax, color="#dddddd", edgecolor="white", lw=0.3)
-    g = G[G[f"{k} | eventos"] >= 3]              # con menos de 3 eventos no se calcula
-    g.plot(ax=ax, column=f"{k} | %", cmap=cmap, norm=norm, edgecolor="white", lw=0.3)
     n = int(EV[ESC[k]].shape[0])
-    ax.set_title(f"{k}\n({n} eventos observados)", fontsize=9); ax.set_axis_off()
-    for _, r in g[g[f"{k} | %"] >= 50].iterrows():
+    G.plot(ax=ax, color="#dddddd", edgecolor="white", lw=0.3)
+    g = G[G[f"{k} | eventos"] >= 1].copy()
+    if n >= 10:      # con muchos eventos (creciente) se muestra el porcentaje
+        norm = matplotlib.colors.BoundaryNorm([0, 1, 25, 50, 75, 101], cmap.N); col = f"{k} | %"
+    else:            # con pocos eventos, en cuántos se anegó (no un porcentaje)
+        norm = matplotlib.colors.BoundaryNorm([0, 1, 2, 3, 4, 99], cmap.N); col = f"{k} | anegado"
+    g.plot(ax=ax, column=col, cmap=cmap, norm=norm, edgecolor="white", lw=0.3)
+    ax.set_title(f"{k}\n({n} eventos {'en fotos' if n >= 10 else 'en boletines'}; "
+                 f"{'% de las veces' if n >= 10 else 'en cuántos se anegó'})", fontsize=9); ax.set_axis_off()
+    for _, r in g[g[col] >= (50 if n >= 10 else 1)].iterrows():
         c = r.geometry.representative_point(); ax.annotate(r.barrio, (c.x, c.y), fontsize=5.5, ha="center")
-h = [matplotlib.patches.Patch(color=cmap(i), label=l) for i, l in enumerate(["nunca", "1-24% de las veces", "25-49%", "50-74%", "75% o más"])]
-h.append(matplotlib.patches.Patch(color="#dddddd", label="menos de 3 eventos con gente"))
+h = [matplotlib.patches.Patch(color=cmap(i), label=l) for i, l in enumerate(["no se anegó", "1 evento / 1-24%", "2 eventos / 25-49%", "3 eventos / 50-74%", "4+ eventos / 75%+"])]
+h.append(matplotlib.patches.Patch(color="#dddddd", label="sin eventos con gente"))
 fig.legend(handles=h, loc="lower center", ncol=3, fontsize=9, frameon=False)
 fig.suptitle(f"{CIUDAD.capitalize()}: barrios que se anegaron en eventos observados de cada escenario "
-             f"\n(boletines o noticias municipales y satélite; % de los eventos de cada escenario)", fontsize=11)
+             f"\n(lluvia: boletines/noticias municipales revisados; creciente: fotos satelitales)", fontsize=11)
 plt.tight_layout(rect=[0, 0.06, 1, 0.94])
 plt.savefig(f"{S}/{CIUDAD}_planos_escenarios.png", dpi=150)
 pd.set_option("display.width", 250)

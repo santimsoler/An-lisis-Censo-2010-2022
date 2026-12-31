@@ -1,9 +1,9 @@
 fuente,fecha,lluvia_mm,rio_m,anegados,observa
-satélite,1986-05-03,0.0,5.07,Puerto Boca;Remanso,agua visible en la foto
-satélite,1986-11-11,223.7388425838226,3.6,Coquin Carrea;Esperanza;Héroes de Malvinas;Los Chacales;Villa Orestina;Ñapinda,agua visible en la foto
+satélite,1986-05-03,0.0,5.07,Puerto Boca,agua visible en la foto
+satélite,1986-11-11,223.7388425838226,3.6,Coquin Carrea;Esperanza;Héroes de Malvinas,agua visible en la foto
 satélite,1987-03-03,0.0,4.73,,agua visible en la foto
-satélite,1987-06-07,0.5,5.85,Puerto Boca;Puerto Goya;Remanso;Santa Catalina,agua visible en la foto
-satélite,1987-06-23,0.0,5.23,Puerto Boca;Puerto Goya;Remanso,agua visible en la foto
+satélite,1987-06-07,0.5,5.85,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,1987-06-23,0.0,5.23,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,1987-07-25,7.9,4.72,,agua visible en la foto
 satélite,1988-06-09,0.0,5.11,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
 satélite,1988-07-11,0.0,4.66,,agua visible en la foto
@@ -13,22 +13,22 @@ satélite,1989-03-08,0.0,5.26,Puerto Boca;Santa Catalina,agua visible en la foto
 satélite,1989-08-15,0.0,4.6,,agua visible en la foto
 satélite,1989-10-18,0.0,4.85,Santa Catalina,agua visible en la foto
 satélite,1990-02-23,8.7,4.76,Puerto Boca,agua visible en la foto
-satélite,1990-06-15,10.9,5.6,Puerto Boca;Puerto Goya;Remanso;Santa Catalina,agua visible en la foto
-satélite,1990-09-03,7.1,5.06,Puerto Boca;Puerto Goya;Remanso;Santa Catalina,agua visible en la foto
+satélite,1990-06-15,10.9,5.6,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,1990-09-03,7.1,5.06,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
 satélite,1990-10-21,0.0,5.2,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
 satélite,1990-11-22,9.9,5.11,,agua visible en la foto
 satélite,1992-01-12,0.0,4.74,,agua visible en la foto
 satélite,1992-08-23,0.0,4.73,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,1992-10-10,0.0,4.71,Puerto Boca;Puerto Goya,agua visible en la foto
-satélite,1992-12-13,0.0,5.38,Puerto Boca;Puerto Goya;Remanso,agua visible en la foto
+satélite,1992-12-13,0.0,5.38,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,1993-01-14,1.500000000000001,4.95,Puerto Goya,agua visible en la foto
-satélite,1993-01-30,23.1,4.88,Puerto Boca;Puerto Goya;Remanso,agua visible en la foto
-satélite,1993-02-15,4.1,4.84,Puerto Goya;Remanso,agua visible en la foto
-satélite,1993-03-03,31.5,5.1,Puerto Goya;Remanso,agua visible en la foto
+satélite,1993-01-30,23.1,4.88,Puerto Boca;Puerto Goya,agua visible en la foto
+satélite,1993-02-15,4.1,4.84,Puerto Goya,agua visible en la foto
+satélite,1993-03-03,31.5,5.1,Puerto Goya,agua visible en la foto
 satélite,1993-05-22,0.0,4.65,Puerto Boca,agua visible en la foto
-satélite,1994-07-12,0.0,5.24,Puerto Boca;Puerto Goya;Remanso,agua visible en la foto
+satélite,1994-07-12,0.0,5.24,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,1994-12-03,22.1,4.51,,agua visible en la foto
-satélite,1995-03-25,20.1,5.57,Puerto Boca;Remanso,agua visible en la foto
+satélite,1995-03-25,20.1,5.57,Puerto Boca,agua visible en la foto
 satélite,1996-03-27,0.0,4.56,,agua visible en la foto
 satélite,1996-11-06,1.0,5.43,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,1996-12-24,0.0,4.88,Puerto Boca,agua visible en la foto
@@ -37,10 +37,10 @@ satélite,1997-08-05,0.5,4.6,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,1997-10-24,45.2,5.55,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,1998-03-01,3.0,5.41,Puerto Boca,agua visible en la foto
 satélite,1998-04-02,0.0,5.83,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
-satélite,1998-05-20,0.0,6.55,Bartolomé Mitre;Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
-satélite,1998-06-21,0.0,5.26,100 viviendas CGT;Esperanza;Leandro N. Alem;Puerto Boca;Puerto Goya;Villa Orestina,agua visible en la foto
+satélite,1998-05-20,0.0,6.55,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,1998-06-21,0.0,5.26,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,1998-09-25,0.0,5.44,Puerto Boca;Puerto Goya,agua visible en la foto
-satélite,1998-10-27,0.5,5.98,Bartolomé Mitre;Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,1998-10-27,0.5,5.98,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
 satélite,1999-01-31,0.0,4.92,,agua visible en la foto
 satélite,1999-03-04,12.566666666666666,4.8,,agua visible en la foto
 satélite,2000-02-27,81.45914948453606,3.0,,agua visible en la foto
@@ -82,7 +82,7 @@ satélite,2008-11-07,0.0,4.58,,agua visible en la foto
 satélite,2009-10-09,0.0,4.74,,agua visible en la foto
 satélite,2009-11-02,0.0,5.49,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,2009-11-18,17.1,4.98,,agua visible en la foto
-satélite,2009-12-04,11.342285714285703,5.26,100 viviendas CGT;Puerto Boca,agua visible en la foto
+satélite,2009-12-04,11.342285714285703,5.26,Puerto Boca,agua visible en la foto
 satélite,2010-01-05,4.1,5.58,,agua visible en la foto
 satélite,2010-01-13,105.9,5.68,Puerto Boca,agua visible en la foto
 satélite,2010-01-29,0.0,5.84,Santa Catalina,agua visible en la foto
@@ -95,8 +95,8 @@ satélite,2010-12-15,0.0,4.51,,agua visible en la foto
 satélite,2010-12-23,4.1,4.76,,agua visible en la foto
 satélite,2011-02-17,0.0,4.69,,agua visible en la foto
 satélite,2011-03-05,0.0,5.27,,agua visible en la foto
-satélite,2011-03-21,4.1,5.42,Bartolomé Mitre;Puerto Boca,agua visible en la foto
-satélite,2011-04-06,0.0,5.64,Bartolomé Mitre;Costa de las Rosas;Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,2011-03-21,4.1,5.42,Puerto Boca,agua visible en la foto
+satélite,2011-04-06,0.0,5.64,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
 satélite,2011-08-12,0.0,5.15,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,2011-08-20,0.0,5.05,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,2011-08-28,2.0,5.16,Puerto Boca;Puerto Goya,agua visible en la foto
@@ -109,51 +109,51 @@ satélite,2012-08-22,33.40353302611371,3.6,,agua visible en la foto
 satélite,2012-12-28,86.1,3.95,,agua visible en la foto
 satélite,2013-03-18,0.0,4.61,,agua visible en la foto
 satélite,2013-04-27,0.0,4.56,,agua visible en la foto
-satélite,2013-06-30,0.0,5.49,Bartolomé Mitre;Puerto Boca,agua visible en la foto
-satélite,2013-07-08,12.2,5.76,Costa de las Rosas;Puerto Boca;Puerto Goya,agua visible en la foto
-satélite,2013-07-16,3.0,5.97,Bartolomé Mitre;Costa de las Rosas;Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,2013-06-30,0.0,5.49,Puerto Boca,agua visible en la foto
+satélite,2013-07-08,12.2,5.76,Puerto Boca;Puerto Goya,agua visible en la foto
+satélite,2013-07-16,3.0,5.97,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
 satélite,2013-07-24,0.0,5.42,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,2014-04-22,0.0,4.55,,agua visible en la foto
-satélite,2014-05-08,0.0,5.21,100 viviendas CGT;Leandro N. Alem;Puerto Boca,agua visible en la foto
+satélite,2014-05-08,0.0,5.21,Puerto Boca,agua visible en la foto
 satélite,2014-06-09,0.0,4.82,,agua visible en la foto
-satélite,2014-06-17,0.0,5.67,Bartolomé Mitre;Costa de las Rosas;Puerto Boca;Puerto Goya,agua visible en la foto
-satélite,2014-07-19,0.0,5.62,Bartolomé Mitre;Puerto Boca;Puerto Goya,agua visible en la foto
+satélite,2014-06-17,0.0,5.67,Puerto Boca;Puerto Goya,agua visible en la foto
+satélite,2014-07-19,0.0,5.62,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,2014-08-12,0.0,5.22,,agua visible en la foto
 satélite,2014-08-20,0.0,4.89,,agua visible en la foto
 satélite,2014-10-07,0.5,5.24,,agua visible en la foto
 satélite,2014-10-15,0.0,5.22,,agua visible en la foto
 satélite,2014-10-23,0.0,4.62,,agua visible en la foto
 satélite,2014-12-18,73.19999999999999,3.98,,agua visible en la foto
-satélite,2015-01-03,34.220168067226865,4.28,Leandro N. Alem,agua visible en la foto
+satélite,2015-01-03,34.220168067226865,4.28,,agua visible en la foto
 satélite,2015-02-12,71.9,3.88,,agua visible en la foto
 satélite,2015-08-07,23.900000000000002,5.4,,agua visible en la foto
-satélite,2015-08-23,0.0,4.66,100 viviendas CGT;Leandro N. Alem,agua visible en la foto
-satélite,2016-01-14,38.1,6.3,Bartolomé Mitre;Costa de las Rosas;Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
-satélite,2016-01-22,0.0,6.34,Bartolomé Mitre;Costa de las Rosas;Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
-satélite,2016-02-07,23.9,6.016249999999999,Costa de las Rosas;Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
-satélite,2016-02-12,87.9,5.84875,Bartolomé Mitre;Costa de las Rosas;Puerto Boca;Puerto Goya,agua visible en la foto
-satélite,2016-02-15,16.581714285714277,5.704285714285715,Bartolomé Mitre;Costa de las Rosas;Puerto Boca;Puerto Goya,agua visible en la foto
+satélite,2015-08-23,0.0,4.66,,agua visible en la foto
+satélite,2016-01-14,38.1,6.3,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,2016-01-22,0.0,6.34,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,2016-02-07,23.9,6.016249999999999,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,2016-02-12,87.9,5.84875,Puerto Boca;Puerto Goya,agua visible en la foto
+satélite,2016-02-15,16.581714285714277,5.704285714285715,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,2016-02-23,0.5,5.51,Puerto Boca,agua visible en la foto
-satélite,2016-03-13,0.0,6.00875,Bartolomé Mitre;Costa de las Rosas;Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
-satélite,2016-03-18,0.5,6.07,Bartolomé Mitre;Costa de las Rosas;Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,2016-03-13,0.0,6.00875,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,2016-03-18,0.5,6.07,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
 satélite,2016-05-13,0.0,4.735,Puerto Boca,agua visible en la foto
 satélite,2016-05-21,0.0,4.725,,agua visible en la foto
 satélite,2016-06-14,0.0,5.262499999999999,Puerto Boca;Puerto Goya,agua visible en la foto
-satélite,2016-06-21,0.0,5.29,Bartolomé Mitre;Puerto Boca;Puerto Goya,agua visible en la foto
-satélite,2016-06-22,0.0,5.27,Bartolomé Mitre;Puerto Goya,agua visible en la foto
-satélite,2016-07-16,0.0,4.62,Bartolomé Mitre,agua visible en la foto
-satélite,2016-10-19,99.1,3.7,126 viviendas Santa Rita;Esperanza;Los Chacales;Santa Clara;Villa Orestina,agua visible en la foto
+satélite,2016-06-21,0.0,5.29,Puerto Boca;Puerto Goya,agua visible en la foto
+satélite,2016-06-22,0.0,5.27,Puerto Goya,agua visible en la foto
+satélite,2016-07-16,0.0,4.62,,agua visible en la foto
+satélite,2016-10-19,99.1,3.7,,agua visible en la foto
 satélite,2016-11-28,72.1,3.51,,agua visible en la foto
 satélite,2016-11-29,71.19999999999999,3.47,,agua visible en la foto
 satélite,2016-12-28,72.26057142857142,4.4350000000000005,,agua visible en la foto
 satélite,2017-02-06,73.9,3.5,,agua visible en la foto
 satélite,2017-03-28,0.0,5.095,,agua visible en la foto
 satélite,2017-04-30,0.0,5.015000000000001,Puerto Boca,agua visible en la foto
-satélite,2017-05-16,9.9,4.995,100 viviendas CGT,agua visible en la foto
+satélite,2017-05-16,9.9,4.995,,agua visible en la foto
 satélite,2017-06-01,13.0,5.4925,Puerto Boca,agua visible en la foto
 satélite,2017-06-09,5.8999999999999995,5.5600000000000005,Puerto Boca,agua visible en la foto
 satélite,2017-06-25,0.0,5.57,,agua visible en la foto
-satélite,2017-07-01,28.9,5.17,Bartolomé Mitre,agua visible en la foto
+satélite,2017-07-01,28.9,5.17,,agua visible en la foto
 satélite,2017-07-03,0.0,5.05,,agua visible en la foto
 satélite,2017-08-04,34.66375183194915,3.3166666666666664,,agua visible en la foto
 satélite,2017-11-08,2.0,4.88,Puerto Boca,agua visible en la foto
@@ -162,33 +162,33 @@ satélite,2017-11-24,5.1,4.62,,agua visible en la foto
 satélite,2018-01-11,0.0,4.7,,agua visible en la foto
 satélite,2018-01-17,0.0,4.76,,agua visible en la foto
 satélite,2018-01-19,0.0,4.925000000000001,,agua visible en la foto
-satélite,2018-01-22,15.057142857142859,5.24,Bartolomé Mitre,agua visible en la foto
-satélite,2018-01-27,5.1,5.57,Costa de las Rosas;Puerto Boca,agua visible en la foto
-satélite,2018-02-04,0.0,5.6,Bartolomé Mitre;Costa de las Rosas;Puerto Boca,agua visible en la foto
-satélite,2018-02-06,0.0,5.6,Bartolomé Mitre,agua visible en la foto
-satélite,2018-02-12,17.8,5.36,Bartolomé Mitre,agua visible en la foto
-satélite,2018-02-16,0.0,5.12,Bartolomé Mitre,agua visible en la foto
+satélite,2018-01-22,15.057142857142859,5.24,,agua visible en la foto
+satélite,2018-01-27,5.1,5.57,Puerto Boca,agua visible en la foto
+satélite,2018-02-04,0.0,5.6,Puerto Boca,agua visible en la foto
+satélite,2018-02-06,0.0,5.6,,agua visible en la foto
+satélite,2018-02-12,17.8,5.36,,agua visible en la foto
+satélite,2018-02-16,0.0,5.12,,agua visible en la foto
 satélite,2018-02-20,0.3,5.0,,agua visible en la foto
-satélite,2018-02-21,0.0,4.92,Bartolomé Mitre,agua visible en la foto
-satélite,2018-02-26,0.0,4.82,Bartolomé Mitre,agua visible en la foto
+satélite,2018-02-21,0.0,4.92,,agua visible en la foto
+satélite,2018-02-26,0.0,4.82,,agua visible en la foto
 satélite,2018-02-28,9.9,4.83,,agua visible en la foto
-satélite,2018-03-03,9.4,4.83,Bartolomé Mitre,agua visible en la foto
-satélite,2018-03-08,0.0,4.8,Bartolomé Mitre,agua visible en la foto
-satélite,2018-03-18,0.3,4.99,Bartolomé Mitre;Remanso,agua visible en la foto
-satélite,2018-03-23,0.0,4.98,Bartolomé Mitre,agua visible en la foto
-satélite,2018-03-28,0.0,5.0,Bartolomé Mitre;Remanso,agua visible en la foto
+satélite,2018-03-03,9.4,4.83,,agua visible en la foto
+satélite,2018-03-08,0.0,4.8,,agua visible en la foto
+satélite,2018-03-18,0.3,4.99,,agua visible en la foto
+satélite,2018-03-23,0.0,4.98,,agua visible en la foto
+satélite,2018-03-28,0.0,5.0,,agua visible en la foto
 satélite,2018-04-01,0.0,4.98,,agua visible en la foto
-satélite,2018-04-09,0.5,4.98,Bartolomé Mitre,agua visible en la foto
+satélite,2018-04-09,0.5,4.98,,agua visible en la foto
 satélite,2018-04-17,0.0,4.81,,agua visible en la foto
-satélite,2018-04-22,0.8,4.51,Bartolomé Mitre,agua visible en la foto
-satélite,2018-05-11,259.1,3.88,100 viviendas CGT;126 viviendas Santa Rita;Ñapinda,agua visible en la foto
-satélite,2018-05-12,206.0,3.88,100 viviendas CGT;126 viviendas Santa Rita;Los Chacales,agua visible en la foto
+satélite,2018-04-22,0.8,4.51,,agua visible en la foto
+satélite,2018-05-11,259.1,3.88,,agua visible en la foto
+satélite,2018-05-12,206.0,3.88,,agua visible en la foto
 satélite,2018-07-21,32.0,2.7,,agua visible en la foto
 satélite,2018-09-29,67.63238032786884,3.25,,agua visible en la foto
 satélite,2018-10-24,12.333333333333332,4.51,,agua visible en la foto
 satélite,2018-11-08,14.135135135135124,5.13,,agua visible en la foto
-satélite,2018-11-18,74.91242280945764,5.12,Bartolomé Mitre,agua visible en la foto
-satélite,2018-11-19,74.91242280945764,5.1,Bartolomé Mitre,agua visible en la foto
+satélite,2018-11-18,74.91242280945764,5.12,,agua visible en la foto
+satélite,2018-11-19,74.91242280945764,5.1,,agua visible en la foto
 boletín,2018-11-28,120.0,5.16,,barrios nombrados (revisado)
 satélite,2018-12-03,0.0,5.13,,agua visible en la foto
 satélite,2018-12-05,0.0,5.12,,agua visible en la foto
@@ -236,7 +236,7 @@ satélite,2023-04-06,12.200000000000001,4.91,,agua visible en la foto
 satélite,2023-04-07,0.3,4.8,,agua visible en la foto
 satélite,2023-09-14,31.066666666666663,3.6,,agua visible en la foto
 boletín,2023-10-30,180.0,4.43,Puerto Boca;Santa Catalina,barrios nombrados (revisado)
-satélite,2023-11-25,0.0,5.67,Bartolomé Mitre;Puerto Boca;Puerto Goya,agua visible en la foto
+satélite,2023-11-25,0.0,5.67,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,2023-12-07,8.900000000000007,5.04,,agua visible en la foto
 satélite,2023-12-10,0.0,4.92,Puerto Boca,agua visible en la foto
 satélite,2023-12-11,0.0,4.97,,agua visible en la foto
@@ -249,7 +249,7 @@ satélite,2024-08-08,51.50883338409994,1.84,,agua visible en la foto
 satélite,2024-12-01,44.25587722240826,2.18,,agua visible en la foto
 satélite,2025-02-19,113.04213866262535,2.54,,agua visible en la foto
 satélite,2025-05-10,433.1,2.22,,agua visible en la foto
-satélite,2025-09-03,88.70596772214016,2.0,65 viviendas;Santa Clara,agua visible en la foto
+satélite,2025-09-03,88.70596772214016,2.0,65 viviendas,agua visible en la foto
 satélite,2025-09-19,34.49999999999999,2.2,,agua visible en la foto
 satélite,2025-09-22,59.70206305663065,2.18,,agua visible en la foto
 satélite,2025-10-27,34.15080605764527,3.55,,agua visible en la foto
@@ -259,12 +259,12 @@ satélite,2026-06-19,41.195747422680284,2.7,,agua visible en la foto
 satélite,2026-08-03,47.81404639175239,3.8,,agua visible en la foto
 satélite,2026-08-21,32.351766513057214,3.13,,agua visible en la foto
 satélite,2026-10-19,0.0,5.46,,agua visible en la foto
-satélite,2026-11-06,4.7666666666666675,6.1,Bartolomé Mitre;Puerto Boca;Puerto Goya,agua visible en la foto
+satélite,2026-11-06,4.7666666666666675,6.1,Puerto Boca;Puerto Goya,agua visible en la foto
 satélite,2026-11-08,0.0,6.1,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
-satélite,2026-11-09,0.0,6.09,Bartolomé Mitre;Costa de las Rosas;Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
-satélite,2026-11-11,0.0,6.01,Bartolomé Mitre;Puerto Boca;Puerto Goya,agua visible en la foto
-satélite,2026-11-21,3.549999999999997,5.76,Bartolomé Mitre;Puerto Boca,agua visible en la foto
+satélite,2026-11-09,0.0,6.09,Puerto Boca;Puerto Goya;Santa Catalina,agua visible en la foto
+satélite,2026-11-11,0.0,6.01,Puerto Boca;Puerto Goya,agua visible en la foto
+satélite,2026-11-21,3.549999999999997,5.76,Puerto Boca,agua visible en la foto
 satélite,2026-11-26,17.5,5.54,,agua visible en la foto
 satélite,2026-11-28,1.0,5.44,Puerto Boca,agua visible en la foto
-satélite,2026-12-03,52.47487054523303,5.45,Bartolomé Mitre;Puerto Boca,agua visible en la foto
+satélite,2026-12-03,52.47487054523303,5.45,Puerto Boca,agua visible en la foto
 satélite,2026-12-16,0.0,5.56,,agua visible en la foto
