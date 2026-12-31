@@ -47,10 +47,13 @@ D=pd.DataFrame(out); D.to_csv(f"{S}/goya_barrios_agua_vs_laguna.csv",index=False
 
 DESDE={"Los Chacales":2005}   # dato del usuario: en 2010 ya vivía gente, empezó a poblarse unos años antes
 P=pd.read_csv(f"{S}/goya_barrios_poblacion_todos.csv").set_index("barrio")
+LS = pd.read_csv(f"{S}/goya_barrios_poblado_desde.csv").set_index("barrio")   # Landsat año por año (src/urbanizacion_landsat.py)
 def desde(b):
     # con gente: dato del usuario; si no, 2010 si el censo 2010 ya da 100+ habitantes, 2022 si recién en 2022
     # (antes de 2010 no hay dato todavía: falta la celda 11)
     if b in DESDE: return DESDE[b]
+    if b in LS.index and LS.loc[b, "nota"] == "creció desde campo": return LS.loc[b, "poblado_desde"]
+    if b in LS.index and LS.loc[b, "nota"] == "ya urbanizado antes de 1990": return 1985
     if b not in P.index: return np.nan
     if P.loc[b,"pob_2010"]>=100: return 2010
     if P.loc[b,"pob_2022"]>=100: return 2022
