@@ -6,7 +6,8 @@ S = "salidas/provincias/18/inundaciones"
 N = pd.read_csv("data/provincias/18/noticias_capital/noticias_capital/noticias.csv")
 N = N[N.fecha.notna()].copy(); N["texto_relevante"] = N.texto_relevante.fillna("")
 j = json.load(open("data/provincias/18/barrios/osm_barrios_18021.json")); els = j.get("elements", j) if isinstance(j, dict) else j
-nombres = sorted({e.get("tags", {}).get("name", "") for e in els if len(e.get("tags", {}).get("name", "")) > 3}, key=len, reverse=True)
+nombres = sorted({re.sub(r"(?i)^barrio\s+", "", e.get("tags", {}).get("name", "")).strip() for e in els if len(e.get("tags", {}).get("name", "")) > 3}, key=len, reverse=True)
+nombres = [n for n in nombres if len(n) > 3]
 nombres += ["La Olla", "Costa Esperanza", "Pirayuí", "Molina Punta", "San Gerónimo", "Popular", "Ponce", "Santa Rita", "Ciudades Correntinas",
             "San Ignacio", "Bañado Norte", "Camba Cuá", "17 de Agosto", "Laguna Seca", "Doctor Montaña", "Arazaty", "Microcentro", "centro"]
 CAIDA = re.compile(r"(?:cay[eé]ron|ca[ií]d[ao]s?|registr\w+|acumul\w+|precipit\w+|llovieron|llovi[oó]|totaliz\w+)[^.|]{0,50}?(\d{1,3}(?:[.,]\d)?)\s*(?:mil[ií]metros|mm\b)", re.I)
@@ -19,7 +20,12 @@ for r in N.itertuples():
     bar = sorted({n for n in set(nombres) if re.search(r"\b" + re.escape(n) + r"\b", t)})
     filas.append({"fecha": str(r.fecha)[:10], "titulo": r.titulo, "lluvia_informada_mm": max(mm) if mm else np.nan,
                   "anegamiento": bool(AG.search(t)), "barrios": ";".join(bar[:25]), "url": r.url})
-E = pd.DataFrame(filas).sort_values("fecha"); E.to_csv(f"{S}/capital_noticias_lluvia.csv", index=False)
+E = pd.DataFrame(filas).sort_values("fecha")
+frec = pd.Series([b for x in E.barrios for b in x.split(";") if b]).value_counts() / len(E)
+fijos = set(frec[frec > 0.4].index)          # nombres que aparecen en casi todas las noticias (pie de página, direcciones)
+print("nombres descartados por aparecer en casi todas las noticias:", fijos)
+E["barrios"] = E.barrios.map(lambda x: ";".join(b for b in x.split(";") if b and b not in fijos))
+E.to_csv(f"{S}/capital_noticias_lluvia.csv", index=False)
 est = pd.read_csv("data/provincias/18/lluvia_estaciones/lluvia_estaciones/ARM00087166.csv", parse_dates=["fecha"]).set_index("fecha").mm
 z = zipfile.ZipFile("data/provincias/18/inundaciones/optico_corrientes.zip")
 era = pd.read_csv(io.BytesIO(z.read("optico_corrientes/lluvia_diaria_1980.csv"))); era.index = pd.to_datetime(era.time); era = era.precipitation_sum
