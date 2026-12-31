@@ -70,7 +70,7 @@ perm = todas > 0.40
 from scipy.ndimage import distance_transform_edt
 dist_perm = distance_transform_edt(~perm) * 10 * (abs(T.a) / 10)
 lejos = (dist_perm > 4000) & ~urb; cerca = (dist_perm <= 500) & ~perm; centro = urb & (dist_perm > 1500)
-pct_lejos, pct_cerca, pct_centro = [], [], []
+pct_lejos, pct_cerca, pct_centro, u_mn, u_qa = [], [], [], [], []
 pct, claro, por_radio = [], [], np.full((len(F), len(G) + 1), np.nan, dtype="float32")
 for i, r in F.iterrows():
     m = cargar(r.archivo)
@@ -80,18 +80,22 @@ for i, r in F.iterrows():
     vv = m != 128; ww = ((m & 2) > 0) & vv
     pct_lejos.append(100 * (ww & lejos).sum() / max((vv & lejos).sum(), 1)); pct_cerca.append(100 * (ww & cerca).sum() / max((vv & cerca).sum(), 1))
     pct_centro.append(100 * (ww & centro).sum() / max((vv & centro).sum(), 1))
+    vu = vv & urb; u_mn.append(100 * (ww & vu).sum() / max(vu.sum(), 1)); u_qa.append(100 * (((m & 4) > 0) & vu).sum() / max(vu.sum(), 1))
     claro.append(v.sum() / max((urb & ~perm).sum(), 1))
     pct.append(100 * a.sum() / max(v.sum(), 1))
     cnt_v = np.bincount(R[v], minlength=len(G) + 1); cnt_a = np.bincount(R[a], minlength=len(G) + 1)
     ok = cnt_v >= 0.6 * np.bincount(R[urb & ~perm], minlength=len(G) + 1)       # radio despejado en al menos 60%
     por_radio[i, ok] = 100 * cnt_a[ok] / np.maximum(cnt_v[ok], 1)
 F["claro_urbano"] = np.round(claro, 3); F["pct_anegado"] = np.round(pct, 3)
-# fotos con niebla o nubes finas que la máscara no detecta. Una crecida o una lluvia no dejan agua en la parte alta de la
-# ciudad (a más de 1,5 km del agua permanente) ni muy lejos de todo río (más de 4 km) casi tanto como cerca del río; la bruma sí.
-# (antes se descartaba toda foto con más del 20% de la ciudad mojada, y eso tiraba crecidas grandes como la de mayo de 1998)
+# fotos con niebla o nubes finas que la máscara no detecta: el índice MNDWI marca "agua" en la ciudad, pero la
+# clasificación propia del satélite (que exige infrarrojo cercano bajo, como el agua de verdad) no la ve.
+# El agua real, también en el Centro, la marcan las dos. (Antes se descartaba por agua en la parte alta de la ciudad,
+# y eso tiraba anegamientos reales del Centro.)
 F["pct_lejos_4km"] = np.round(pct_lejos, 2); F["pct_ciudad_alta"] = np.round(pct_centro, 2); F["pct_cerca_500m"] = np.round(pct_cerca, 2)
-F["descartada"] = (F.pct_ciudad_alta > 8) | ((F.pct_lejos_4km > 25) & (F.pct_cerca_500m < 2 * F.pct_lejos_4km))
-print("fotos descartadas por niebla o nubes finas (agua lejos del río casi como cerca):", int(F.descartada.sum()),
+F["urb_mndwi"] = np.round(u_mn, 2); F["urb_agua_satelite"] = np.round(u_qa, 2)
+F["descartada"] = (F.urb_mndwi > 5) & (F.urb_agua_satelite < 0.15 * F.urb_mndwi)
+F["revisar"] = ~F.descartada & (F.pct_ciudad_alta >= 5)     # agua en la parte alta: real, pero conviene confirmarla
+print("fotos descartadas por niebla o nubes finas (el satélite no ve el agua que marca el índice):", int(F.descartada.sum()),
       F[F.descartada].dia.tolist())
 por_radio[F.descartada.values] = np.nan
 F_todas = F.copy(); F = F[~F.descartada].reset_index(drop=True); por_radio = por_radio[~F_todas.descartada.values]

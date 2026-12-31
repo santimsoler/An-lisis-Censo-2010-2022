@@ -1,8 +1,8 @@
-barrio,"lluvia 40 mm+, río bajo (<4 m) (n=30)","lluvia 40 mm+, río alto (4 m+) (n=12)","lluvia 20-40 mm, río alto (4 m+) (n=24)","sin lluvia, río muy alto (5 m+) (n=39)"
-Villa Orestina,0.5,0.63,0.35,0.01
-Francisco I,0.3,0.35,0.81,0.02
-Matadero,0.08,0.03,0.25,0.0
-Esperanza,1.6,0.0,1.2,0.0
-Itatí,0.0,0.0,0.18,1.13
-Puerto Boca,0.01,3.62,2.78,13.69
-Los Chacales,1.81,0.12,1.18,0.32
+barrio,"lluvia 40 mm+, río bajo (<4 m) (n=31)","lluvia 40 mm+, río alto (4 m+) (n=12)","lluvia 20-40 mm, río alto (4 m+) (n=25)","sin lluvia, río muy alto (5 m+) (n=40)"
+Villa Orestina,0.49,0.63,0.35,1.44
+Francisco I,1.99,0.35,1.59,0.7
+Matadero,2.51,0.03,0.89,0.5
+Esperanza,1.99,0.0,1.14,0.27
+Itatí,0.0,0.0,1.12,1.14
+Puerto Boca,0.01,3.55,5.96,15.44
+Los Chacales,1.87,0.12,1.11,0.98

@@ -1,11 +1,11 @@
 {
  "lagunas_perdidas_km2": 0.74,
- "agua_nueva_km2": 0.29,
+ "agua_nueva_km2": 0.27,
  "suelo_siempre_seco_km2": 159.9,
  "exceso_lluvia_40mm_por_epoca": {
   "1984-1999": {
-   "mean": 1.117,
-   "median": 0.372,
+   "mean": 1.108,
+   "median": 0.363,
    "count": 5
   },
   "2000-2012": {
@@ -14,8 +14,8 @@
    "count": 12
   },
   "2013-2026": {
-   "mean": 0.129,
-   "median": 0.017,
+   "mean": 0.13,
+   "median": 0.019,
    "count": 24
   }
  }

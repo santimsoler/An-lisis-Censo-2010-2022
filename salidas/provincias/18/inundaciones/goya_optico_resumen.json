@@ -1,23 +1,23 @@
 {
  "ciudad": "goya",
- "fotos": 483,
- "fotos_con_lluvia": 120,
+ "fotos": 493,
+ "fotos_con_lluvia": 122,
  "pares": {
-  "n": 569,
+  "n": 594,
   "fechas_ahora": 74,
-  "fechas_antes": 44,
-  "anegado_antes_medio": 2.087,
-  "anegado_ahora_medio": 0.546,
-  "diferencia_media": -1.54,
+  "fechas_antes": 46,
+  "anegado_antes_medio": 3.07,
+  "anegado_ahora_medio": 0.538,
+  "diferencia_media": -2.532,
   "ic90": [
-   -1.927,
-   -1.107
+   -2.939,
+   -2.064
   ]
  },
  "radios_antes_ahora": {
-  "sin señal clara": 67,
-  "antes no y ahora sí": 19,
-  "antes se anegaba y ahora no": 10,
-  "se anega en las dos épocas": 1
+  "antes se anegaba y ahora no": 72,
+  "sin señal clara": 22,
+  "se anega en las dos épocas": 2,
+  "antes no y ahora sí": 1
  }
 }
