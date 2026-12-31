@@ -1,0 +1,10 @@
+ciudad,evento,lluvia_reportada,lluvia_ERA5_mm,ERA5_30d,reportado,fuente,fotos_opticas,radar
+goya,1998-04-11 a 04-15,330 a 600 mm en horas,165,254,"gran inundación de Semana Santa, 40.000 evacuados",Nortecorrientes / TN Goya,ninguna,
+goya,2018-05-07 a 05-10,hasta 300 mm en el sur provincial,86,182,"barrios anegados, autoevacuados, derrumbe de barranca",Diario de Cuyo,2018-05-11 1.9% ciudad; 2018-05-12 0.9% ciudad,2018-05-09 0.28%
+goya,2019-01-05 a 01-14,155 mm el 10/1; 370 mm en la serie; 800 mm en 50 días,284,495,"Los Chacales con evacuados, Francisco I asistido",Boletín municipal,2019-01-06 0.1% ciudad; 2019-01-22 0.3% ciudad,2019-01-04 0.08%; 2019-01-16 0.35%
+goya,2024-01-08 a 01-11,420 mm,200,460,Santa Clara y Los Chacales los más afectados; canales en Santa Clara,Ámbito / Cadena 3 / boletín municipal,2024-01-12 1.2% ciudad; 2024-01-16 0.1% ciudad,
+goya,2026-01-16,80 mm,36,252,calles anegadas,Ground News,2026-01-17 0.1% ciudad,2026-01-15 0.00%
+goya,2026-09-24 a 10-14,más de 700 mm en 20 días (provincia),61,72,"Goya entre las más complicadas, evacuados",Perfil,2026-09-22 0.2% ciudad; 2026-09-27 0.1% ciudad; 2026-10-02 0.0% ciudad; 2026-10-08 (bruma)12.5% ciudad; 2026-10-19 2.2% ciudad,2026-10-01 0.14%; 2026-10-13 0.31%
+corrientes,2024-03-03,200 a 300 mm en unas 5 horas,67,270,peor temporal de su historia; anegado incluso el microcentro; La Olla,Ámbito / Conclusión,2024-03-08 0.0% ciudad,
+corrientes,2025-12-21,210 mm (INTA El Sombrero); 300 mm en 35 h,44,147,anegamientos en barrios,Elonce / Misiones Online,ninguna,2025-12-22 0.04%
+corrientes,2025-12-25,"142 mm (SMN, récord diario); 528 mm en el mes",20,205,"colapso de desagües, zonas aisladas",Perfil / Canal 12,ninguna,2025-12-22 0.04%; 2026-01-03 0.03%
