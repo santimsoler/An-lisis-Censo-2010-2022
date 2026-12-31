@@ -1,6 +1,6 @@
 """Boletines de prensa de la Municipalidad de Goya (celda 15): eventos de lluvia con anegamientos/evacuados en la ciudad,
 milímetros informados, barrios nombrados, y cotejo con lo que muestran las fotos ópticas y el radar en esos días."""
-import re, numpy as np, pandas as pd
+import re, os, numpy as np, pandas as pd
 S = "salidas/provincias/18/inundaciones"
 B = pd.read_csv("data/provincias/18/boletines_goya/boletines_goya/boletines.csv")
 B["texto_relevante"] = B.texto_relevante.fillna("")
@@ -19,6 +19,35 @@ for r in B.itertuples():
                   "barrios": r.barrios_en_parrafos_agua if bool(ag) and isinstance(r.barrios_en_parrafos_agua, str) else "",
                   "extracto": (ag[0] if ag else (parr[0] if parr else ""))[:400], "url": r.url})
 E = pd.DataFrame(filas)
+# barrios: solo si la misma oración habla de anegamiento/agua en el barrio. Se descartan oraciones sobre obras,
+# estaciones de bombeo, reservorios, saneamiento o cronogramas, y "laguna X"/"estación X" (la laguna, no el barrio).
+import glob, unicodedata
+def sn(x): return unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()
+BARR = [b for b in pd.read_csv(f"{S}/goya_barrios_poblado_desde.csv").barrio] + ["Francisco 1", "Francisco Primero", "Santa Lucía", "Scófano", "Itatí", "Leandro Alem", "Alberdi", "Chacal", "El Chacal", "Ñapindá", "Ñande Roga", "Ñánde Róga"]
+ALIAS = {"Francisco 1": "Francisco I", "Francisco Primero": "Francisco I", "Santa Lucía": "Santa Lucia", "Scófano": "Villa Scofano",
+         "Itatí": "Virgen de Itatí", "Leandro Alem": "Leandro N. Alem", "Alberdi": "Juan B. Alberdi", "Chacal": "Los Chacales",
+         "El Chacal": "Los Chacales", "Ñapindá": "Ñapinda", "Ñande Roga": "Ñanderoga", "Ñánde Róga": "Ñanderoga"}
+OK = re.compile(r"aneg|inund|evacu|desbord|agua (en|dentro de) (las|sus) (casas|viviendas)|ingres\w* (el )?agua|afectad|asistid|anegad|bajo (el )?agua|zona baja|achique|desagot", re.I)
+NO = re.compile(r"estaci[oó]n(es)? de bombeo|reservorio|saneamiento|desmaleza|cronograma|m[oó]dulos? alimentari|descacharr|vacunaci|licitaci|obra de|pavimento|cord[oó]n cuneta|cloaca", re.I)
+por_fecha = {}
+for f in glob.glob("data/provincias/18/boletines_goya/boletines_goya/textos/*.txt"):
+    t = re.sub(r"\s+", " ", open(f).read())
+    bs = set()
+    ors = re.split(r"(?<=[.;:!?])\s+", t)
+    for i, o in enumerate(ors):
+        ctx = (ors[i - 1] if i else "") + " " + o            # la oración anterior puede decir "anegados" y esta listar barrios
+        if not OK.search(ctx) or NO.search(o) or COVID.search(ctx): continue
+        on = sn(o)
+        for b in BARR:
+            bn = sn(b)
+            for m in re.finditer(r"\b" + re.escape(bn) + r"\b", on):
+                antes = on[max(0, m.start() - 12):m.start()]
+                if re.search(r"(laguna|estacion|reservorio|canal|avenida|av\.|calle|ruta)\s*$", antes) and not re.search(r"barrio\s*$", antes): continue
+                bs.add(ALIAS.get(b, b))
+    por_fecha[os.path.basename(f)[:10]] = ";".join(sorted(bs))
+llueve = dict(zip(B.fecha, B.texto_relevante.map(lambda t: bool(LL.search(t)))))
+E["anegamiento_por_lluvia"] = E.anegamiento_por_lluvia | ((E.fecha.map(por_fecha).fillna("") != "") & E.fecha.map(llueve).fillna(False))
+E["barrios"] = [por_fecha.get(d, "") if a else "" for d, a in zip(E.fecha, E.anegamiento_por_lluvia)]
 E.to_csv(f"{S}/goya_boletines_lluvia.csv", index=False)
 A = E[E.anegamiento_por_lluvia].copy()
 A["f"] = pd.to_datetime(A.fecha)
