@@ -32,7 +32,7 @@ loc = pd.Series(mapear(era.values), era.index)
 loc.loc[est.index.intersection(loc.index)] = est.loc[est.index.intersection(loc.index)]
 fuente = pd.Series("ERA5 corregido", loc.index); fuente.loc[est.index.intersection(loc.index)] = "estación SMN"
 pd.DataFrame({"mm": loc.round(1), "fuente": fuente, "era5": era.round(1)}).to_csv(f"{S}/{CIUDAD}_lluvia_local.csv")
-l3 = loc.rolling(3).sum()
+l3 = loc.rolling(3).sum(); l7 = loc.rolling(7).sum()
 print(f"lluvia local: estación {EST} {len(comun)} días en común con ERA5; días de 100+ mm: ERA5 {int((era >= 100).sum())}, "
       f"local {int((loc >= 100).sum())}")
 
@@ -82,20 +82,27 @@ nombres = list(Z.barrio)
 
 ev = []
 if CIUDAD == "goya":
-    B = pd.read_csv(f"{S}/goya_boletines_eventos_cotejo.csv")
+    # eventos de los boletines revisados uno por uno (data/provincias/18/boletines_goya/eventos_revisados.csv)
+    B = pd.read_csv("data/provincias/18/boletines_goya/eventos_revisados.csv")
+    rangos = []
     for r in B.itertuples():
-        d0, d1 = pd.Timestamp(r.desde), pd.Timestamp(r.hasta)
-        mm = r.lluvia_max_mm if pd.notna(r.lluvia_max_mm) and r.lluvia_max_mm <= 450 else l3[d0 - pd.Timedelta(days=2): d1].max()
+        d0, d1 = pd.Timestamp(r.desde), pd.Timestamp(r.hasta); rangos.append((d0 - pd.Timedelta(days=2), d1))
+        mm = r.lluvia_mm if pd.notna(r.lluvia_mm) else l3[d0 - pd.Timedelta(days=2): d0 + pd.Timedelta(days=3)].max()
         ev.append({"fuente": "boletín", "fecha": d0, "lluvia_mm": mm, "rio_m": rio_en(d0),
-                   "anegados": {b for b in str(r.barrios_boletin).split(";") if b in nombres}, "observa": "barrios nombrados"})
+                   "anegados": {b for b in str(r.barrios_anegados).split(";") if b in nombres}, "observa": "barrios nombrados (revisado)"})
     X = pd.read_csv(f"{S}/goya_barrios_vecinos_todos_optico.csv"); X1 = pd.read_csv(f"{S}/goya_barrios_vecinos_optico.csv")
     X["Los Chacales_exceso"] = X.dia.map(X1.set_index("dia")["Los Chacales_exceso"])
     F = pd.read_csv(f"{S}/goya_optico_fotos.csv").set_index("dia")
     AL = pd.read_csv(f"{S}/goya_barrios_agua_vs_laguna.csv").groupby(["barrio", "dia"]).agua_a_mas_100m_ha.max()
     LAG = {"Laguna Bosco", "Cruz del Sur", "Ñapinda", "Francisco I", "Matadero"}
+    # barrios que muestran agua aun en fotos sin lluvia ni río alto (bajo o laguna recurrente): exigen lluvia de 3 días
+    _sec = X[X.dia.map(lambda d: d in F.index and F.loc[d, "lluvia_7d"] < 5 and (F.loc[d, "rio_m"] < 4.5 if F.loc[d, "rio_m"] == F.loc[d, "rio_m"] else True))]
+    RECURRENTE = {b for b in nombres if f"{b}_exceso" in X.columns and (_sec[f"{b}_exceso"] >= 3).mean() > 0.03}
+    print("barrios con agua recurrente sin lluvia:", sorted(RECURRENTE))
+    RIBERA = {"Puerto Boca", "Puerto Goya", "Santa Catalina", "Bartolomé Mitre", "Costa de las Rosas", "Remanso"}   # los que aparecen con agua en cada crecida
     for r in X.itertuples(index=False):
         d = pd.Timestamp(r.dia)
-        if d.normalize() in [e["fecha"].normalize() for e in ev if e["fuente"] == "boletín"]: continue
+        if any(a <= d <= b for a, b in rangos): continue      # ya cubierto por el boletín de ese evento
         mm = l3.get(d, np.nan); h = rio_en(d)
         if not ((mm >= 30) or (h >= 4.5)): continue
         rr = r._asdict() if hasattr(r, "_asdict") else dict(zip(X.columns, r))
@@ -109,7 +116,16 @@ if CIUDAD == "goya":
                 except KeyError:
                     continue
             an.add(b)
-        ev.append({"fuente": "satélite", "fecha": d, "lluvia_mm": mm, "rio_m": h, "anegados": an, "observa": "agua visible en la foto"})
+        # revisión foto por foto (ver informe): reglas que salen de mirar cada caso
+        #  - foto con 15 o más barrios marcados o con agua en la parte alta de la ciudad (4,5%+): bruma o defecto, se descarta
+        #  - agua de crecida solo cuenta en barrios ribereños y con río de 4,5 m o más
+        #  - agua de lluvia en el resto solo cuenta si llovió 30 mm o más en 3 días o 50 en la semana (si no, es un charco o bajo permanente)
+        alta = F.loc[r.dia, "pct_ciudad_alta"] if r.dia in F.index else 0
+        if len(an) >= 15 or alta >= 4.5: continue
+        llu7 = l7.get(d, np.nan)
+        an = {b for b in an if (b in RIBERA and h >= 4.5) or (b not in RIBERA and (mm >= 30 or (llu7 >= 50 and b not in RECURRENTE)))}
+        ev.append({"fuente": "satélite", "fecha": d, "lluvia_mm": mm,
+                   "rio_m": h, "anegados": an, "observa": "agua visible en la foto"})
 else:
     N = pd.read_csv(f"{S}/capital_noticias_eventos_cotejo.csv")
     N = N[N.lluvia_municipio_mm.notna() | N.barrios.notna()]
